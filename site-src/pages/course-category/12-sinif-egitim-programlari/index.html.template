@@ -226,7 +226,7 @@ var userSettings = {"url":"/","uid":"0","time":"1793818309","secure":"1"};
 			<div class="thim-ekits-course__inner lp-list-courses-no-css">		<div class="thim-ekits-course__item post-35039 lp_course type-lp_course status-publish has-post-thumbnail hentry course_category-12-sinif-egitim-programlari course_category-tum-kurslar course">
 					<div class="thim-ekits-course__thumbnail">
 			<a href="../../12-sinif-egitim-kursu.html" 			   class="course-thumbnail">
-				<img loading="lazy" width="1200" height="675" src="../../wp-content/uploads/2025/09/12-sinif-egitim-programi.webp" class="attachment-full size-full wp-image-35205" alt="" />			</a>
+				<img width="1672" height="941" alt="12. sınıf TYT ve AYT hazırlığı" loading="lazy" src="../../assets/kuantum/egitim-gorselleri/sinif-12.webp" class="attachment-full size-full wp-image-35205" />			</a>
 					<a class="thim-ekits-course__read-more"
 		   href="../../12-sinif-egitim-kursu.html" >
 					</a>

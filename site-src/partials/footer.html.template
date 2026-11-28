@@ -34,7 +34,7 @@
 				<div class="elementor-element elementor-element-9fe6d4a elementor-widget elementor-widget-heading" data-id="9fe6d4a" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 					<h5 class="elementor-heading-title elementor-size-default">Hakkımızda</h5>				</div>
 				<div class="elementor-element elementor-element-bb771b8 elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="bb771b8" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-									<p>Kuantum Sayısal Akademi, Eskişehir Odunpazarı’nda lise öğrencilerine ve YKS’ye hazırlanan adaylara yönelik eğitim programları sunar. Amacımız, öğrencilerin konuları anlayarak öğrenmesini, düzenli çalışma alışkanlığı kazanmasını ve hedeflerine planlı biçimde ilerlemesini desteklemektir.</p>								</div>
+									<p>{{business_name}}, Eskişehir Odunpazarı’nda lise öğrencilerine ve YKS’ye hazırlanan adaylara yönelik eğitim programları sunar. Amacımız, öğrencilerin konuları anlayarak öğrenmesini, düzenli çalışma alışkanlığı kazanmasını ve hedeflerine planlı biçimde ilerlemesini desteklemektir.</p>								</div>
 				<div class="elementor-element elementor-element-33971cf elementor-shape-rounded elementor-grid-0 elementor-widget elementor-widget-social-icons" data-id="33971cf" data-element_type="widget" data-e-type="widget" data-widget_type="social-icons.default">
 							<div class="elementor-social-icons-wrapper elementor-grid" role="list">
 

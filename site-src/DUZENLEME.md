@@ -89,3 +89,13 @@ python3 scripts/test_clean_urls.py
 - Çalışma saatleri, koordinatlar, yorumlar, puanlar ve Google İşletme Profili URL'si doğrulanmadığı için eklenmedi. Bu bilgiler kurum müdüründen teyit edildikten sonra hem görünen içerikle hem yapısal veriyle tutarlı olarak eklenmelidir.
 - Kontrol: `python3 scripts/test_local_seo.py`. Başlık/açıklama özgünlüğü, canonical hedefleri, indeks ayarları, JSON-LD içeriği ve site haritası kontrol edilir.
 - Yayın sonrasında Google Search Console alan adı doğrulaması, site haritası gönderimi ve ana/kurs/iletişim sayfalarında URL denetimi yapılmalıdır. Google İşletme Profili kaydı kurum yetkilisiyle oluşturulmalı veya mevcut kayıt doğrulanmalıdır. Gerçek kurum fotoğrafları, güncel program bilgileri ve doğal kullanıcı yorumları zamanla tamamlanmalıdır. Sahte yorum veya sıralama garantisi kullanılmaz.
+
+## Eğitim görselleri ve güncel kurum bilgileri
+
+- Kurumun tam adı, posta kodu ve adresi `site-src/site.json` üzerinden yönetilir. Bu bilgi ortak alt bölüm, iletişim sayfası, harita ve JSON-LD kurum verilerine birlikte yansır.
+- Güncel adres: Kurtuluş Mahallesi, Yunus Emre Caddesi No:106, Kat:7, Daire:14, 26090 Odunpazarı / Eskişehir. Eski Asarcık Sokak, Doğruyol Plaza ve 8. kat ifadeleri kullanılmaz.
+- Sayfalara göre eğitim görselleri `assets/kuantum/egitim-gorselleri/` altındadır. `gorsel-kaynaklari.json` boyut ve kaynak türlerini kaydeder; yeni sahneler yapay zekâ ile oluşturulmuş temsilî görsellerdir, kurumun gerçek sınıflarını veya öğrencilerini göstermez.
+- 9. sınıf, 11. sınıf, mentörlük, deneme, 6 kişilik grup ve ana sayfa için altı yeni sahne vardır. 10. sınıf, 12. sınıf ve mezun YKS görselleri mevcut arşivden ayrı dosyalar olarak düzenlenmiştir.
+- İlgili kursun kartı ve ayrıntı sayfasında aynı görselin kullanılması amaçlıdır. Marka logoları ve kesintisiz kayan şeridin erişilebilir kopyaları korunur. Hakkımızda sayfasındaki sekiz eğitim sahnesi birbirinden farklıdır.
+- Görsel değiştirmek için ilgili şablondaki `img src` ve görsele bağlı `a href` birlikte güncellenmelidir. Yeni `srcset` yoksa eski dosyaları gösteren `srcset` bırakılmamalıdır. Resim boyutları ve `alt` metni de güncellenmelidir.
+- Ders programlarının kesin saatleri, yayın anlaşmaları, danışmanlık unvanları veya başarı sayıları teyit edilmeden eklenmez. Program bilgileri 6 kişilik gruplar, birebir soru çözümü, mentörlük ve Kuantum Mobil takibi üzerinden açıklanır.

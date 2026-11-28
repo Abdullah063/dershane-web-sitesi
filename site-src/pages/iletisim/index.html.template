@@ -223,7 +223,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 						</div>
 				</div>
 				<div class="elementor-element elementor-element-df6c5a0 elementor-widget elementor-widget-text-editor" data-id="df6c5a0" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-									<p>Aşağıdaki iletişim araçlarından istediğinizi kullanarak bize ulaşabilirsiniz.</p>								</div>
+									<p>{{business_name}} hakkında bilgi almak, eğitim programlarını görüşmek veya kurumumuzu ziyaret etmek için bize ulaşabilirsiniz.</p>								</div>
 				</div>
 		<div class="elementor-element elementor-element-dc9e886 e-con-full e-flex e-con e-child" data-id="dc9e886" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
 		<div class="elementor-element elementor-element-560884c e-con-full e-flex e-con e-child" data-id="560884c" data-element_type="container" data-e-type="container">

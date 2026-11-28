@@ -296,16 +296,14 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 				<div class="elementor-widget-container">
 
 		<div class="thim-ekit-single-course__image">
-			<img loading="lazy" width="1200" height="675" src="wp-content/uploads/2024/01/10-sinif-egitim-programi.webp" class="attachment-full size-full wp-image-35032" alt="" />		</div>
+			<img width="1672" height="941" alt="10. sınıf derslerine yönelik çalışma" loading="lazy" src="assets/kuantum/egitim-gorselleri/sinif-10.webp" class="attachment-full size-full wp-image-35032" />		</div>
 
 						</div>
 				</div>
 				<div class="elementor-element elementor-element-815ea15 elementor-invisible elementor-widget elementor-widget-thim-ekits-course-description" data-id="815ea15" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;slideInUp&quot;}" data-widget_type="thim-ekits-course-description.default">
 				<div class="elementor-widget-container">
 
-		<div class="thim-ekit-single-course__short-description">
-			<p>10. Sınıf Eğitim Programımız, öğrencilerin hem okul derslerindeki başarılarını artırmayı hem de üniversite sınavı için temel oluşturmayı hedefler. Hafta sonları müfredat odaklı dersler, hafta içi ise TYT hazırlık çalışmaları yapılır. Mentörlük sistemi, ödev takibi ve bire bir soru çözümleriyle öğrencilerimizin akademik gelişimini sürekli destekliyoruz.</p>
-		</div>
+		<div class="thim-ekit-single-course__short-description"><p>10. sınıfta okul konularını pekiştirirken önceki yıldan kalan eksikleri de ele alıyoruz. Matematik ve fen derslerinde konu anlatımı, uygulama ve birebir soru çözümüyle çalışma alışkanlığını güçlendiriyoruz.</p></div>
 
 						</div>
 				</div>
@@ -315,7 +313,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 		<div class="thim-ekits-button custom-button-hover btn-default">
 			<a href="iletisim/index.html" role="button">
 				<span class="button-content-wrapper">
-					<i aria-hidden="true" class="icon-align-right tk tk-arrow-right"></i>Şimdi Kayıt Ol!				</span>
+					<i aria-hidden="true" class="icon-align-right tk tk-arrow-right"></i>Program Hakkında Bilgi Al				</span>
 			</a>
 		</div>
 
@@ -338,25 +336,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 
 				<div id="panel-overview" class="course-tab-panel-overview ekits-content-course-tabs" aria-labelledby="tab-overview" role="tabpanel" tabindex="0" >
 
-<div class="course-description" id="learn-press-course-description">
-
-	<h3>10. Sınıf Programı</h3>
-<p>Öğrencilerimizin okul notlarını yüksekte tutmak, ders çalışma alışkınlıklarını geliştirecek yöntemleri düzenlediğimiz ve yeni nesil sorularla erken sınav deneyimini yaşattığımız programımız hafta sonları haftalık 12 saat ders ve hafta içi günlerinde 8 saat bire bir soru çözümü olacak şekilde uygulanmaktadır</p>
-<h3>10. Sınıf Program İçeriği</h3>
-<ul>
-<li>Müfredat ilerleme</li>
-<li>Yazılı hazırlık dersleri</li>
-<li>İki haftada bir işlenen konulardan deneme sınavı</li>
-<li>Mentörlük Sistemi</li>
-<li>Psikolojik destek</li>
-<li>Ödev takibi</li>
-<li>Bire bir soru çözümü</li>
-<li>Veli ile iletişim</li>
-<li>S.E.S. (Soru Eritme Saati)</li>
-<li>Kütüphane çalışması</li>
-</ul>
-
-</div>
+<div class="course-description" id="learn-press-course-description"><h3>10. Sınıf Programı</h3><p>10. sınıfta okul konularını pekiştirirken önceki yıldan kalan eksikleri de ele alıyoruz. Matematik ve fen derslerinde konu anlatımı, uygulama ve birebir soru çözümüyle çalışma alışkanlığını güçlendiriyoruz.</p><p>Matematik ve fen derslerinde yalnızca doğru cevaba değil, çözümün mantığına odaklanıyoruz. Okulda işlenen konuların düzenli tekrarı ve birebir soru çözümü programın temelini oluşturur.</p><h3>Programda Neler Var?</h3><ul><li>6 kişilik ders grupları</li><li>Konu anlatımı ve uygulama çalışmaları</li><li>Okul yazılılarına hazırlık</li><li>Birebir soru çözümü</li><li>Deneme sonuçlarının değerlendirilmesi</li><li>Kuantum Mobil ile ödev ve gelişim takibi</li><li>Mentörlük ve çalışma planı</li><li>Veli ile iletişim</li></ul><p>Güncel ders günleri, ders saatleri ve kayıt koşulları için kurumumuzla iletişime geçebilirsiniz.</p></div>
 				</div>
 
 				</div>			</div>
@@ -370,7 +350,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 		<div class="thim-ekits-button custom-button-hover btn-default">
 			<a href="iletisim/index.html" role="button">
 				<span class="button-content-wrapper">
-					<i aria-hidden="true" class="icon-align-right tk tk-arrow-right"></i>Şimdi Kayıt Ol!				</span>
+					<i aria-hidden="true" class="icon-align-right tk tk-arrow-right"></i>Program Hakkında Bilgi Al				</span>
 			</a>
 		</div>
 
@@ -386,7 +366,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 
 			<div class="thim-ekit-single-course__instructor__content">
 								<h4				class="thim-ekit-single-course__instructor__title">
-				<a href="ogretmen/kuantum/index.html"> <span class="instructor-display-name">admin</span></a>			</h4>
+				<a href="ogretmen/kuantum/index.html"> <span class="instructor-display-name">Kuantum Sayısal Akademi</span></a>			</h4>
 
 							<div class="thim-ekit-single-course__instructor__description">
 																			</div>
@@ -417,7 +397,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 		<div class="thim-ekits-button custom-button-hover btn-default">
 			<a href="iletisim/index.html" role="button">
 				<span class="button-content-wrapper">
-					<i aria-hidden="true" class="icon-align-right tk tk-arrow-right"></i>Şimdi Kayıt Ol!				</span>
+					<i aria-hidden="true" class="icon-align-right tk tk-arrow-right"></i>Program Hakkında Bilgi Al				</span>
 			</a>
 		</div>
 
@@ -438,9 +418,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 <div class="course-featured-review margin-bottom">
 	<div class="featured-review__title">Program Özeti</div>
 
-	<div class="featured-review__content">
-		<p>10. Sınıf Eğitim Programımız, öğrencilerin hem okul derslerindeki başarılarını artırmayı hem de üniversite sınavı için temel oluşturmayı hedefler. Hafta sonları müfredat odaklı dersler, hafta içi ise TYT hazırlık çalışmaları yapılır. Mentörlük sistemi, ödev takibi ve bire bir soru çözümleriyle öğrencilerimizin akademik gelişimini sürekli destekliyoruz.</p>
-	</div>
+	<div class="featured-review__content"><p>Matematik ve fen derslerinde yalnızca doğru cevaba değil, çözümün mantığına odaklanıyoruz. Okulda işlenen konuların düzenli tekrarı ve birebir soru çözümü programın temelini oluşturur.</p></div>
 </div>
 				</div>
 				</div>
@@ -518,7 +496,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 		<div class="elementor-element elementor-element-11820ad e-con-full e-flex e-con e-child" data-id="11820ad" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-715bce3 loop-image-course elementor-widget elementor-widget-thim-loop-item-featured-image" data-id="715bce3" data-element_type="widget" data-e-type="widget" data-widget_type="thim-loop-item-featured-image.default">
 																<a href="yks-hazirlik-kursu.html">
-							<img loading="lazy" width="1200" height="675" src="wp-content/uploads/2025/09/yks-hazirlik-programi.webp" class="attachment-full size-full wp-image-35208" alt="" srcset="wp-content/uploads/2025/09/yks-hazirlik-programi.webp 1200w, wp-content/uploads/2025/09/yks-hazirlik-programi-300x169.webp 300w, wp-content/uploads/2025/09/yks-hazirlik-programi-1024x576.webp 1024w, wp-content/uploads/2025/09/yks-hazirlik-programi-768x432.webp 768w, wp-content/uploads/2025/09/yks-hazirlik-programi-600x338.webp 600w" sizes="(max-width: 1200px) 100vw, 1200px" />								</a>
+							<img width="1672" height="941" alt="Mezun öğrenciler için YKS hazırlığı" loading="lazy" src="assets/kuantum/egitim-gorselleri/yks.webp" class="attachment-full size-full wp-image-35208" />								</a>
 															</div>
 				<div class="elementor-element elementor-element-332a095 elementor-view-stacked elementor-absolute loop-icon-hover elementor-shape-circle elementor-widget elementor-widget-icon" data-id="332a095" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="icon.default">
 							<div class="elementor-icon-wrapper">
@@ -545,7 +523,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 		<div class="elementor-element elementor-element-11820ad e-con-full e-flex e-con e-child" data-id="11820ad" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-715bce3 loop-image-course elementor-widget elementor-widget-thim-loop-item-featured-image" data-id="715bce3" data-element_type="widget" data-e-type="widget" data-widget_type="thim-loop-item-featured-image.default">
 																<a href="12-sinif-egitim-kursu.html">
-							<img width="1200" height="675" src="wp-content/uploads/2025/09/12-sinif-egitim-programi.webp" class="attachment-full size-full wp-image-35205" alt="" srcset="wp-content/uploads/2025/09/12-sinif-egitim-programi.webp 1200w, wp-content/uploads/2025/09/12-sinif-egitim-programi-300x169.webp 300w, wp-content/uploads/2025/09/12-sinif-egitim-programi-1024x576.webp 1024w, wp-content/uploads/2025/09/12-sinif-egitim-programi-768x432.webp 768w, wp-content/uploads/2025/09/12-sinif-egitim-programi-600x338.webp 600w" sizes="(max-width: 1200px) 100vw, 1200px" />								</a>
+							<img width="1672" height="941" alt="12. sınıf TYT ve AYT hazırlığı" src="assets/kuantum/egitim-gorselleri/sinif-12.webp" class="attachment-full size-full wp-image-35205" />								</a>
 															</div>
 				<div class="elementor-element elementor-element-332a095 elementor-view-stacked elementor-absolute loop-icon-hover elementor-shape-circle elementor-widget elementor-widget-icon" data-id="332a095" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="icon.default">
 							<div class="elementor-icon-wrapper">
@@ -572,7 +550,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 		<div class="elementor-element elementor-element-11820ad e-con-full e-flex e-con e-child" data-id="11820ad" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-715bce3 loop-image-course elementor-widget elementor-widget-thim-loop-item-featured-image" data-id="715bce3" data-element_type="widget" data-e-type="widget" data-widget_type="thim-loop-item-featured-image.default">
 																<a href="11-sinif-egitim-kursu.html">
-							<img width="1200" height="675" src="wp-content/uploads/2025/09/11-sinif-egitim-programi.webp" class="attachment-full size-full wp-image-35068" alt="" srcset="wp-content/uploads/2025/09/11-sinif-egitim-programi.webp 1200w, wp-content/uploads/2025/09/11-sinif-egitim-programi-300x169.webp 300w, wp-content/uploads/2025/09/11-sinif-egitim-programi-1024x576.webp 1024w, wp-content/uploads/2025/09/11-sinif-egitim-programi-768x432.webp 768w, wp-content/uploads/2025/09/11-sinif-egitim-programi-600x338.webp 600w" sizes="(max-width: 1200px) 100vw, 1200px" />								</a>
+							<img width="1672" height="941" alt="11. sınıf öğrencileri için fizik ve fen çalışması" src="assets/kuantum/egitim-gorselleri/sinif-11.webp" class="attachment-full size-full wp-image-35068" />								</a>
 															</div>
 				<div class="elementor-element elementor-element-332a095 elementor-view-stacked elementor-absolute loop-icon-hover elementor-shape-circle elementor-widget elementor-widget-icon" data-id="332a095" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="icon.default">
 							<div class="elementor-icon-wrapper">

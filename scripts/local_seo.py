@@ -32,7 +32,7 @@ def apply_seo(markup, path, source):
          'telephone':business['contact_tel'].removeprefix('tel:'),'email':business['contact_email'],
          'logo':domain+'/assets/kuantum/akademi-logo-atom-k.png',
          'image':domain+'/assets/kuantum/paylasim-atom-k.jpg',
-         'address':{'@type':'PostalAddress','streetAddress':business['address_street'],'addressLocality':business['address_locality'],'addressRegion':business['address_region'],'addressCountry':business['address_country']},
+         'address':{'@type':'PostalAddress','streetAddress':business['address_street'],'addressLocality':business['address_locality'],'addressRegion':business['address_region'],'addressCountry':business['address_country'],'postalCode':business['address_postal_code']},
          'hasMap':html.unescape(business['contact_map']),
          'areaServed':{'@type':'City','name':'Eskişehir'}}
     website={'@type':'WebSite','@id':domain+'/#website','url':domain+'/','name':business['business_name'],'inLanguage':'tr-TR','publisher':{'@id':org_id}}

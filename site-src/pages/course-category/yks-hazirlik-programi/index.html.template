@@ -226,7 +226,7 @@ var userSettings = {"url":"/","uid":"0","time":"1793818410","secure":"1"};
 			<div class="thim-ekits-course__inner lp-list-courses-no-css">		<div class="thim-ekits-course__item post-35041 lp_course type-lp_course status-publish has-post-thumbnail hentry course_category-tum-kurslar course_category-yks-hazirlik-programi course">
 					<div class="thim-ekits-course__thumbnail">
 			<a href="../../yks-hazirlik-kursu.html" 			   class="course-thumbnail">
-				<img loading="lazy" width="1200" height="675" src="../../wp-content/uploads/2025/09/yks-hazirlik-programi.webp" class="attachment-full size-full wp-image-35208" alt="" />			</a>
+				<img width="1672" height="941" alt="Mezun öğrenciler için YKS hazırlığı" loading="lazy" src="../../assets/kuantum/egitim-gorselleri/yks.webp" class="attachment-full size-full wp-image-35208" />			</a>
 					<a class="thim-ekits-course__read-more"
 		   href="../../yks-hazirlik-kursu.html" >
 					</a>

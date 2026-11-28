@@ -297,16 +297,14 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 				<div class="elementor-widget-container">
 
 		<div class="thim-ekit-single-course__image">
-			<img loading="lazy" width="1200" height="675" src="../../wp-content/uploads/2025/09/yks-hazirlik-programi.webp" class="attachment-full size-full wp-image-35208" alt="" />		</div>
+			<img width="1672" height="941" alt="Mezun öğrenciler için YKS hazırlığı" loading="lazy" src="../../assets/kuantum/egitim-gorselleri/yks.webp" class="attachment-full size-full wp-image-35208" />		</div>
 
 						</div>
 				</div>
 				<div class="elementor-element elementor-element-815ea15 elementor-invisible elementor-widget elementor-widget-thim-ekits-course-description" data-id="815ea15" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;slideInUp&quot;}" data-widget_type="thim-ekits-course-description.default">
 				<div class="elementor-widget-container">
 
-		<div class="thim-ekit-single-course__short-description">
-			<p>YKS Hazırlık Programımız, mezun durumdaki öğrencilere yönelik yoğunlaştırılmış bir eğitim sunar. Hafta içi 20 saat ders ve öğleden sonra bire bir çalışmalar, hafta sonu ise deneme sınavlarıyla öğrencilerimizi sınava hazırlıyoruz. Özel geliştirdiğimiz mentörlük sistemi, psikolojik destek ve planlı çalışma programlarıyla öğrencilerimizin sınav başarısını maksimize ediyoruz.</p>
-		</div>
+		<div class="thim-ekit-single-course__short-description"><p>Mezun öğrenciler için TYT ve AYT hazırlığını mevcut seviyeden başlayarak planlıyoruz. Önceki sınav deneyimini değerlendiriyor; konu eksiği, soru çözümü ve deneme analizini aynı programda birleştiriyoruz.</p></div>
 
 						</div>
 				</div>
@@ -316,7 +314,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 		<div class="thim-ekits-button custom-button-hover btn-default">
 			<a href="../../iletisim/index.html" role="button">
 				<span class="button-content-wrapper">
-					<i aria-hidden="true" class="icon-align-right tk tk-arrow-right"></i>Şimdi Kayıt Ol!				</span>
+					<i aria-hidden="true" class="icon-align-right tk tk-arrow-right"></i>Program Hakkında Bilgi Al				</span>
 			</a>
 		</div>
 
@@ -339,30 +337,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 
 				<div id="panel-overview" class="course-tab-panel-overview ekits-content-course-tabs" aria-labelledby="tab-overview" role="tabpanel" tabindex="0" >
 
-<div class="course-description" id="learn-press-course-description">
-
-	<h3>YKS Hazırlık Programı</h3>
-<p>Öğrencilerimizi Türkiye&#8217;nin en iyi yayınevi markalarına yazarlık yapan sınava hazırlık sürecini en iyi bilen ve deneyimlemiş olan öğretmen kadromuzla, etkin ders işleyiş yöntemi ve yeni nesil testler ile uygulama metotları üzerinden sınava hazırlıyoruz.</p>
-<p>YKS hazırlık sürecinde üniversite adaylarının bu süreçte zorlanma nedenleri doğru bir rehberlik desteği alamadıklarından kaynaklanmaktadır. Bizde bu eksikliği en iyi şekilde tamamlaya bilmek adına Türkiye&#8217;de sadece kendi kurumumuzda uygulamış olduğumuz Mentörlük sistemini geliştirdik. Bu sistemin içerisinde alanında uzman PDR ve Psikoloji mezunu rehber öğretmenlerimiz yer almaktadırlar. Bu sistemde temel amacımız öğrenciyi kolaylaştırıp, sınav sürecine uyumunu sağlamaktır.</p>
-<p>Öğrencinin sınava hazırlanmasında başarısının artmasını amaçlayan, öncelikle öğrencinin öğrenme stilini belirleyip güçlü ve zayıf yönlerini göstererek öğrencinin düzenli, planlı programlı çalışmasını sağlayan ve bunu disiplinli, sistemli takip eden bir rehberlik hizmetidir.</p>
-<p>Programımız hafta içi gündüz 20 saat ders, öğleden sonra ise 15:00 &#8211; 19:00 saatleri aralığında bire bir soru çözümü, ekstra kurs. Hafta sonları ise deneme sınavları uygulanmaktadır.</p>
-<h3>YKS Hazırlık Program İçeriği</h3>
-<ul>
-<li>Her hafta bir TYT ve bir AYT olmak üzere deneme sınavları</li>
-<li>Düzey belirleme sınavı ve işlenen konulardan tarama sınavları</li>
-<li>Gerçek sınav provası</li>
-<li>Mentörlük Sistemi</li>
-<li>Bire bir soru çözümü</li>
-<li>Ödev takibi</li>
-<li>Psikolojik destek</li>
-<li>Veli ile iletişim</li>
-<li>Ekstra Kurs Programı</li>
-<li>S.E.S. (Soru Eritme Saati)</li>
-<li>Kütüphane çalışması</li>
-<li>Kamp programı</li>
-</ul>
-
-</div>
+<div class="course-description" id="learn-press-course-description"><h3>Mezun YKS Hazırlık Programı</h3><p>Mezun öğrenciler için TYT ve AYT hazırlığını mevcut seviyeden başlayarak planlıyoruz. Önceki sınav deneyimini değerlendiriyor; konu eksiği, soru çözümü ve deneme analizini aynı programda birleştiriyoruz.</p><p>Yeni hazırlık dönemini önceki yılın tekrarı olmaktan çıkarıp ihtiyaçlara göre planlıyoruz. Her denemede konu bilgisi ve çözüm alışkanlıkları değerlendirilerek bir sonraki çalışmanın öncelikleri belirlenir.</p><h3>Programda Neler Var?</h3><ul><li>6 kişilik ders grupları</li><li>Konu anlatımı ve uygulama çalışmaları</li><li>TYT ve AYT konu çalışmaları</li><li>Birebir soru çözümü</li><li>Deneme sonuçlarının değerlendirilmesi</li><li>Kuantum Mobil ile ödev ve gelişim takibi</li><li>Mentörlük ve çalışma planı</li><li>Veli ile iletişim</li></ul><p>Güncel ders günleri, ders saatleri ve kayıt koşulları için kurumumuzla iletişime geçebilirsiniz.</p></div>
 				</div>
 
 				</div>			</div>
@@ -376,7 +351,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 		<div class="thim-ekits-button custom-button-hover btn-default">
 			<a href="../../iletisim/index.html" role="button">
 				<span class="button-content-wrapper">
-					<i aria-hidden="true" class="icon-align-right tk tk-arrow-right"></i>Şimdi Kayıt Ol!				</span>
+					<i aria-hidden="true" class="icon-align-right tk tk-arrow-right"></i>Program Hakkında Bilgi Al				</span>
 			</a>
 		</div>
 
@@ -392,7 +367,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 
 			<div class="thim-ekit-single-course__instructor__content">
 								<h4				class="thim-ekit-single-course__instructor__title">
-				<a href="../../ogretmen/kuantum/index.html"> <span class="instructor-display-name">admin</span></a>			</h4>
+				<a href="../../ogretmen/kuantum/index.html"> <span class="instructor-display-name">Kuantum Sayısal Akademi</span></a>			</h4>
 
 							<div class="thim-ekit-single-course__instructor__description">
 																			</div>
@@ -423,7 +398,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 		<div class="thim-ekits-button custom-button-hover btn-default">
 			<a href="../../iletisim/index.html" role="button">
 				<span class="button-content-wrapper">
-					<i aria-hidden="true" class="icon-align-right tk tk-arrow-right"></i>Şimdi Kayıt Ol!				</span>
+					<i aria-hidden="true" class="icon-align-right tk tk-arrow-right"></i>Program Hakkında Bilgi Al				</span>
 			</a>
 		</div>
 
@@ -444,11 +419,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 <div class="course-featured-review margin-bottom">
 	<div class="featured-review__title">Program Özeti</div>
 
-	<div class="featured-review__content">
-		<p>Tavsiye üzerine geldim, gerçekten söyledikleri her şeyi yaptılar ve hedefime ulaştım. En büyük korkum, dershanelerde öğrencilerin başarı seviyelerine göre öğretmen ayırmalarıydı. Sadece iyi öğrencilerle ilgilenirler diye endişeliydim. Ancak normal bir Anadolu lisesinden gelmeme rağmen aynı kaliteli öğretmenler bize de ders verdi. Hatta rehberlik ve ek ders desteği bizlere daha fazla sunuldu. Kesinlikle Kuantum Sayısal Akademi’de gidebileceğiniz en iyi kurumlardan biri. Seneye kardeşimi de yazdıracağız.</br></p>
-<p style="text-align: right"><em><strong>Samet Öztürk</strong></em><br />
-<em>Öğrenci</em></p>
-	</div>
+	<div class="featured-review__content"><p>Yeni hazırlık dönemini önceki yılın tekrarı olmaktan çıkarıp ihtiyaçlara göre planlıyoruz. Her denemede konu bilgisi ve çözüm alışkanlıkları değerlendirilerek bir sonraki çalışmanın öncelikleri belirlenir.</p></div>
 </div>
 				</div>
 				</div>
@@ -526,7 +497,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 		<div class="elementor-element elementor-element-11820ad e-con-full e-flex e-con e-child" data-id="11820ad" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-715bce3 loop-image-course elementor-widget elementor-widget-thim-loop-item-featured-image" data-id="715bce3" data-element_type="widget" data-e-type="widget" data-widget_type="thim-loop-item-featured-image.default">
 																<a href="../../12-sinif-egitim-kursu.html">
-							<img width="1200" height="675" src="../../wp-content/uploads/2025/09/12-sinif-egitim-programi.webp" class="attachment-full size-full wp-image-35205" alt="" srcset="../../wp-content/uploads/2025/09/12-sinif-egitim-programi.webp 1200w, ../../wp-content/uploads/2025/09/12-sinif-egitim-programi-300x169.webp 300w, ../../wp-content/uploads/2025/09/12-sinif-egitim-programi-1024x576.webp 1024w, ../../wp-content/uploads/2025/09/12-sinif-egitim-programi-768x432.webp 768w, ../../wp-content/uploads/2025/09/12-sinif-egitim-programi-600x338.webp 600w" sizes="(max-width: 1200px) 100vw, 1200px" />								</a>
+							<img width="1672" height="941" alt="12. sınıf TYT ve AYT hazırlığı" src="../../assets/kuantum/egitim-gorselleri/sinif-12.webp" class="attachment-full size-full wp-image-35205" />								</a>
 															</div>
 				<div class="elementor-element elementor-element-332a095 elementor-view-stacked elementor-absolute loop-icon-hover elementor-shape-circle elementor-widget elementor-widget-icon" data-id="332a095" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="icon.default">
 							<div class="elementor-icon-wrapper">
@@ -553,7 +524,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 		<div class="elementor-element elementor-element-11820ad e-con-full e-flex e-con e-child" data-id="11820ad" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-715bce3 loop-image-course elementor-widget elementor-widget-thim-loop-item-featured-image" data-id="715bce3" data-element_type="widget" data-e-type="widget" data-widget_type="thim-loop-item-featured-image.default">
 																<a href="../../11-sinif-egitim-kursu.html">
-							<img width="1200" height="675" src="../../wp-content/uploads/2025/09/11-sinif-egitim-programi.webp" class="attachment-full size-full wp-image-35068" alt="" srcset="../../wp-content/uploads/2025/09/11-sinif-egitim-programi.webp 1200w, ../../wp-content/uploads/2025/09/11-sinif-egitim-programi-300x169.webp 300w, ../../wp-content/uploads/2025/09/11-sinif-egitim-programi-1024x576.webp 1024w, ../../wp-content/uploads/2025/09/11-sinif-egitim-programi-768x432.webp 768w, ../../wp-content/uploads/2025/09/11-sinif-egitim-programi-600x338.webp 600w" sizes="(max-width: 1200px) 100vw, 1200px" />								</a>
+							<img width="1672" height="941" alt="11. sınıf öğrencileri için fizik ve fen çalışması" src="../../assets/kuantum/egitim-gorselleri/sinif-11.webp" class="attachment-full size-full wp-image-35068" />								</a>
 															</div>
 				<div class="elementor-element elementor-element-332a095 elementor-view-stacked elementor-absolute loop-icon-hover elementor-shape-circle elementor-widget elementor-widget-icon" data-id="332a095" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="icon.default">
 							<div class="elementor-icon-wrapper">
@@ -580,7 +551,7 @@ var lpGlobalSettings = {"siteurl":"https://kuantumsayisalakademi.com","ajax":"",
 		<div class="elementor-element elementor-element-11820ad e-con-full e-flex e-con e-child" data-id="11820ad" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-715bce3 loop-image-course elementor-widget elementor-widget-thim-loop-item-featured-image" data-id="715bce3" data-element_type="widget" data-e-type="widget" data-widget_type="thim-loop-item-featured-image.default">
 																<a href="../../10-sinif-egitim-kursu.html">
-							<img fetchpriority="high" width="1200" height="675" src="../../wp-content/uploads/2024/01/10-sinif-egitim-programi.webp" class="attachment-full size-full wp-image-35032" alt="" srcset="../../wp-content/uploads/2024/01/10-sinif-egitim-programi.webp 1200w, ../../wp-content/uploads/2024/01/10-sinif-egitim-programi-300x169.webp 300w, ../../wp-content/uploads/2024/01/10-sinif-egitim-programi-1024x576.webp 1024w, ../../wp-content/uploads/2024/01/10-sinif-egitim-programi-768x432.webp 768w, ../../wp-content/uploads/2024/01/10-sinif-egitim-programi-600x338.webp 600w" sizes="(max-width: 1200px) 100vw, 1200px" />								</a>
+							<img width="1672" height="941" alt="10. sınıf derslerine yönelik çalışma" fetchpriority="high" src="../../assets/kuantum/egitim-gorselleri/sinif-10.webp" class="attachment-full size-full wp-image-35032" />								</a>
 															</div>
 				<div class="elementor-element elementor-element-332a095 elementor-view-stacked elementor-absolute loop-icon-hover elementor-shape-circle elementor-widget elementor-widget-icon" data-id="332a095" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="icon.default">
 							<div class="elementor-icon-wrapper">

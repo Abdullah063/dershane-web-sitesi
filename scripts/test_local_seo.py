@@ -39,6 +39,9 @@ class LocalSEO(unittest.TestCase):
                 graph=json.loads(parsed.data)['@graph'];org=graph[0]
                 self.assertEqual(org['telephone'],business['contact_tel'].removeprefix('tel:'))
                 self.assertEqual(org['address']['addressRegion'],'Eskişehir')
+                self.assertEqual(org['name'],business['business_name'])
+                self.assertEqual(org['address']['streetAddress'],business['address_street'])
+                self.assertEqual(org['address']['postalCode'],business['address_postal_code'])
                 for unknown in ('aggregateRating','review','openingHours','openingHoursSpecification','geo'):
                     self.assertNotIn(unknown,org)
                 if primary==path and settings['index']:

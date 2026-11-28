@@ -228,11 +228,11 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 					<div class="e-gallery-image elementor-gallery-item__image" data-thumbnail="../wp-content/uploads/2024/12/tyt-5-altin-kural-300x169.webp" data-width="300" data-height="169" aria-label="" role="img" ></div>
 											<div class="elementor-gallery-item__overlay"></div>
 														</a>
-							<a class="e-gallery-item elementor-gallery-item elementor-animated-content" href="../wp-content/uploads/2025/10/akademi-ogrenci_02.webp" data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="86a5862" data-elementor-lightbox-title="akademi-ogrenci_02" data-kuantum-lightbox-id="35579">
+							<a class="e-gallery-item elementor-gallery-item elementor-animated-content" href="../assets/kuantum/egitim-gorselleri/kurum.webp" data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="86a5862" data-elementor-lightbox-title="akademi-ogrenci_02" data-kuantum-lightbox-id="35579">
 					<div class="e-gallery-image elementor-gallery-item__image" data-thumbnail="../wp-content/uploads/2025/10/akademi-ogrenci_02-300x300.webp" data-width="300" data-height="300" aria-label="" role="img" ></div>
 											<div class="elementor-gallery-item__overlay"></div>
 														</a>
-							<a class="e-gallery-item elementor-gallery-item elementor-animated-content" href="../wp-content/uploads/2025/10/akademi-ogrenci_01.webp" data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="86a5862" data-elementor-lightbox-title="akademi-ogrenci_01" data-kuantum-lightbox-id="35578">
+							<a class="e-gallery-item elementor-gallery-item elementor-animated-content" href="../assets/kuantum/egitim-gorselleri/kurum.webp" data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="86a5862" data-elementor-lightbox-title="akademi-ogrenci_01" data-kuantum-lightbox-id="35578">
 					<div class="e-gallery-image elementor-gallery-item__image" data-thumbnail="../wp-content/uploads/2025/10/akademi-ogrenci_01-300x300.webp" data-width="300" data-height="300" aria-label="" role="img" ></div>
 											<div class="elementor-gallery-item__overlay"></div>
 														</a>
@@ -296,7 +296,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 		<div class="elementor-element elementor-element-7aeb5fb e-con-full e-flex e-con e-child" data-id="7aeb5fb" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
 		<div class="elementor-element elementor-element-aacf5f6 e-con-full e-flex e-con e-child" data-id="aacf5f6" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
 				<div class="elementor-element elementor-element-f492664 elementor-widget elementor-widget-heading" data-id="f492664" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-					<h4 class="elementor-heading-title elementor-size-default">Güçlü Bir Eğitim Ağının Parçası Olun!</h4>				</div>
+					<h4 class="elementor-heading-title elementor-size-default">Eğitim Hedefinizi Birlikte Planlayalım</h4>				</div>
 				<div class="elementor-element elementor-element-f54cd75 physc-scroll-swiper elementor-widget elementor-widget-image-carousel" data-id="f54cd75" data-element_type="widget" data-e-type="widget" data-settings="{&quot;slides_to_show&quot;:&quot;5&quot;,&quot;slides_to_show_tablet&quot;:&quot;4&quot;,&quot;slides_to_show_mobile&quot;:&quot;3&quot;,&quot;slides_to_scroll&quot;:&quot;1&quot;,&quot;navigation&quot;:&quot;none&quot;,&quot;image_spacing_custom&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:70,&quot;sizes&quot;:[]},&quot;image_spacing_custom_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:50,&quot;sizes&quot;:[]},&quot;image_spacing_custom_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:20,&quot;sizes&quot;:[]},&quot;infinite&quot;:&quot;yes&quot;,&quot;speed&quot;:500}" data-widget_type="image-carousel.default">
 							<div class="elementor-image-carousel-wrapper swiper" role="region" aria-roledescription="carousel" aria-label="Image Carousel" dir="ltr">
 			<div class="elementor-image-carousel swiper-wrapper" aria-live="polite">
@@ -340,7 +340,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 							 role="tabpanel"
 							 aria-labelledby="item-acc-ff79cb6-1"
 							 tabindex="0" >
-							<p>Kuantum Sayısal Akademi, 9, 10, 11 ve 12. sınıf eğitim programları, YKS Hazırlık Programları ile geniş bir yelpazede eğitim hizmeti sunar. Ayrıca mezun gruplarımız da mevcuttur.</p>						</div>
+							<p>9, 10, 11 ve 12. sınıf öğrencilerine okula destek, 12. sınıf ve mezun öğrencilerimize TYT–AYT hazırlık programları sunuyoruz. Ders gruplarımız 6 kişiliktir.</p>						</div>
 					</div>
 
 
@@ -360,7 +360,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 							 role="tabpanel"
 							 aria-labelledby="item-acc-ff79cb6-2"
 							 tabindex="-1" hidden>
-							<p class="p1">Şubemizde Türkçe, Matematik, Geometri, Fizik, Kimya, Biyoloji, Tarih ve Coğrafya gibi tüm ana derslerde <span class="s1"><b>alanında uzman, deneyimli ve sınav formatlarına hakim</b></span> öğretmen kadromuz bulunmaktadır.</p>						</div>
+							<p class="p1">Matematik, geometri, fizik, kimya ve biyoloji derslerine odaklanıyoruz. Sınıfınıza ve hedefinize uygun ders kapsamı için programlarımızı inceleyebilir, kurumumuzdan bilgi alabilirsiniz.</p>						</div>
 					</div>
 
 
@@ -380,7 +380,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 							 role="tabpanel"
 							 aria-labelledby="item-acc-ff79cb6-3"
 							 tabindex="-1" hidden>
-							<p class="p1">Öğrencilerimizin gelişimini düzenli takip edebilmek için şubemizde <span class="s1"><b>her hafta deneme sınavı uygulanmakta</b></span>, sonuçlar ayrıntılı analizlerle velilerimizle paylaşılmaktadır.</p>						</div>
+							<p class="p1">Deneme sonuçlarını konu bilgisi ve zaman kullanımı açısından değerlendiriyoruz. Güncel deneme takvimi ve katılım bilgilerini kurumumuzdan öğrenebilirsiniz.</p>						</div>
 					</div>
 
 
@@ -400,7 +400,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 							 role="tabpanel"
 							 aria-labelledby="item-acc-ff79cb6-4"
 							 tabindex="-1" hidden>
-							<p class="p1">Evet, her öğrencimize özel birebir etüt programları ve <span class="s1"><b>psikolojik danışmanlık destekli rehberlik hizmeti</b></span> sunuyoruz. Hedef belirleme, motivasyon ve sınav kaygısı gibi alanlarda profesyonel destek veriyoruz.</p>						</div>
+							<p class="p1">Birebir soru çözümü ve mentörlük desteğiyle öğrencinin zorlandığı konuları ele alıyoruz. Çalışma planı, ödev takibi ve hedef belirleme sürecini birlikte yürütüyoruz.</p>						</div>
 					</div>
 
 
@@ -431,20 +431,21 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 		<div class="elementor-element elementor-element-9d7b437 e-con-full elementor-hidden-mobile e-flex e-con e-child" data-id="9d7b437" data-element_type="container" data-e-type="container">
 		<div class="elementor-element elementor-element-d586716 e-con-full animated-slow e-flex elementor-invisible e-con e-child" data-id="d586716" data-element_type="container" data-e-type="container" data-settings="{&quot;animation&quot;:&quot;ekit--slide-right&quot;}">
 				<div class="elementor-element elementor-element-bccec9e elementor-widget elementor-widget-image" data-id="bccec9e" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-															<img fetchpriority="high" decoding="async" width="600" height="600" src="../wp-content/uploads/2025/10/akademi-ogrenci_01.webp" class="elementor-animation-hang attachment-large size-large wp-image-35578" alt="" srcset="../wp-content/uploads/2025/10/akademi-ogrenci_01.webp 600w, ../wp-content/uploads/2025/10/akademi-ogrenci_01-300x300.webp 300w, ../wp-content/uploads/2025/10/akademi-ogrenci_01-150x150.webp 150w, ../wp-content/uploads/2025/10/akademi-ogrenci_01-100x100.webp 100w" sizes="(max-width: 600px) 100vw, 600px" />															</div>
+															<img width="1672" height="941" alt="Eğitim programına ait temsili grup dersi görseli" fetchpriority="high" decoding="async" src="../assets/kuantum/egitim-gorselleri/kurum.webp" class="elementor-animation-hang attachment-large size-large wp-image-35578" />															</div>
 				<div class="elementor-element elementor-element-827101d elementor-widget elementor-widget-image" data-id="827101d" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-															<img decoding="async" width="600" height="600" src="../wp-content/uploads/2025/10/akademi-ogrenci_02.webp" class="elementor-animation-hang attachment-large size-large wp-image-35579" alt="" srcset="../wp-content/uploads/2025/10/akademi-ogrenci_02.webp 600w, ../wp-content/uploads/2025/10/akademi-ogrenci_02-300x300.webp 300w, ../wp-content/uploads/2025/10/akademi-ogrenci_02-150x150.webp 150w, ../wp-content/uploads/2025/10/akademi-ogrenci_02-100x100.webp 100w" sizes="(max-width: 600px) 100vw, 600px" />															</div>
+															<img width="1122" height="1402" alt="Eğitim programına ait temsili mentörlük görseli" decoding="async" src="../assets/kuantum/egitim-gorselleri/mentorluk.webp" class="elementor-animation-hang attachment-large size-large wp-image-35579" />															</div>
 				</div>
 		<div class="elementor-element elementor-element-9929b54 e-con-full animated-slow e-flex elementor-invisible e-con e-child" data-id="9929b54" data-element_type="container" data-e-type="container" data-settings="{&quot;animation&quot;:&quot;ekit--slide-left&quot;}">
 				<div class="elementor-element elementor-element-453a24b elementor-widget elementor-widget-image" data-id="453a24b" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-															<img decoding="async" width="600" height="978" src="../wp-content/uploads/2025/10/akademi-ogrenci_03.webp" class="elementor-animation-hang attachment-large size-large wp-image-35583" alt="" srcset="../wp-content/uploads/2025/10/akademi-ogrenci_03.webp 600w, ../wp-content/uploads/2025/10/akademi-ogrenci_03-184x300.webp 184w" sizes="(max-width: 600px) 100vw, 600px" />															</div>
+															<img width="1672" height="941" alt="Eğitim programına ait temsili deneme sınavı görseli" decoding="async" src="../assets/kuantum/egitim-gorselleri/deneme.webp" class="elementor-animation-hang attachment-large size-large wp-image-35583" />															</div>
 				</div>
 				</div>
 				</div>
 					</div>
 				</div>
 				</div>
-		{{include:footer}}
+		<p class="kuantum-visual-note">Eğitim programlarını anlatan görseller temsilidir.</p>
+{{include:footer}}
 <div id="back-to-top" class="btn-back-to-top high-bottom"><i class="tk tk-arrow-up"></i></div>
 
 <style type="text/css">

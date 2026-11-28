@@ -225,7 +225,7 @@ var userSettings = {"url":"/","uid":"0","time":"1793818181","secure":"1"};
 			<div class="thim-ekits-course__inner lp-list-courses-no-css">		<div class="thim-ekits-course__item post-35041 lp_course type-lp_course status-publish has-post-thumbnail hentry course_category-tum-kurslar course_category-yks-hazirlik-programi course">
 					<div class="thim-ekits-course__thumbnail">
 			<a href="9-sinif-egitim-kursu.html" 			   class="course-thumbnail">
-				<img loading="lazy" width="1200" height="675" src="assets/kuantum/fotograflar/10-sinif-foto.png" alt="9. Sınıf Eğitim Kursu" style="aspect-ratio:16/9;object-fit:cover">			</a>
+				<img width="1672" height="941" alt="10. sınıf derslerine yönelik çalışma" loading="lazy" src="assets/kuantum/egitim-gorselleri/sinif-10.webp" style="aspect-ratio:16/9;object-fit:cover">			</a>
 					<a class="thim-ekits-course__read-more"
 		   href="9-sinif-egitim-kursu.html" >
 					</a>
@@ -240,7 +240,7 @@ var userSettings = {"url":"/","uid":"0","time":"1793818181","secure":"1"};
 <div class="thim-ekits-course__item post-35041 lp_course type-lp_course status-publish has-post-thumbnail hentry course_category-tum-kurslar course_category-yks-hazirlik-programi course">
 					<div class="thim-ekits-course__thumbnail">
 			<a href="10-sinif-egitim-kursu.html" 			   class="course-thumbnail">
-				<img loading="lazy" width="1200" height="675" src="wp-content/uploads/2024/01/10-sinif-egitim-programi.webp" class="attachment-full size-full wp-image-35032" alt="" />			</a>
+				<img width="1672" height="941" alt="10. sınıf derslerine yönelik çalışma" loading="lazy" src="assets/kuantum/egitim-gorselleri/sinif-10.webp" class="attachment-full size-full wp-image-35032" />			</a>
 					<a class="thim-ekits-course__read-more"
 		   href="10-sinif-egitim-kursu.html" >
 					</a>
@@ -256,7 +256,7 @@ var userSettings = {"url":"/","uid":"0","time":"1793818181","secure":"1"};
 				<div class="thim-ekits-course__item post-35041 lp_course type-lp_course status-publish has-post-thumbnail hentry course_category-tum-kurslar course_category-yks-hazirlik-programi course">
 					<div class="thim-ekits-course__thumbnail">
 			<a href="11-sinif-egitim-kursu.html" 			   class="course-thumbnail">
-				<img loading="lazy" width="1200" height="675" src="wp-content/uploads/2025/09/11-sinif-egitim-programi.webp" class="attachment-full size-full wp-image-35068" alt="" />			</a>
+				<img width="1672" height="941" alt="11. sınıf öğrencileri için fizik ve fen çalışması" loading="lazy" src="assets/kuantum/egitim-gorselleri/sinif-11.webp" class="attachment-full size-full wp-image-35068" />			</a>
 					<a class="thim-ekits-course__read-more"
 		   href="11-sinif-egitim-kursu.html" >
 					</a>
@@ -272,7 +272,7 @@ var userSettings = {"url":"/","uid":"0","time":"1793818181","secure":"1"};
 				<div class="thim-ekits-course__item post-35041 lp_course type-lp_course status-publish has-post-thumbnail hentry course_category-tum-kurslar course_category-yks-hazirlik-programi course">
 					<div class="thim-ekits-course__thumbnail">
 			<a href="12-sinif-egitim-kursu.html" 			   class="course-thumbnail">
-				<img loading="lazy" width="1200" height="675" src="wp-content/uploads/2025/09/12-sinif-egitim-programi.webp" class="attachment-full size-full wp-image-35205" alt="" />			</a>
+				<img width="1672" height="941" alt="12. sınıf TYT ve AYT hazırlığı" loading="lazy" src="assets/kuantum/egitim-gorselleri/sinif-12.webp" class="attachment-full size-full wp-image-35205" />			</a>
 					<a class="thim-ekits-course__read-more"
 		   href="12-sinif-egitim-kursu.html" >
 					</a>
@@ -288,7 +288,7 @@ var userSettings = {"url":"/","uid":"0","time":"1793818181","secure":"1"};
 				<div class="thim-ekits-course__item post-35041 lp_course type-lp_course status-publish has-post-thumbnail hentry course_category-tum-kurslar course_category-yks-hazirlik-programi course">
 					<div class="thim-ekits-course__thumbnail">
 			<a href="yks-hazirlik-kursu.html" 			   class="course-thumbnail">
-				<img loading="lazy" width="1200" height="675" src="wp-content/uploads/2025/09/yks-hazirlik-programi.webp" class="attachment-full size-full wp-image-35208" alt="" />			</a>
+				<img width="1672" height="941" alt="Mezun öğrenciler için YKS hazırlığı" loading="lazy" src="assets/kuantum/egitim-gorselleri/yks.webp" class="attachment-full size-full wp-image-35208" />			</a>
 					<a class="thim-ekits-course__read-more"
 		   href="yks-hazirlik-kursu.html" >
 					</a>
