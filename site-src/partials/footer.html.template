@@ -1,5 +1,6 @@
-<aside id="analytics-consent" aria-label="Analitik çerez tercihleri" hidden>
-	<p>Ziyaretleri ölçmek için Google Analytics çerezlerine izin veriyor musunuz?</p>
+<aside id="analytics-consent" aria-labelledby="analytics-consent-title" hidden>
+	<strong id="analytics-consent-title">Çerez tercihleri</strong>
+	<p>İzin verirseniz hangi sayfaların ziyaret edildiğini ölçmek için Google Analytics çerezlerini kullanacağız.</p>
 	<div>
 		<button type="button" data-choice="denied">Reddet</button>
 		<button type="button" data-choice="granted">Kabul et</button>
