@@ -1,0 +1,12 @@
+<section class="kuantum-info kuantum-parent" id="veli-takip-sistemi" aria-labelledby="veli-takip-title">
+ <div class="kuantum-info-inner kuantum-parent-layout">
+  <div class="kuantum-app-visual"><div class="kuantum-iphone"><img src="{{root}}assets/kuantum/kurum-fotograflari/kuantum-mobil.webp" width="1170" height="2532" alt="Kuantum Mobil öğrenci ekranı: ders programı, denemeler, kaynaklar ve ödevler" loading="lazy" decoding="async"></div></div>
+  <div><p class="kuantum-eyebrow">Öğrenci • Veli • Öğretmen</p><h2 id="veli-takip-title">Kuantum Akıllı Veli Takip Sistemi</h2><p class="kuantum-lead">Öğrencinin eğitim yolculuğu, düzenli takip ve açık iletişimle birlikte ilerler.</p>
+   <dl class="kuantum-feature-list">
+    <div><dt>Anlık devamsızlık bildirimi</dt><dd>Öğrencinin derse giriş ve çıkış saatleri veliye anında iletilir.</dd></div>
+    <div><dt>Sınav ve ödev takibi</dt><dd>Deneme sonuçları ve ödev durumları dijital ortamda raporlanır; öğrencinin gelişimi takip edilir.</dd></div>
+    <div><dt>Şeffaf iletişim ağı</dt><dd>Öğretmen ve veli arasında kesintisiz, düzenli bilgilendirme sağlanır.</dd></div>
+   </dl><a class="kuantum-content-link" href="{{root}}iletisim/index.html">Takip sistemi hakkında bilgi alın</a>
+  </div>
+ </div>
+</section>

@@ -1,0 +1,13 @@
+<section class="kuantum-info kuantum-campus" id="kurum-olanaklari" aria-labelledby="kurum-olanaklari-title">
+ <div class="kuantum-info-inner">
+  <p class="kuantum-eyebrow">Odunpazarı’nda öğrenmeye alan açıyoruz</p>
+  <h2 id="kurum-olanaklari-title">Derse odaklan, kendine zaman ayır</h2>
+  <p class="kuantum-lead">6 kişilik sınıflar, çalışma alanları ve ders aralarında nefes alabileceğin bir ortam.</p>
+  <div class="kuantum-campus-photos"><figure><img src="{{root}}assets/kuantum/kurum-fotograflari/derslik.webp" srcset="{{root}}assets/kuantum/kurum-fotograflari/derslik-768.webp 768w, {{root}}assets/kuantum/kurum-fotograflari/derslik.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" width="1600" height="1200" alt="Kuantum Sayısal Akademi’de 6 kişilik ders grupları için hazırlanan sınıf" decoding="async" loading="lazy"><figcaption>6 kişilik ders grupları için hazırlanan sınıfımız</figcaption></figure><figure><img src="{{root}}assets/kuantum/kurum-fotograflari/mola-alani.webp" srcset="{{root}}assets/kuantum/kurum-fotograflari/mola-alani-768.webp 576w, {{root}}assets/kuantum/kurum-fotograflari/mola-alani.webp 1200w" sizes="(max-width: 767px) 100vw, 50vw" width="1200" height="1600" alt="Kuantum Sayısal Akademi’de ders aralarında kullanılan mola alanı" decoding="async" loading="lazy"><figcaption>Ders aralarında kullanılan mola alanımız</figcaption></figure></div>
+  <div class="kuantum-campus-columns">
+   <article><h3>Geniş ve modern kütüphane</h3><p>Uzun süreli çalışmaya uygun, ergonomik ve sessiz alanlarda odaklanmayı destekliyoruz. Hedef odaklı akranlarla disiplinli bir ortamda düzenli çalışma alışkanlığı kazanabilirsin.</p><p>Etüt sırasında takıldığın sorular için branş öğretmenlerinden birebir soru çözüm desteği alabilirsin.</p></article>
+   <article><h3>Sağlıklı ve hijyenik kantin imkânı</h3><p>Günlük taze meyve, sebze ve besin değeri yüksek atıştırmalıklarla dengeli beslenme seçenekleri sunuyoruz. Vitamin ve protein açısından zengin seçeneklerle öğrencilerin enerji ihtiyacını destekliyoruz.</p><p>Yiyecekler, hijyen kurallarına uygun şekilde hazırlanır; güvenilir ve lezzetli ürünler sunulmasına önem verilir.</p></article>
+  </div>
+  <a class="kuantum-content-link" href="{{root}}fotograf-video/index.html">Kurum fotoğraflarını inceleyin</a>
+ </div>
+</section>

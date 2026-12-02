@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-02",
+  "photos": {
+    "derslik": {
+      "width": 1600,
+      "height": 1200,
+      "small_width": 768,
+      "small_height": 576,
+      "alt": "Kuantum Sayısal Akademi’de 6 kişilik ders grupları için hazırlanan sınıf",
+      "source": "codex-clipboard-7d152904-a6bd-43ed-aa49-60395639f8f2.png",
+      "sha256": "881b89ddbac0479e98079292c74945e4e87b1a88edbb7db4942027d4cee625bf",
+      "type": "Kullanıcının paylaştığı gerçek kurum fotoğrafı"
+    },
+    "bina": {
+      "width": 1200,
+      "height": 1600,
+      "small_width": 576,
+      "small_height": 768,
+      "alt": "Eskişehir Odunpazarı’ndaki Kuantum Sayısal Akademi’nin bulunduğu bina",
+      "source": "codex-clipboard-d2cded83-3fa1-40d1-8f48-73d9584a9e3a.png",
+      "sha256": "a6e6245595fe48e4fbb15a8f73cc958550192ac211e1f3b7ac32d9b50d859f38",
+      "type": "Kullanıcının paylaştığı gerçek kurum fotoğrafı"
+    },
+    "calisma-alani": {
+      "width": 1600,
+      "height": 1200,
+      "small_width": 768,
+      "small_height": 576,
+      "alt": "Kuantum Sayısal Akademi’nin gün ışığı alan etüt ve çalışma alanı",
+      "source": "codex-clipboard-e867d849-e24a-4a89-92ca-30dd8004ce3a.png",
+      "sha256": "05fc916488b2ecb399d496003ef321cf41bc053f3999f9b1c8b794c4e646f4ad",
+      "type": "Kullanıcının paylaştığı gerçek kurum fotoğrafı"
+    },
+    "mola-alani": {
+      "width": 1200,
+      "height": 1600,
+      "small_width": 576,
+      "small_height": 768,
+      "alt": "Kuantum Sayısal Akademi’de ders aralarında kullanılan mola alanı",
+      "source": "codex-clipboard-f41c4ed7-1390-41fa-b07c-460d1d10925d.png",
+      "sha256": "2bd84d07cab92bb9cc86fa579a6520ace85cea7b3fe819240c5e27ce9141fe80",
+      "type": "Kullanıcının paylaştığı gerçek kurum fotoğrafı"
+    }
+  },
+  "mobile_app": "Kullanıcının paylaştığı mobilapp.png; özgün uygulama ekranı"
+}

@@ -206,6 +206,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <meta name="twitter:title" content="Hakkımızda - Kuantum Sayısal Akademi">
 <meta name="twitter:image" content="https://kuantumsayisalakademi.com/assets/kuantum/paylasim-atom-k.jpg">
 <script src="{{root}}assets/kuantum/gallery-links.js" defer></script>
+<link rel="stylesheet" href="../assets/kuantum/academy-content.css">
 </head>
 <body class="wp-singular page-template page-template-elementor_header_footer page page-id-259 wp-embed-responsive wp-theme-edusmart wp-child-theme-edusmart-child sticky-header elementor-default elementor-template-full-width elementor-kit-34301 elementor-page elementor-page-259">
 
@@ -224,16 +225,16 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 		<div class="elementor-element elementor-element-2097d8d e-con-full animated-slow e-flex elementor-invisible e-con e-child" data-id="2097d8d" data-element_type="container" data-e-type="container" data-settings="{&quot;animation&quot;:&quot;ekit--slide-right&quot;}">
 		<div class="elementor-element elementor-element-a2b8aac e-con-full animated-slow e-flex elementor-invisible e-con e-child" data-id="a2b8aac" data-element_type="container" data-e-type="container" data-settings="{&quot;animation&quot;:&quot;ekit--slide-left&quot;}">
 				<div class="elementor-element elementor-element-f9e832a elementor-widget elementor-widget-image" data-id="f9e832a" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-															<img width="1672" height="941" alt="Eğitim programına ait temsili grup dersi görseli" loading="lazy" decoding="async" src="../assets/kuantum/egitim-gorselleri/kurum.webp" class="attachment-large size-large wp-image-36129" />															</div>
+															<img src="../assets/kuantum/kurum-fotograflari/derslik.webp" srcset="../assets/kuantum/kurum-fotograflari/derslik-768.webp 768w, ../assets/kuantum/kurum-fotograflari/derslik.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" width="1600" height="1200" alt="Kuantum Sayısal Akademi’de 6 kişilik ders grupları için hazırlanan sınıf" decoding="async" loading="lazy" class="attachment-large size-large wp-image-36129">															</div>
 				<div class="elementor-element elementor-element-d7cb06f elementor-widget elementor-widget-image" data-id="d7cb06f" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-															<img width="1122" height="1402" alt="Eğitim programına ait temsili mentörlük görseli" loading="lazy" decoding="async" src="../assets/kuantum/egitim-gorselleri/mentorluk.webp" class="attachment-large size-large wp-image-36125" />															</div>
+															<img src="../assets/kuantum/kurum-fotograflari/bina.webp" srcset="../assets/kuantum/kurum-fotograflari/bina-768.webp 576w, ../assets/kuantum/kurum-fotograflari/bina.webp 1200w" sizes="(max-width: 767px) 100vw, 50vw" width="1200" height="1600" alt="Eskişehir Odunpazarı’ndaki Kuantum Sayısal Akademi’nin bulunduğu bina" decoding="async" loading="lazy" class="attachment-large size-large wp-image-36125">															</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-7fea5c9 e-con-full animated-slow e-flex elementor-invisible e-con e-child" data-id="7fea5c9" data-element_type="container" data-e-type="container" data-settings="{&quot;animation&quot;:&quot;ekit--slide-left&quot;}">
 				<div class="elementor-element elementor-element-60d249f elementor-widget elementor-widget-image" data-id="60d249f" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-															<img width="1672" height="941" alt="Eğitim programına ait temsili fen çalışması görseli" loading="lazy" decoding="async" src="../assets/kuantum/egitim-gorselleri/sinif-11.webp" class="attachment-large size-large wp-image-36255" />															</div>
+															<img src="../assets/kuantum/kurum-fotograflari/calisma-alani.webp" srcset="../assets/kuantum/kurum-fotograflari/calisma-alani-768.webp 768w, ../assets/kuantum/kurum-fotograflari/calisma-alani.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" width="1600" height="1200" alt="Kuantum Sayısal Akademi’nin gün ışığı alan etüt ve çalışma alanı" decoding="async" loading="lazy" class="attachment-large size-large wp-image-36255">															</div>
 				<div class="elementor-element elementor-element-0755ac3 elementor-widget elementor-widget-image" data-id="0755ac3" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-															<img width="1672" height="941" alt="Eğitim programına ait temsili geometri çalışması görseli" loading="lazy" decoding="async" src="../assets/kuantum/egitim-gorselleri/sinif-9.webp" class="attachment-large size-large wp-image-35579" />															</div>
+															<img src="../assets/kuantum/kurum-fotograflari/mola-alani.webp" srcset="../assets/kuantum/kurum-fotograflari/mola-alani-768.webp 576w, ../assets/kuantum/kurum-fotograflari/mola-alani.webp 1200w" sizes="(max-width: 767px) 100vw, 50vw" width="1200" height="1600" alt="Kuantum Sayısal Akademi’de ders aralarında kullanılan mola alanı" decoding="async" loading="lazy" class="attachment-large size-large wp-image-35579">															</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-08ccfed e-con-full animated-slow e-flex elementor-invisible e-con e-child" data-id="08ccfed" data-element_type="container" data-e-type="container" data-settings="{&quot;animation&quot;:&quot;ekit--slide-up&quot;}">
@@ -242,7 +243,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 					<div class="thim-ekits-heading thim-ekit__heading"><h2 class="title">Kuantum Sayısal Akademi’ye <i>Hoş Geldiniz</i></h2></div>				</div>
 				</div>
 				<div class="elementor-element elementor-element-5d6ef87 elementor-widget elementor-widget-text-editor" data-id="5d6ef87" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-									<p>Eskişehir Özel Kuantum Sayısal Akademi Öğretim Kursu, Odunpazarı’nda lise öğrencilerine okula destek ve üniversite sınavlarına hazırlık eğitimi sunar. 9, 10, 11 ve 12. sınıflar ile mezun öğrenciler için farklı ihtiyaçlara odaklanan programlar hazırlıyoruz.</p><p>6 kişilik ders gruplarında öğrencilerin derse katılımına ve sorularını rahatça sorabilmesine önem veriyoruz. Konu anlatımını uygulama, birebir soru çözümü ve düzenli tekrar ile tamamlıyoruz.</p><p>Öğrenci, veli ve öğretmen arasındaki iletişimi eğitim sürecinin bir parçası olarak görüyoruz. Kuantum Mobil üzerinden ödevlendirme ve gelişim takibini destekliyor, programlar ve kayıt süreci hakkında kurumumuzda bilgi veriyoruz.</p>								</div>
+									<p>Eskişehir Özel Kuantum Sayısal Akademi Öğretim Kursu, Odunpazarı’nda lise öğrencilerine okula destek ve üniversite sınavlarına hazırlık eğitimi sunar. 9, 10, 11 ve 12. sınıflar ile mezun öğrenciler için farklı ihtiyaçlara odaklanan programlar hazırlıyoruz.</p><p>6 kişilik ders gruplarında öğrencilerin derse katılımına ve sorularını rahatça sorabilmesine önem veriyoruz. Konu anlatımını uygulama, birebir soru çözümü ve düzenli tekrar ile tamamlıyoruz.</p><p>Birebir özel koçluk, düzenli deneme paketleri ve kazanım odaklı telafiyle öğrencinin gelişimini takip ediyoruz. Kuantum Akıllı Veli Takip Sistemi ile devamsızlık, ödev ve deneme bilgilerini düzenli olarak paylaşıyoruz.</p>								</div>
 				<div class="elementor-element elementor-element-750120d animated-slow elementor-invisible elementor-widget elementor-widget-thim-ekits-button" data-id="750120d" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;ekit--slide-up&quot;}" data-widget_type="thim-ekits-button.default">
 				<div class="elementor-widget-container">
 
@@ -298,7 +299,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 						</div>
 					</div>
 				</div>
-		<div class="elementor-element elementor-element-be88094 animated-slow e-flex e-con-boxed elementor-invisible e-con e-parent" data-id="be88094" data-element_type="container" data-e-type="container" data-settings="{&quot;animation&quot;:&quot;ekit--slide-up&quot;}">
+		{{include:kurum-olanaklari}}
+<div class="elementor-element elementor-element-be88094 animated-slow e-flex e-con-boxed elementor-invisible e-con e-parent" data-id="be88094" data-element_type="container" data-e-type="container" data-settings="{&quot;animation&quot;:&quot;ekit--slide-up&quot;}">
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-7daee5b elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="7daee5b" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
 							<div class="elementor-divider">
@@ -373,7 +375,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 							 role="tabpanel"
 							 aria-labelledby="item-acc-d1ce2d3-2"
 							 tabindex="-1" hidden>
-							<p class="p1">Matematik, geometri, fizik, kimya ve biyoloji derslerine odaklanıyoruz. Sınıfınıza ve hedefinize uygun ders kapsamı için programlarımızı inceleyebilir, kurumumuzdan bilgi alabilirsiniz.</p>						</div>
+							<p class="p1">Matematik, geometri, fizik, kimya ve biyolojiye odaklanan programlarımızın yanında 9. sınıfta Türk Dili ve Edebiyatı, İngilizce ve Almanca dersleri de yer alır. Sınıf düzeyine uygun kapsam için ilgili kurs programını inceleyebilirsiniz.</p>						</div>
 					</div>
 
 
@@ -461,7 +463,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 					</div>
 				</div>
 				</div>
-		<p class="kuantum-visual-note">Eğitim programlarını anlatan görseller temsilidir.</p>
+		<p class="kuantum-visual-note">Üst bölümde ve kurum olanakları bölümünde kurumumuzun gerçek fotoğrafları yer alır. Diğer eğitim sahneleri temsilidir.</p>
 {{include:footer}}
 <div id="back-to-top" class="btn-back-to-top high-bottom"><i class="tk tk-arrow-up"></i></div>
 

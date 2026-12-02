@@ -99,3 +99,17 @@ python3 scripts/test_clean_urls.py
 - İlgili kursun kartı ve ayrıntı sayfasında aynı görselin kullanılması amaçlıdır. Marka logoları ve kesintisiz kayan şeridin erişilebilir kopyaları korunur. Hakkımızda sayfasındaki sekiz eğitim sahnesi birbirinden farklıdır.
 - Görsel değiştirmek için ilgili şablondaki `img src` ve görsele bağlı `a href` birlikte güncellenmelidir. Yeni `srcset` yoksa eski dosyaları gösteren `srcset` bırakılmamalıdır. Resim boyutları ve `alt` metni de güncellenmelidir.
 - Ders programlarının kesin saatleri, yayın anlaşmaları, danışmanlık unvanları veya başarı sayıları teyit edilmeden eklenmez. Program bilgileri 6 kişilik gruplar, birebir soru çözümü, mentörlük ve Kuantum Mobil takibi üzerinden açıklanır.
+
+
+## Kurum paylaşımları ve gerçek fotoğraflar — 2 Aralık 2026
+
+- Kullanıcının paylaştığı kurum tanıtım metinleri; 9. sınıf, deneme kulübü, mentörlük, ana sayfa ve hakkımızda içeriklerine dağıtıldı. Instagram arayüzü veya ekran görüntüsü metin yerine kullanılmaz.
+- 9. sınıfın yedi ders kapsamı ana kurs şablonunda açıklanır: matematik, fizik, kimya, biyoloji, Türk Dili ve Edebiyatı, İngilizce ve Almanca. Diğer sınıfların ders kapsamına otomatik olarak genellenmez.
+- Ortak dijital takip bölümü: `site-src/partials/veli-takibi.html.template`. Ana sayfa ve mentörlük sayfasında görünür.
+- Ortak kütüphane, çalışma ve kantin bilgileri: `site-src/partials/kurum-olanaklari.html.template`. Ana sayfa ve hakkımızda sayfasında görünür.
+- Bu bölümlerin mobil/masaüstü stilleri `assets/kuantum/academy-content.css` içindedir; mevcut slider, ders şeridi ve Elementor animasyon ayarları korunur.
+- Gerçek kurum fotoğrafları `assets/kuantum/kurum-fotograflari/` altındadır. `kaynaklar.json` kaynak türünü, boyutları ve dosya doğrulama bilgisini kaydeder. Fotoğraflar içerikleri değiştirilmeden, WebP ve ekran boyutuna uygun iki çözünürlükte hazırlanmıştır.
+- Yeşil sandalyeli fotoğraf sınıfı, geniş sınıf fotoğrafı etüt/çalışma alanını, dart bulunan fotoğraf mola alanını gösterir. Mola fotoğrafı kantin veya kütüphane fotoğrafı olarak adlandırılmaz.
+- Galeride büyük görsel bağlantısı, küçük görsel, açıklama ve erişilebilir ad birlikte güncellenmiştir. Galeri mobilde de açıktır.
+- Kuantum Mobil alanında kullanıcının sağladığı gerçek uygulama ekranı kullanılır. İndirme bağlantısı veya yeni bir giriş sistemi eklenmez.
+- Koçluk, anlık veli bildirimi, yapay zekâ destekli deneme analizleri, kütüphane ve kantin bilgileri kullanıcının bu tarihte paylaştığı kurum içeriklerine dayanır. Kurumun verdiği hizmet değişirse ilgili sayfa ve ortak bölümler birlikte güncellenmelidir.

@@ -9,7 +9,7 @@
     },
     "9-sinif-egitim-kursu.html": {
       "title": "Eskişehir 9. Sınıf Kursu | Kuantum Sayısal Akademi",
-      "description": "Liseye uyum, okul derslerine destek ve sayısal derslerde temel oluşturmak için Eskişehir Odunpazarı’ndaki 9. sınıf eğitim programımızı inceleyin.",
+      "description": "Eskişehir’de 6 kişilik sınıflarda 9. sınıf YKS temel eğitimi. Matematik, fen, edebiyat, İngilizce ve Almanca; koçluk ve veli takibiyle okul derslerine destek.",
       "type": "WebPage",
       "index": true,
       "course_name": "9. Sınıf Eğitim Kursu"
@@ -68,13 +68,13 @@
     },
     "deneme-kulubu/index.html": {
       "title": "Eskişehir Deneme Kulübü | Kuantum Sayısal Akademi",
-      "description": "TYT ve AYT denemeleriyle sınav pratiği yapın, zaman kullanımınızı ve konu eksiklerinizi değerlendirin. Eskişehir deneme kulübü bilgileri için bize ulaşın.",
+      "description": "Eskişehir’de Türkiye geneli kurumsal denemeler, konu-kazanım analizi ve kişisel yol haritası. Zaman yönetimi ve sınav stratejisiyle YKS hazırlığını destekle.",
       "type": "WebPage",
       "index": true
     },
     "mentorluk/index.html": {
       "title": "Öğrenci Takibi ve Mentörlük | Kuantum Sayısal Akademi",
-      "description": "Çalışma planı, hedef belirleme, ödev ve gelişim takibiyle eğitim sürecini destekleyen mentörlük yaklaşımımızı Eskişehir Kuantum Sayısal Akademi’de tanıyın.",
+      "description": "Kuantum Sayısal Akademi’de birebir özel koçluk, kişisel çalışma planı, eksik tamamlama etütleri ve Kuantum Akıllı Veli Takip Sistemi ile düzenli gelişim takibi.",
       "type": "WebPage",
       "index": true
     },
@@ -86,7 +86,7 @@
     },
     "fotograf-video/index.html": {
       "title": "Fotoğraf ve Video Galerisi | Kuantum Sayısal Akademi",
-      "description": "Eskişehir Kuantum Sayısal Akademi’nin fotoğraf ve video galerisini inceleyin; eğitim programlarımızı ve akademimizdeki öğrenme ortamını tanıyın.",
+      "description": "Eskişehir Kuantum Sayısal Akademi’nin gerçek kurum fotoğrafları: 6 kişilik sınıflar, etüt ve çalışma alanı, mola alanı ve kurumun bulunduğu bina.",
       "type": "CollectionPage",
       "index": true
     },
