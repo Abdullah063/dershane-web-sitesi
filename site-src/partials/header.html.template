@@ -187,18 +187,6 @@
 															</a>
 												</li>
 												<li>
-														<a href="#">
-
-								Eğitim Kadromuz
-															</a>
-												</li>
-												<li>
-														<a href="#">
-
-								Başarı İstatistikleri
-															</a>
-												</li>
-												<li>
 														<a href="{{root}}fotograf-video/index.html">
 
 								Fotoğraf & Video
@@ -233,16 +221,11 @@
 	<div class="menu-right"><div id="block-23" class="widget-menu-item widget_block" style="display: inline-flex;"><p>		<div data-elementor-type="wp-post" data-elementor-id="30994" class="elementor elementor-30994" data-elementor-post-type="thim_elementor_kit">
 				<div class="elementor-element elementor-element-05fc3d0 animated-fast e-flex e-con-boxed elementor-invisible e-con e-parent" data-id="05fc3d0" data-element_type="container" data-e-type="container" data-settings="{&quot;animation&quot;:&quot;fadeIn&quot;,&quot;animation_tablet&quot;:&quot;none&quot;}">
 					<div class="e-con-inner">
-				<div class="elementor-element elementor-element-22ec3e7 elementor-view-framed elementor-shape-circle elementor-widget elementor-widget-icon" data-id="22ec3e7" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
-							<div class="elementor-icon-wrapper">
-			<a class="elementor-icon" href="{{root}}kurs-arama.html">
-			<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M21 21L16.65 16.65" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>			</a>
-		</div>
-						</div>
+				
 				<div class="elementor-element elementor-element-7fcc6a6 physc_elhide_1025-1200px elementor-hidden-mobile elementor-widget elementor-widget-thim-ekits-login-icon" data-id="7fcc6a6" data-element_type="widget" data-e-type="widget" data-widget_type="thim-ekits-login-icon.default">
 				<div class="elementor-widget-container">
 							<div class="thim-login-icon">
-			<a class="login" href="#">Sınav Sonuçları</a>		</div>
+			<a class="login" href="{{root}}iletisim/index.html">Bize Ulaşın</a>		</div>
 						</div>
 				</div>
 					</div>

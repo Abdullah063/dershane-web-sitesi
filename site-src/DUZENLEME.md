@@ -46,7 +46,7 @@ python3 -m http.server 8080 --bind 127.0.0.1
 - Elementor Pro 3.35.1 galeri parçası, mevcut çalışma zamanı dosyasının istediği tam dosya adıyla kaynak sitenin herkese açık statik kopyasından tamamlandı.
 - Bu dosyalar yerelden yüklenir. Eski kurumun API'sine veya sunucusuna çalışma zamanı bağımlılığı eklenmedi.
 - Tasarım ve animasyon bağımlılıklarını topluca silmeyin; sürüm yükseltmelerini ayrı bir iş olarak değerlendirin.
-- Formlar önceki durumdaki gibi gönderime kapalıdır; bu işlemde yeni bir kayıt sistemi eklenmedi.
+- Formlar kaldırıldı; backend hazır olunca eklenecektir.
 
 ## Temiz sayfa adresleri
 
@@ -113,3 +113,7 @@ python3 scripts/test_clean_urls.py
 - Galeride büyük görsel bağlantısı, küçük görsel, açıklama ve erişilebilir ad birlikte güncellenmiştir. Galeri mobilde de açıktır.
 - Kuantum Mobil alanında kullanıcının sağladığı gerçek uygulama ekranı kullanılır. İndirme bağlantısı veya yeni bir giriş sistemi eklenmez.
 - Koçluk, anlık veli bildirimi, yapay zekâ destekli deneme analizleri, kütüphane ve kantin bilgileri kullanıcının bu tarihte paylaştığı kurum içeriklerine dayanır. Kurumun verdiği hizmet değişirse ilgili sayfa ve ortak bölümler birlikte güncellenmelidir.
+
+## Yayın paketi
+
+`python3 scripts/package_site.py` yalnızca ziyaretçiye gereken dosyaları `yayin/` klasörüne kopyalar. Sunucuya bu klasörün içeriği yüklenir; `site-src` ve `scripts` yüklenmez. Kaldırılan adresler `seo.json` içindeki `aliases` ile en yakın sayfaya yönlenir.

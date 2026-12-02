@@ -24,7 +24,7 @@ Tarayıcıda http://127.0.0.1:8080 adresini açın.
 - WordPress API/oEmbed ve RSS dışa aktarımları kaldırıldı.
 - Eski analiz hesabı, form gönderim ve emoji yükleme betikleri kaldırıldı.
 - `wp-content` ve `wp-includes` altındaki görünüm, menü ve slider bağımlılıkları korunur; bu klasörler topluca silinmemelidir.
-- Kayıt ve iletişim formları bir sunucuya bağlı değildir. `assets/kuantum/static-forms.js` gönderimi engeller ve ziyaretçiye bilgi verir. Gerçek form hizmeti bağlanmadan gönderim açılmamalıdır.
+- Kayıt ve iletişim formları kaldırıldı; yerlerinde WhatsApp, telefon ve yol tarifi düğmeleri vardır. Formlar backend hazır olunca eklenecektir.
 - Eski kurum adını içeren sayfa adresleri sadeleştirildi; site içindeki bağlantılar güncellendi.
 - Eksik Elementor 4.3.5 dinamik JavaScript parçaları ve Elementor Pro 3.35.1 galeri dosyası aynı sürümlerden tamamlandı.
 

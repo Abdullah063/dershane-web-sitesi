@@ -60,9 +60,6 @@ def improve(markup, path, root, source):
             previous=level
             return tag[:-1]+f' aria-level="{level}">'
         markup=re.sub(r'<h([1-6])\b[^>]*>',heading,markup)
-    # No forms on the home page: their styles cannot affect its layout.
-    if path=='index.html':
-        markup=re.sub(r'<link\b[^>]*(?:contact-form-7|wpcf7-redirect)[^>]*>','',markup)
     markup=markup.replace('</head>',f'<link rel="stylesheet" href="{prefix}assets/kuantum/site-quality.css">\n<script src="{prefix}assets/kuantum/site-quality.js" defer></script>\n</head>')
     return bundle_styles(markup, path, root)
 

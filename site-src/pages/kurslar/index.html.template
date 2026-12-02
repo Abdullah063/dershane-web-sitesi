@@ -6,13 +6,7 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 
 
-	<script id="lpData">
-var lpData = {"site_url":"https:\/\/kuantumsayisalakademi.com","user_id":0,"theme":"edusmart-child","lp_rest_url":"","nonce":"","is_course_archive":true,"courses_url":"https:\/\/kuantumsayisalakademi.com\/kurslar\/","urlParams":[],"lp_version":"4.4.13","lp_rest_load_ajax":"","ajaxUrl":"","lpAjaxUrl":"","coverImageRatio":5.16,"toast":{"gravity":"bottom","position":"center","duration":3000,"close":1,"stopOnFocus":1,"classPrefix":"lp-toast"},"i18n":{"yes":"Evet","cancel":"Vazge\u00e7","generate_with_ai":"Generate with AI","confirm_close_ai":"Are you sure you want to close? Generate data will stop."},"enable_open_ai":false};
-</script>
-<script id="lpSettingCourses">
-var lpSettingCourses = {"lpArchiveLoadAjax":1,"lpArchiveNoLoadAjaxFirst":0,"lpArchivePaginationType":"number","noLoadCoursesJs":0};
-</script>
-		<style id="learn-press-custom-css">
+	<style id="learn-press-custom-css">
 			:root {
 				--lp-container-max-width: 1290px;
 				--lp-cotainer-padding: 1rem;
@@ -28,29 +22,9 @@ var lpSettingCourses = {"lpArchiveLoadAjax":1,"lpArchiveNoLoadAjaxFirst":0,"lpAr
 
 
 
-<link rel='dns-prefetch' href='https://www.googletagmanager.com/' />
-<link rel='dns-prefetch' href='https://use.fontawesome.com/' />
-
-
-
 <style id="wp-img-auto-sizes-contain-inline-css">
 img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=wp-img-auto-sizes-contain-inline-css */
-</style>
-<style id="wp-emoji-styles-inline-css">
-
-	img.wp-smiley, img.emoji {
-		display: inline !important;
-		border: none !important;
-		box-shadow: none !important;
-		height: 1em !important;
-		width: 1em !important;
-		margin: 0 0.07em !important;
-		vertical-align: -0.1em !important;
-		background: none !important;
-		padding: 0 !important;
-	}
-/*# sourceURL=wp-emoji-styles-inline-css */
 </style>
 <style id="wp-block-library-inline-css">
 :root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
@@ -86,8 +60,6 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 :root { --wp-internal-comment: "Placeholder for wp_hoist_late_printed_styles() to replace with the global-styles printed at wp_footer." }
 /*# sourceURL=wp-global-styles-placeholder-inline-css */
 </style>
-<link rel='stylesheet' id='contact-form-7-css' href='../wp-content/plugins/contact-form-7/includes/css/styles.css%3Fver=6.2.4.1.css' media='all' />
-<link rel='stylesheet' id='wpcf7-redirect-script-frontend-css' href='../wp-content/plugins/wpcf7-redirect/build/assets/frontend-script.css%3Fver=2c532d7e2be36f6af233.css' media='all' />
 <link rel='stylesheet' id='elementor-frontend-css' href='../wp-content/plugins/elementor/assets/css/frontend.min.css%3Fver=4.3.5.css' media='all' />
 <link rel='stylesheet' id='widget-image-css' href='../wp-content/plugins/elementor/assets/css/widget-image.min.css%3Fver=4.3.5.css' media='all' />
 <link rel='stylesheet' id='e-animation-fadeIn-css' href='../wp-content/plugins/elementor/assets/lib/animations/styles/fadeIn.min.css%3Fver=4.3.5.css' media='all' />
@@ -118,16 +90,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 
 
 
-<script id="utils-js-extra">
-var userSettings = {"url":"/","uid":"0","time":"1793818137","secure":"1"};
-//# sourceURL=utils-js-extra
-</script>
-<script id="utils-js" src="../wp-includes/js/utils.min.js%3Fver=7.1.4"></script>
-<script async data-wp-strategy="async" id="lp-courses-v2-js" src="../wp-content/plugins/learnpress/assets/js/dist/frontend/courses-v2.min.js%3Fver=4.4.13"></script>
-
-
-
-			<style>
+<style>
 				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
 				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
 					background-image: none !important;
@@ -214,19 +177,20 @@ var userSettings = {"url":"/","uid":"0","time":"1793818137","secure":"1"};
 </div>
 
 {{include:header}}<!-- #masthead -->
+<div class="container kuantum-page-heading"><h1>Kurslarımız</h1><p>Sınıf düzeyine ve hedefine uygun programı incele.</p></div>
 		<div data-elementor-type="wp-post" data-elementor-id="35330" class="elementor elementor-35330" data-elementor-post-type="thim_elementor_kit">
 				<div class="elementor-element elementor-element-dc46f6c e-flex e-con-boxed e-con e-parent" data-id="dc46f6c" data-element_type="container" data-e-type="container">
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-10b77de thim-ekits-avatar-position-top elementor-widget elementor-widget-thim-ekits-archive-course" data-id="10b77de" data-element_type="widget" data-e-type="widget" data-settings="{&quot;columns&quot;:&quot;2&quot;,&quot;columns_tablet&quot;:&quot;2&quot;,&quot;columns_mobile&quot;:&quot;1&quot;,&quot;column_gap&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:30,&quot;sizes&quot;:[]},&quot;column_gap_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;column_gap_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="thim-ekits-archive-course.default">
 				<div class="elementor-widget-container">
-					<div class="thim-ekits-archive-course thim-ekits-course lp-list-courses-default learn-press-courses" data-layout="grid"> <div class="lp-target" data-id="lp-target-6aeb7e1ac431a" data-send="{&quot;args&quot;:{&quot;is_ajax&quot;:&quot;&quot;,&quot;columns&quot;:&quot;2&quot;,&quot;courses_order_by_default&quot;:&quot;post_title&quot;,&quot;thim_header_repeater&quot;:[{&quot;header_key&quot;:&quot;result&quot;,&quot;_id&quot;:&quot;7277abb&quot;,&quot;placeholder&quot;:null,&quot;search_icon&quot;:null}],&quot;image_size_size&quot;:&quot;full&quot;,&quot;read_more_text_inner_image&quot;:&quot;&quot;,&quot;repeater&quot;:[{&quot;_id&quot;:&quot;edfc6a4&quot;,&quot;separator&quot;:&quot;|&quot;,&quot;excerpt_more&quot;:null,&quot;read_more_text&quot;:null,&quot;key&quot;:&quot;title&quot;,&quot;title_tag&quot;:&quot;h3&quot;,&quot;meta_data&quot;:null,&quot;show_icon_meta_data&quot;:null,&quot;label_meta_data&quot;:null,&quot;duration_icon_meta_data&quot;:null,&quot;level_icon_meta_data&quot;:null,&quot;count_lesson_icon_meta_data&quot;:null,&quot;count_quiz_icon_meta_data&quot;:null,&quot;count_student_icon_meta_data&quot;:null,&quot;category_icon_meta_data&quot;:null,&quot;tag_icon_meta_data&quot;:null,&quot;meta_data-toggle&quot;:null,&quot;excerpt_lenght&quot;:null,&quot;read_more_icon&quot;:null},{&quot;key&quot;:&quot;content&quot;,&quot;_id&quot;:&quot;368bd37&quot;,&quot;separator&quot;:&quot;|&quot;,&quot;excerpt_more&quot;:&quot;...&quot;,&quot;read_more_text&quot;:null,&quot;title_tag&quot;:null,&quot;meta_data&quot;:null,&quot;show_icon_meta_data&quot;:null,&quot;label_meta_data&quot;:null,&quot;duration_icon_meta_data&quot;:null,&quot;level_icon_meta_data&quot;:null,&quot;count_lesson_icon_meta_data&quot;:null,&quot;count_quiz_icon_meta_data&quot;:null,&quot;count_student_icon_meta_data&quot;:null,&quot;category_icon_meta_data&quot;:null,&quot;tag_icon_meta_data&quot;:null,&quot;meta_data-toggle&quot;:null,&quot;excerpt_lenght&quot;:25,&quot;read_more_icon&quot;:null},{&quot;key&quot;:&quot;read_more&quot;,&quot;_id&quot;:&quot;7b45da0&quot;,&quot;separator&quot;:&quot;|&quot;,&quot;excerpt_more&quot;:null,&quot;read_more_text&quot;:&quot;Detaylı Bilgi &gt;&gt;&quot;,&quot;title_tag&quot;:null,&quot;meta_data&quot;:null,&quot;show_icon_meta_data&quot;:null,&quot;label_meta_data&quot;:null,&quot;duration_icon_meta_data&quot;:null,&quot;level_icon_meta_data&quot;:null,&quot;count_lesson_icon_meta_data&quot;:null,&quot;count_quiz_icon_meta_data&quot;:null,&quot;count_student_icon_meta_data&quot;:null,&quot;category_icon_meta_data&quot;:null,&quot;tag_icon_meta_data&quot;:null,&quot;meta_data-toggle&quot;:null,&quot;excerpt_lenght&quot;:null,&quot;read_more_icon&quot;:{&quot;value&quot;:&quot;&quot;,&quot;library&quot;:&quot;&quot;}}],&quot;pagination_prev_label&quot;:null,&quot;pagination_next_label&quot;:null,&quot;load_more_button_text&quot;:null,&quot;build_loop_item&quot;:&quot;no&quot;,&quot;template_id&quot;:null,&quot;columns_tablet&quot;:&quot;2&quot;,&quot;columns_mobile&quot;:&quot;1&quot;,&quot;result_count_align&quot;:&quot;&quot;,&quot;search_align&quot;:&quot;&quot;,&quot;show_image&quot;:&quot;yes&quot;,&quot;image_size_custom_dimension&quot;:null,&quot;meta_data_inner_image&quot;:[&quot;read_more&quot;],&quot;read_more_icon_inner_image&quot;:{&quot;value&quot;:&quot;&quot;,&quot;library&quot;:&quot;&quot;},&quot;open_new_tab&quot;:&quot;no&quot;,&quot;column_gap&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:30,&quot;sizes&quot;:[]},&quot;column_gap_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;column_gap_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;instructor_avatar&quot;:&quot;top&quot;,&quot;pagination_type&quot;:&quot;&quot;,&quot;pagination_numbers_shorten&quot;:null,&quot;load_more_spinner&quot;:null,&quot;load_more_selected_icon&quot;:null,&quot;load_more_icon_align&quot;:null,&quot;_title&quot;:&quot;&quot;,&quot;_element_width&quot;:&quot;&quot;,&quot;_element_width_tablet&quot;:&quot;&quot;,&quot;_element_width_mobile&quot;:&quot;&quot;,&quot;_position&quot;:&quot;&quot;,&quot;_element_id&quot;:&quot;&quot;,&quot;_css_classes&quot;:&quot;&quot;,&quot;e_display_conditions&quot;:&quot;&quot;,&quot;_element_cache&quot;:&quot;&quot;,&quot;motion_fx_motion_fx_scrolling&quot;:&quot;&quot;,&quot;motion_fx_translateY_effect&quot;:null,&quot;motion_fx_translateY_direction&quot;:null,&quot;motion_fx_translateY_speed&quot;:null,&quot;motion_fx_translateY_affectedRange&quot;:null,&quot;motion_fx_translateX_effect&quot;:null,&quot;motion_fx_translateX_direction&quot;:null,&quot;motion_fx_translateX_speed&quot;:null,&quot;motion_fx_translateX_affectedRange&quot;:null,&quot;motion_fx_opacity_effect&quot;:null,&quot;motion_fx_opacity_direction&quot;:null,&quot;motion_fx_opacity_level&quot;:null,&quot;motion_fx_opacity_range&quot;:null,&quot;motion_fx_blur_effect&quot;:null,&quot;motion_fx_blur_direction&quot;:null,&quot;motion_fx_blur_level&quot;:null,&quot;motion_fx_blur_range&quot;:null,&quot;motion_fx_rotateZ_effect&quot;:null,&quot;motion_fx_rotateZ_direction&quot;:null,&quot;motion_fx_rotateZ_speed&quot;:null,&quot;motion_fx_rotateZ_affectedRange&quot;:null,&quot;motion_fx_scale_effect&quot;:null,&quot;motion_fx_scale_direction&quot;:null,&quot;motion_fx_scale_speed&quot;:null,&quot;motion_fx_scale_range&quot;:null,&quot;motion_fx_devices&quot;:null,&quot;motion_fx_range&quot;:null,&quot;motion_fx_motion_fx_mouse&quot;:&quot;&quot;,&quot;motion_fx_mouseTrack_effect&quot;:null,&quot;motion_fx_mouseTrack_direction&quot;:null,&quot;motion_fx_mouseTrack_speed&quot;:null,&quot;motion_fx_tilt_effect&quot;:null,&quot;motion_fx_tilt_direction&quot;:null,&quot;motion_fx_tilt_speed&quot;:null,&quot;handle_motion_fx_asset_loading&quot;:&quot;&quot;,&quot;sticky&quot;:&quot;&quot;,&quot;sticky_on&quot;:null,&quot;sticky_offset&quot;:null,&quot;sticky_offset_tablet&quot;:null,&quot;sticky_offset_mobile&quot;:null,&quot;sticky_effects_offset&quot;:null,&quot;sticky_effects_offset_tablet&quot;:null,&quot;sticky_effects_offset_mobile&quot;:null,&quot;sticky_anchor_link_offset&quot;:null,&quot;sticky_anchor_link_offset_tablet&quot;:null,&quot;sticky_anchor_link_offset_mobile&quot;:null,&quot;sticky_parent&quot;:null,&quot;_animation&quot;:&quot;&quot;,&quot;_animation_tablet&quot;:&quot;&quot;,&quot;_animation_mobile&quot;:&quot;&quot;,&quot;animation_duration&quot;:null,&quot;_animation_delay&quot;:null,&quot;thim_ekit_motion_fx_mouse&quot;:&quot;&quot;,&quot;thim_ekit_motion_fx_mouseTrack_effect&quot;:null,&quot;thim_ekit_motion_fx_mouseTrack_direction&quot;:null,&quot;thim_ekit_motion_fx_mouseTrack_speed&quot;:null,&quot;thim_ekit_motion_fx_tilt_effect&quot;:null,&quot;thim_ekit_motion_fx_tilt_direction&quot;:null,&quot;thim_ekit_motion_fx_tilt_speed&quot;:null,&quot;_transform_rotate_popover&quot;:&quot;&quot;,&quot;_transform_rotateZ_effect&quot;:null,&quot;_transform_rotateZ_effect_tablet&quot;:null,&quot;_transform_rotateZ_effect_mobile&quot;:null,&quot;_transform_rotate_3d&quot;:null,&quot;_transform_rotateX_effect&quot;:null,&quot;_transform_rotateX_effect_tablet&quot;:null,&quot;_transform_rotateX_effect_mobile&quot;:null,&quot;_transform_rotateY_effect&quot;:null,&quot;_transform_rotateY_effect_tablet&quot;:null,&quot;_transform_rotateY_effect_mobile&quot;:null,&quot;_transform_perspective_effect&quot;:null,&quot;_transform_perspective_effect_tablet&quot;:null,&quot;_transform_perspective_effect_mobile&quot;:null,&quot;_transform_translate_popover&quot;:&quot;&quot;,&quot;_transform_translateX_effect&quot;:null,&quot;_transform_translateX_effect_tablet&quot;:null,&quot;_transform_translateX_effect_mobile&quot;:null,&quot;_transform_translateY_effect&quot;:null,&quot;_transform_translateY_effect_tablet&quot;:null,&quot;_transform_translateY_effect_mobile&quot;:null,&quot;_transform_scale_popover&quot;:&quot;&quot;,&quot;_transform_keep_proportions&quot;:&quot;yes&quot;,&quot;_transform_scale_effect&quot;:null,&quot;_transform_scale_effect_tablet&quot;:null,&quot;_transform_scale_effect_mobile&quot;:null,&quot;_transform_scaleX_effect&quot;:null,&quot;_transform_scaleX_effect_tablet&quot;:null,&quot;_transform_scaleX_effect_mobile&quot;:null,&quot;_transform_scaleY_effect&quot;:null,&quot;_transform_scaleY_effect_tablet&quot;:null,&quot;_transform_scaleY_effect_mobile&quot;:null,&quot;_transform_skew_popover&quot;:&quot;&quot;,&quot;_transform_skewX_effect&quot;:null,&quot;_transform_skewX_effect_tablet&quot;:null,&quot;_transform_skewX_effect_mobile&quot;:null,&quot;_transform_skewY_effect&quot;:null,&quot;_transform_skewY_effect_tablet&quot;:null,&quot;_transform_skewY_effect_mobile&quot;:null,&quot;_transform_flipX_effect&quot;:&quot;&quot;,&quot;_transform_flipY_effect&quot;:&quot;&quot;,&quot;_transform_rotate_popover_hover&quot;:&quot;&quot;,&quot;_transform_rotateZ_effect_hover&quot;:null,&quot;_transform_rotateZ_effect_hover_tablet&quot;:null,&quot;_transform_rotateZ_effect_hover_mobile&quot;:null,&quot;_transform_rotate_3d_hover&quot;:null,&quot;_transform_rotateX_effect_hover&quot;:null,&quot;_transform_rotateX_effect_hover_tablet&quot;:null,&quot;_transform_rotateX_effect_hover_mobile&quot;:null,&quot;_transform_rotateY_effect_hover&quot;:null,&quot;_transform_rotateY_effect_hover_tablet&quot;:null,&quot;_transform_rotateY_effect_hover_mobile&quot;:null,&quot;_transform_perspective_effect_hover&quot;:null,&quot;_transform_perspective_effect_hover_tablet&quot;:null,&quot;_transform_perspective_effect_hover_mobile&quot;:null,&quot;_transform_translate_popover_hover&quot;:&quot;&quot;,&quot;_transform_translateX_effect_hover&quot;:null,&quot;_transform_translateX_effect_hover_tablet&quot;:null,&quot;_transform_translateX_effect_hover_mobile&quot;:null,&quot;_transform_translateY_effect_hover&quot;:null,&quot;_transform_translateY_effect_hover_tablet&quot;:null,&quot;_transform_translateY_effect_hover_mobile&quot;:null,&quot;_transform_scale_popover_hover&quot;:&quot;&quot;,&quot;_transform_keep_proportions_hover&quot;:&quot;yes&quot;,&quot;_transform_scale_effect_hover&quot;:null,&quot;_transform_scale_effect_hover_tablet&quot;:null,&quot;_transform_scale_effect_hover_mobile&quot;:null,&quot;_transform_scaleX_effect_hover&quot;:null,&quot;_transform_scaleX_effect_hover_tablet&quot;:null,&quot;_transform_scaleX_effect_hover_mobile&quot;:null,&quot;_transform_scaleY_effect_hover&quot;:null,&quot;_transform_scaleY_effect_hover_tablet&quot;:null,&quot;_transform_scaleY_effect_hover_mobile&quot;:null,&quot;_transform_skew_popover_hover&quot;:&quot;&quot;,&quot;_transform_skewX_effect_hover&quot;:null,&quot;_transform_skewX_effect_hover_tablet&quot;:null,&quot;_transform_skewX_effect_hover_mobile&quot;:null,&quot;_transform_skewY_effect_hover&quot;:null,&quot;_transform_skewY_effect_hover_tablet&quot;:null,&quot;_transform_skewY_effect_hover_mobile&quot;:null,&quot;_transform_flipX_effect_hover&quot;:&quot;&quot;,&quot;_transform_flipY_effect_hover&quot;:&quot;&quot;,&quot;_background_color&quot;:null,&quot;_background_color_b&quot;:null,&quot;_background_image&quot;:null,&quot;_background_video_link&quot;:null,&quot;_background_video_start&quot;:null,&quot;_background_video_end&quot;:null,&quot;_background_play_once&quot;:null,&quot;_background_play_on_mobile&quot;:null,&quot;_background_privacy_mode&quot;:null,&quot;_background_slideshow_gallery&quot;:null,&quot;_background_slideshow_loop&quot;:null,&quot;_background_slideshow_slide_duration&quot;:null,&quot;_background_slideshow_slide_transition&quot;:null,&quot;_background_slideshow_transition_duration&quot;:null,&quot;_background_slideshow_lazyload&quot;:null,&quot;_background_slideshow_ken_burns&quot;:null,&quot;_background_slideshow_ken_burns_zoom_direction&quot;:null,&quot;_background_hover_color&quot;:null,&quot;_background_hover_color_b&quot;:null,&quot;_background_hover_image&quot;:null,&quot;_background_hover_video_link&quot;:null,&quot;_background_hover_video_start&quot;:null,&quot;_background_hover_video_end&quot;:null,&quot;_background_hover_play_once&quot;:null,&quot;_background_hover_play_on_mobile&quot;:null,&quot;_background_hover_privacy_mode&quot;:null,&quot;_background_hover_slideshow_gallery&quot;:null,&quot;_background_hover_slideshow_loop&quot;:null,&quot;_background_hover_slideshow_slide_duration&quot;:null,&quot;_background_hover_slideshow_slide_transition&quot;:null,&quot;_background_hover_slideshow_transition_duration&quot;:null,&quot;_background_hover_slideshow_lazyload&quot;:null,&quot;_background_hover_slideshow_ken_burns&quot;:null,&quot;_background_hover_slideshow_ken_burns_zoom_direction&quot;:null,&quot;_mask_switch&quot;:&quot;&quot;,&quot;hide_desktop&quot;:&quot;&quot;,&quot;hide_tablet&quot;:&quot;&quot;,&quot;hide_mobile&quot;:&quot;&quot;,&quot;_attributes&quot;:&quot;&quot;,&quot;url_current&quot;:&quot;https://kuantumsayisalakademi.com/kurslar&quot;,&quot;id_url&quot;:&quot;thim-ekits-archive-course&quot;},&quot;callback&quot;:{&quot;class&quot;:&quot;Elementor\\Thim_Ekit_Widget_Archive_Course&quot;,&quot;method&quot;:&quot;render_courses&quot;},&quot;id&quot;:&quot;lp-target-6aeb7e1ac431a&quot;,&quot;method_request&quot;:&quot;POST&quot;}">			<div class="thim-ekits-archive-course__topbar">
+					<div class="thim-ekits-archive-course thim-ekits-course lp-list-courses-default learn-press-courses" data-layout="grid"> <div class="lp-target" data-id="lp-target-6aeb7e1ac431a">			<div class="thim-ekits-archive-course__topbar">
 						<span class="thim-ekits-archive-course__topbar__result">
-			<span class="courses-page-result">1-5 &gt;&gt; 5 Sonuç Listeleniyor</span>		</span>
+			<span class="courses-page-result">5 eğitim programı</span>		</span>
 					</div>
 			<div class="thim-ekits-course__inner lp-list-courses-no-css">		<div class="thim-ekits-course__item post-35041 lp_course type-lp_course status-publish has-post-thumbnail hentry course_category-tum-kurslar course_category-yks-hazirlik-programi course">
 					<div class="thim-ekits-course__thumbnail">
 			<a href="../9-sinif-egitim-kursu.html" 			   class="course-thumbnail">
-				<img width="1672" height="941" alt="10. sınıf derslerine yönelik çalışma" loading="lazy" src="../assets/kuantum/egitim-gorselleri/sinif-10.webp" style="aspect-ratio:16/9;object-fit:cover">			</a>
+				<img width="1672" height="941" alt="9. sınıf derslerine yönelik çalışma" loading="lazy" src="../assets/kuantum/egitim-gorselleri/sinif-9.webp" style="aspect-ratio:16/9;object-fit:cover">			</a>
 					<a class="thim-ekits-course__read-more"
 		   href="../9-sinif-egitim-kursu.html" >
 					</a>
@@ -248,8 +212,7 @@ var userSettings = {"url":"/","uid":"0","time":"1793818137","secure":"1"};
 				</div>
 		<div class="thim-ekits-course__content">		<h3 class="thim-ekits-course__title">
 		<a href="../10-sinif-egitim-kursu.html" ><span class='course-title'>10. Sınıf Eğitim Kursu</span></a>		</h3>
-				<div class="thim-ekits-course__excerpt">
-			10. Sınıf Eğitim Programımız, öğrencilerin hem okul derslerindeki başarılarını artırmayı hem de üniversite sınavı için temel oluşturmayı hedefler. Hafta sonları müfredat odaklı dersler, hafta içi...		</div>
+				<div class="thim-ekits-course__excerpt">Okul derslerini pekiştirmek, yazılılara hazırlanmak ve düzenli çalışma alışkanlığı kazanmak isteyen 10. sınıf öğrencileri için.</div>
 				<a class="thim-ekits-course__read-more"
 		   href="../10-sinif-egitim-kursu.html" >
 			Detaylı Bilgi &gt;&gt;		</a>
@@ -264,8 +227,7 @@ var userSettings = {"url":"/","uid":"0","time":"1793818137","secure":"1"};
 				</div>
 		<div class="thim-ekits-course__content">		<h3 class="thim-ekits-course__title">
 		<a href="../11-sinif-egitim-kursu.html" ><span class='course-title'>11. Sınıf Eğitim Kursu</span></a>		</h3>
-				<div class="thim-ekits-course__excerpt">
-			11. Sınıf Eğitim Programımız, okul notlarını yüksek tutarken TYT hazırlığı için sağlam bir altyapı oluşturur. Haftalık 12 saat müfredat dersleri ve 6 saat TYT çalışmalarıyla,...		</div>
+				<div class="thim-ekits-course__excerpt">Okul derslerini desteklerken TYT temelini güçlendiren, 6 kişilik gruplarla yürütülen 11. sınıf programı.</div>
 				<a class="thim-ekits-course__read-more"
 		   href="../11-sinif-egitim-kursu.html" >
 			Detaylı Bilgi &gt;&gt;		</a>
@@ -280,8 +242,7 @@ var userSettings = {"url":"/","uid":"0","time":"1793818137","secure":"1"};
 				</div>
 		<div class="thim-ekits-course__content">		<h3 class="thim-ekits-course__title">
 		<a href="../12-sinif-egitim-kursu.html" ><span class='course-title'>12. Sınıf Eğitim Kursu</span></a>		</h3>
-				<div class="thim-ekits-course__excerpt">
-			12. Sınıf Eğitim Programımız, öğrencilerimizi deneyimli öğretmen kadromuzla YKS'ye odaklı olarak hazırlar. Hafta sonu 12 saat ders, hafta içi okul programına uyumlu özel çalışma saatleri...		</div>
+				<div class="thim-ekits-course__excerpt">TYT ve AYT hazırlığını okul programıyla birlikte planlayan, deneme analizleriyle desteklenen 12. sınıf programı.</div>
 				<a class="thim-ekits-course__read-more"
 		   href="../12-sinif-egitim-kursu.html" >
 			Detaylı Bilgi &gt;&gt;		</a>
@@ -296,8 +257,7 @@ var userSettings = {"url":"/","uid":"0","time":"1793818137","secure":"1"};
 				</div>
 		<div class="thim-ekits-course__content">		<h3 class="thim-ekits-course__title">
 		<a href="../yks-hazirlik-kursu.html" ><span class='course-title'>YKS Hazırlık Kursu</span></a>		</h3>
-				<div class="thim-ekits-course__excerpt">
-			YKS Hazırlık Programımız, mezun durumdaki öğrencilere yönelik yoğunlaştırılmış bir eğitim sunar. Hafta içi 20 saat ders ve öğleden sonra bire bir çalışmalar, hafta sonu ise...		</div>
+				<div class="thim-ekits-course__excerpt">Mezun öğrenciler için mevcut seviyeden başlayan, konu çalışması ile deneme analizini birleştiren TYT–AYT programı.</div>
 				<a class="thim-ekits-course__read-more"
 		   href="../yks-hazirlik-kursu.html" >
 			Detaylı Bilgi &gt;&gt;		</a>
@@ -374,7 +334,7 @@ var userSettings = {"url":"/","uid":"0","time":"1793818137","secure":"1"};
 					} );
 				} )();
 			</script>
-			<div class="navbar-mobile-button"><a class="item-menubar" href="../index.html" title="Kuantum Sayısal Akademi"><i class="tk tk-home"></i><span>Anasayfa</span></a><a class="item-menubar active" href="index.html" title="Kurs"><i class="lp-icon-book-open"></i><span>Kurs</span></a><a class="item-menubar search-toggle" href="../kurs-arama.html"><i class="tk tk-search"></i><span>Ara</span><a class="item-menubar physc-link-login" href="#" title="Giriş"><i class="tk tk-user"></i><span>Giriş</span></a></div><link rel='stylesheet' id='elementor-post-34017-css' href='../wp-content/uploads/elementor/css/post-34017.css%3Fver=1793478198.css' media='all' />
+			<div class="navbar-mobile-button"><a class="item-menubar" href="../index.html" title="Kuantum Sayısal Akademi"><i class="tk tk-home"></i><span>Anasayfa</span></a><a class="item-menubar active" href="index.html" title="Kurs"><i class="lp-icon-book-open"></i><span>Kurs</span></a><a class="item-menubar" href="{{contact_tel}}" title="Telefonla ara"><i class="tk tk-phone"></i><span>Ara</span></a><a class="item-menubar" href="../iletisim/index.html" title="İletişim"><i class="tk tk-map-marker"></i><span>İletişim</span></a></div><link rel='stylesheet' id='elementor-post-34017-css' href='../wp-content/uploads/elementor/css/post-34017.css%3Fver=1793478198.css' media='all' />
 <link rel='stylesheet' id='swiper-css' href='../wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5' media='all' />
 <link rel='stylesheet' id='e-swiper-css' href='../wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css%3Fver=4.3.5.css' media='all' />
 <link rel='stylesheet' id='phys-list-course-css' href='../wp-content/themes/edusmart/assets/css/list-course.css%3Fver=1.0.9.css' media='all' />
@@ -439,18 +399,6 @@ var ElementorProFrontendConfig = {"ajaxurl":"","nonce":"","urls":{"assets":"../w
 <script id="elementor-pro-frontend-js" src="../wp-content/plugins/elementor-pro/assets/js/frontend.min.js%3Fver=3.35.1"></script>
 <script id="pro-elements-handlers-js" src="../wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js%3Fver=3.35.1"></script>
 <script data-wp-strategy="defer" defer id="thim-ekit-frontend-js" src="../wp-content/plugins/thim-elementor-kit/build/frontend.js%3Fver=1.4.8"></script>
-<script id="wp-private-apis-js" src="../wp-includes/js/dist/private-apis.min.js%3Fver=eb85f28c4c729bb4f002"></script>
-<script id="wp-url-js" src="../wp-includes/js/dist/url.min.js%3Fver=7b0de086d4ae11d55704"></script>
-<script id="wp-api-fetch-js-translations">
-( function( domain, translations ) {
-	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
-	localeData[""].domain = domain;
-	wp.i18n.setLocaleData( localeData, domain );
-} )( "default", {"translation-revision-date":"2026-10-31 07:16:03+0000","generator":"GlotPress\/4.1.0","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=2; plural=n > 1;","lang":"tr"},"Could not get a valid response from the server.":["Sunucudan ge\u00e7erli bir yan\u0131t al\u0131namad\u0131."],"Unable to connect. Please check your Internet connection.":["Ba\u011flant\u0131 kurulamad\u0131. L\u00fctfen internet ba\u011flant\u0131n\u0131z\u0131 denetleyin."],"Media upload failed. If this is a photo or a large image, please scale it down and try again.":["Ortam kar\u015f\u0131ya y\u00fcklenemedi. Bir foto\u011fraf veya b\u00fcy\u00fck bir g\u00f6rsel y\u00fckl\u00fcyorsan\u0131z l\u00fctfen k\u00fc\u00e7\u00fclt\u00fcp yeniden deneyin."],"The response is not a valid JSON response.":["Yan\u0131t ge\u00e7erli bir JSON yan\u0131t\u0131 de\u011fil."]}},"comment":{"reference":"wp-includes\/js\/dist\/api-fetch.js"}} );
-//# sourceURL=wp-api-fetch-js-translations
-</script>
-<script id="wp-api-fetch-js" src="../wp-includes/js/dist/api-fetch.min.js%3Fver=6f2a4faeee3c722b1e57"></script>
-
 <script id="thim-ekit-widgets-js-extra">
 var ekits_script = {"ajax_url":"","text_minutes":"\u00a0minutes","text_second":"\u00a0second"};
 //# sourceURL=thim-ekit-widgets-js-extra

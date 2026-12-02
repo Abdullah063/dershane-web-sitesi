@@ -6,13 +6,7 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 
 
-	<script id="lpData">
-var lpData = {"site_url":"https:\/\/kuantumsayisalakademi.com","user_id":0,"theme":"edusmart-child","lp_rest_url":"","nonce":"","is_course_archive":false,"courses_url":"https:\/\/kuantumsayisalakademi.com\/kurslar\/","urlParams":[],"lp_version":"4.4.13","lp_rest_load_ajax":"","ajaxUrl":"","lpAjaxUrl":"","coverImageRatio":5.16,"toast":{"gravity":"bottom","position":"center","duration":3000,"close":1,"stopOnFocus":1,"classPrefix":"lp-toast"},"i18n":{"yes":"Evet","cancel":"Vazge\u00e7","generate_with_ai":"Generate with AI","confirm_close_ai":"Are you sure you want to close? Generate data will stop."},"enable_open_ai":false};
-</script>
-<script id="lpSettingCourses">
-var lpSettingCourses = {"lpArchiveLoadAjax":1,"lpArchiveNoLoadAjaxFirst":0,"lpArchivePaginationType":"number","noLoadCoursesJs":0};
-</script>
-		<style id="learn-press-custom-css">
+	<style id="learn-press-custom-css">
 			:root {
 				--lp-container-max-width: 1290px;
 				--lp-cotainer-padding: 1rem;
@@ -30,30 +24,9 @@ var lpSettingCourses = {"lpArchiveLoadAjax":1,"lpArchiveNoLoadAjaxFirst":0,"lpAr
 
 
 
-<link rel='dns-prefetch' href='https://www.googletagmanager.com/' />
-<link rel='dns-prefetch' href='https://use.fontawesome.com/' />
-
-
-
-
 <style id="wp-img-auto-sizes-contain-inline-css">
 img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=wp-img-auto-sizes-contain-inline-css */
-</style>
-<style id="wp-emoji-styles-inline-css">
-
-	img.wp-smiley, img.emoji {
-		display: inline !important;
-		border: none !important;
-		box-shadow: none !important;
-		height: 1em !important;
-		width: 1em !important;
-		margin: 0 0.07em !important;
-		vertical-align: -0.1em !important;
-		background: none !important;
-		padding: 0 !important;
-	}
-/*# sourceURL=wp-emoji-styles-inline-css */
 </style>
 <style id="wp-block-library-inline-css">
 :root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
@@ -89,8 +62,6 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 :root { --wp-internal-comment: "Placeholder for wp_hoist_late_printed_styles() to replace with the global-styles printed at wp_footer." }
 /*# sourceURL=wp-global-styles-placeholder-inline-css */
 </style>
-<link rel='stylesheet' id='contact-form-7-css' href='../wp-content/plugins/contact-form-7/includes/css/styles.css%3Fver=6.2.4.1.css' media='all' />
-<link rel='stylesheet' id='wpcf7-redirect-script-frontend-css' href='../wp-content/plugins/wpcf7-redirect/build/assets/frontend-script.css%3Fver=2c532d7e2be36f6af233.css' media='all' />
 <link rel='stylesheet' id='elementor-frontend-css' href='../wp-content/plugins/elementor/assets/css/frontend.min.css%3Fver=4.3.5.css' media='all' />
 <link rel='stylesheet' id='widget-image-css' href='../wp-content/plugins/elementor/assets/css/widget-image.min.css%3Fver=4.3.5.css' media='all' />
 <link rel='stylesheet' id='e-animation-fadeIn-css' href='../wp-content/plugins/elementor/assets/lib/animations/styles/fadeIn.min.css%3Fver=4.3.5.css' media='all' />
@@ -223,7 +194,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 						<div class='post-formats-wrapper'><img width="1920" height="1080" src="../wp-content/uploads/2024/12/ailelerin_sinav_surecinde.webp" class="attachment-full size-full wp-post-image" alt="" decoding="async" srcset="../wp-content/uploads/2024/12/ailelerin_sinav_surecinde.webp 1920w, ../wp-content/uploads/2024/12/ailelerin_sinav_surecinde-300x169.webp 300w, ../wp-content/uploads/2024/12/ailelerin_sinav_surecinde-1024x576.webp 1024w, ../wp-content/uploads/2024/12/ailelerin_sinav_surecinde-768x432.webp 768w, ../wp-content/uploads/2024/12/ailelerin_sinav_surecinde-1536x864.webp 1536w, ../wp-content/uploads/2024/12/ailelerin_sinav_surecinde-600x338.webp 600w" sizes="(max-width: 1920px) 100vw, 1920px" /></div>		</header>
 
 		<div class="entry-summary">
-			<ul class="phys-social-share"><li class="heading">Share:</li><li><div class="facebook-social"><a target="_blank" class="facebook"  href="#" title="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"/></svg></a></div></li><li><div class="twitter-social"><a target="_blank" class="twitter" href="#" title="Twitter"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg></a></div></li><li><div class="pinterest-social"><a target="_blank" class="pinterest"  href="#" onclick="window.open(this.href); return false;" title="Pinterest"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path d="M204 6.5C101.4 6.5 0 74.9 0 185.6 0 256 39.6 296 63.6 296c9.9 0 15.6-27.6 15.6-35.4 0-9.3-23.7-29.1-23.7-67.8 0-80.4 61.2-137.4 140.4-137.4 68.1 0 118.5 38.7 118.5 109.8 0 53.1-21.3 152.7-90.3 152.7-24.9 0-46.2-18-46.2-43.8 0-37.8 26.4-74.4 26.4-113.4 0-66.2-93.9-54.2-93.9 25.8 0 16.8 2.1 35.4 9.6 50.7-13.8 59.4-42 147.9-42 209.1 0 18.9 2.7 37.5 4.5 56.4 3.4 3.8 1.7 3.4 6.9 1.5 50.4-69 48.6-82.5 71.4-172.8 12.3 23.4 44.1 36 69.3 36 106.2 0 153.9-103.5 153.9-196.8C384 71.3 298.2 6.5 204 6.5z"/></svg></a></div></li><li><div class="linkedin-social"><a target="_blank" class="linkedin" href="#" title="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M100.28 448H7.4V148.9h92.88zm-46.14-340.8C24.2 107.2 0 82.4 0 53.6 0 24.8 24.2 0 54.14 0c29.94 0 54.14 24.8 54.14 53.6 0 28.8-24.2 53.6-54.14 53.6zM447.9 448h-92.68V302.4c0-34.7-12.4-58.4-43.4-58.4-23.7 0-37.8 15.9-44 31.2-2.3 5.6-2.8 13.4-2.8 21.2V448h-92.68s1.2-239.4 0-264.1h92.68v37.4c12.3-19 34.3-46.1 83.4-46.1 60.8 0 106.4 39.7 106.4 125.1V448z"/></svg></a></div></li></ul>
+			
 			<div class="summary-content">
 						<div data-elementor-type="wp-post" data-elementor-id="33688" class="elementor elementor-33688" data-elementor-post-type="post">
 				<div class="elementor-element elementor-element-500476d0 e-flex e-con-boxed e-con e-parent" data-id="500476d0" data-element_type="container" data-e-type="container">
@@ -495,7 +466,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				</div>
 
 				<div class="entry-tag-share">
-										<ul class="phys-social-share"><li class="heading">Share:</li><li><div class="facebook-social"><a target="_blank" class="facebook"  href="#" title="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"/></svg></a></div></li><li><div class="twitter-social"><a target="_blank" class="twitter" href="#" title="Twitter"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg></a></div></li><li><div class="pinterest-social"><a target="_blank" class="pinterest"  href="#" onclick="window.open(this.href); return false;" title="Pinterest"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path d="M204 6.5C101.4 6.5 0 74.9 0 185.6 0 256 39.6 296 63.6 296c9.9 0 15.6-27.6 15.6-35.4 0-9.3-23.7-29.1-23.7-67.8 0-80.4 61.2-137.4 140.4-137.4 68.1 0 118.5 38.7 118.5 109.8 0 53.1-21.3 152.7-90.3 152.7-24.9 0-46.2-18-46.2-43.8 0-37.8 26.4-74.4 26.4-113.4 0-66.2-93.9-54.2-93.9 25.8 0 16.8 2.1 35.4 9.6 50.7-13.8 59.4-42 147.9-42 209.1 0 18.9 2.7 37.5 4.5 56.4 3.4 3.8 1.7 3.4 6.9 1.5 50.4-69 48.6-82.5 71.4-172.8 12.3 23.4 44.1 36 69.3 36 106.2 0 153.9-103.5 153.9-196.8C384 71.3 298.2 6.5 204 6.5z"/></svg></a></div></li><li><div class="linkedin-social"><a target="_blank" class="linkedin" href="#" title="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M100.28 448H7.4V148.9h92.88zm-46.14-340.8C24.2 107.2 0 82.4 0 53.6 0 24.8 24.2 0 54.14 0c29.94 0 54.14 24.8 54.14 53.6 0 28.8-24.2 53.6-54.14 53.6zM447.9 448h-92.68V302.4c0-34.7-12.4-58.4-43.4-58.4-23.7 0-37.8 15.9-44 31.2-2.3 5.6-2.8 13.4-2.8 21.2V448h-92.68s1.2-239.4 0-264.1h92.68v37.4c12.3-19 34.3-46.1 83.4-46.1 60.8 0 106.4 39.7 106.4 125.1V448z"/></svg></a></div></li></ul>				</div>
+														</div>
 
 				<!-- next prev -->
 
@@ -509,18 +480,11 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 						<span class="entry-read-time"><i class="tk tk-clock"></i><span class="meta-read-time">1 Dakika Okuma</span></span>					</a>
 							</div>
 
-				<!-- author -->
-						<div class="phys-about-author">
-			<div class="author-avatar">
-				<img src='https://secure.gravatar.com/avatar/d57786b8a315b7e4ff1855c0e19df6d755af468f6de33ebfafe5475b587c8a20?s=250&#038;d=identicon&#038;r=g' srcset='https://secure.gravatar.com/avatar/d57786b8a315b7e4ff1855c0e19df6d755af468f6de33ebfafe5475b587c8a20?s=250&#038;d=identicon&#038;r=g 2x' class='avatar avatar-100 photo' height='100' width='100' decoding='async'/>			</div>
-			<div class="author-top">
-				<a class="name" href="../author/kuantum/index.html">
-					Kuantum Sayısal Akademi				</a>
-				<div class="role">administrator</div>											</div>
-		</div>
+				
+						
 
 
-				<!-- related -->
+				
 							</div>
 		</div>
 
@@ -595,7 +559,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 					} );
 				} )();
 			</script>
-			<div class="navbar-mobile-button"><a class="item-menubar" href="../index.html" title="Kuantum Sayısal Akademi"><i class="tk tk-home"></i><span>Anasayfa</span></a><a class="item-menubar" href="../kurslar/index.html" title="Kurs"><i class="lp-icon-book-open"></i><span>Kurs</span></a><a class="item-menubar search-toggle" href="../kurs-arama.html"><i class="tk tk-search"></i><span>Ara</span><a class="item-menubar physc-link-login" href="#" title="Giriş"><i class="tk tk-user"></i><span>Giriş</span></a></div><link rel='stylesheet' id='elementor-post-34017-css' href='../wp-content/uploads/elementor/css/post-34017.css%3Fver=1793478198.css' media='all' />
+			<div class="navbar-mobile-button"><a class="item-menubar" href="../index.html" title="Kuantum Sayısal Akademi"><i class="tk tk-home"></i><span>Anasayfa</span></a><a class="item-menubar" href="../kurslar/index.html" title="Kurs"><i class="lp-icon-book-open"></i><span>Kurs</span></a><a class="item-menubar" href="{{contact_tel}}" title="Telefonla ara"><i class="tk tk-phone"></i><span>Ara</span></a><a class="item-menubar" href="../iletisim/index.html" title="İletişim"><i class="tk tk-map-marker"></i><span>İletişim</span></a></div><link rel='stylesheet' id='elementor-post-34017-css' href='../wp-content/uploads/elementor/css/post-34017.css%3Fver=1793478198.css' media='all' />
 <link rel='stylesheet' id='swiper-css' href='../wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5' media='all' />
 <link rel='stylesheet' id='e-swiper-css' href='../wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css%3Fver=4.3.5.css' media='all' />
 <link rel='stylesheet' id='learnpress-css' href='../wp-content/plugins/learnpress/assets/css/learnpress.min.css%3Fver=4.4.13.css' media='all' />
@@ -659,18 +623,6 @@ var ElementorProFrontendConfig = {"ajaxurl":"","nonce":"","urls":{"assets":"../w
 <script id="elementor-pro-frontend-js" src="../wp-content/plugins/elementor-pro/assets/js/frontend.min.js%3Fver=3.35.1"></script>
 <script id="pro-elements-handlers-js" src="../wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js%3Fver=3.35.1"></script>
 <script data-wp-strategy="defer" defer id="thim-ekit-frontend-js" src="../wp-content/plugins/thim-elementor-kit/build/frontend.js%3Fver=1.4.8"></script>
-<script id="wp-private-apis-js" src="../wp-includes/js/dist/private-apis.min.js%3Fver=eb85f28c4c729bb4f002"></script>
-<script id="wp-url-js" src="../wp-includes/js/dist/url.min.js%3Fver=7b0de086d4ae11d55704"></script>
-<script id="wp-api-fetch-js-translations">
-( function( domain, translations ) {
-	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
-	localeData[""].domain = domain;
-	wp.i18n.setLocaleData( localeData, domain );
-} )( "default", {"translation-revision-date":"2026-10-31 07:16:03+0000","generator":"GlotPress\/4.1.0","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=2; plural=n > 1;","lang":"tr"},"Could not get a valid response from the server.":["Sunucudan ge\u00e7erli bir yan\u0131t al\u0131namad\u0131."],"Unable to connect. Please check your Internet connection.":["Ba\u011flant\u0131 kurulamad\u0131. L\u00fctfen internet ba\u011flant\u0131n\u0131z\u0131 denetleyin."],"Media upload failed. If this is a photo or a large image, please scale it down and try again.":["Ortam kar\u015f\u0131ya y\u00fcklenemedi. Bir foto\u011fraf veya b\u00fcy\u00fck bir g\u00f6rsel y\u00fckl\u00fcyorsan\u0131z l\u00fctfen k\u00fc\u00e7\u00fclt\u00fcp yeniden deneyin."],"The response is not a valid JSON response.":["Yan\u0131t ge\u00e7erli bir JSON yan\u0131t\u0131 de\u011fil."]}},"comment":{"reference":"wp-includes\/js\/dist\/api-fetch.js"}} );
-//# sourceURL=wp-api-fetch-js-translations
-</script>
-<script id="wp-api-fetch-js" src="../wp-includes/js/dist/api-fetch.min.js%3Fver=6f2a4faeee3c722b1e57"></script>
-
 <script id="thim-ekit-widgets-js-extra">
 var ekits_script = {"ajax_url":"","text_minutes":"\u00a0minutes","text_second":"\u00a0second"};
 //# sourceURL=thim-ekit-widgets-js-extra

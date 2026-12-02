@@ -34,7 +34,8 @@ def rewrite_page(markup, source, pages, aliases=None):
             resolved = parts.path.lstrip('/')
         else:
             resolved = posixpath.normpath(posixpath.join(old_dir, parts.path))
-        destination = public_path(aliases.get(resolved, resolved)) if resolved in pages else resolved
+        resolved = aliases.get(resolved, resolved)
+        destination = public_path(resolved) if resolved in pages else resolved
         is_directory = resolved in pages or parts.path.endswith('/')
         if parts.path.startswith('/'):
             path = '/' + destination
@@ -68,8 +69,11 @@ def rewrite_page(markup, source, pages, aliases=None):
     return markup
 
 
-def legacy_redirect(source):
-    target = './' + posixpath.basename(source)[:-5] + '/'
+def legacy_redirect(source, destination=None):
+    if destination is None:
+        target = './' + posixpath.basename(source)[:-5] + '/'
+    else:
+        target = posixpath.relpath(public_path(destination) or '.', posixpath.dirname(source) or '.').rstrip('/') + '/'
     return ('<!doctype html>\n<html lang="tr"><head><meta charset="utf-8">'
             '<meta name="robots" content="noindex">'
             '<meta http-equiv="refresh" content="0;url=' + target + '">'

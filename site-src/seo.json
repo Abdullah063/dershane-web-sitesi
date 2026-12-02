@@ -114,12 +114,6 @@
       "type": "WebPage",
       "index": true
     },
-    "author/kuantum/index.html": {
-      "title": "Kuantum Sayısal Akademi, Kuantum Sayısal Akademi sitesinin yazarı",
-      "description": "Kuantum Sayısal Akademi bilgi ve arşiv sayfası.",
-      "type": "WebPage",
-      "index": false
-    },
     "blog/basari-stratejileri/index.html": {
       "title": "Başarı Stratejileri arşivleri - Kuantum Sayısal Akademi",
       "description": "Kuantum Sayısal Akademi bilgi ve arşiv sayfası.",
@@ -138,54 +132,6 @@
       "type": "WebPage",
       "index": false
     },
-    "bursluluk-sinavi-2026/aydinlatma-metni/index.html": {
-      "title": "Aydınlatma Metni - Kuantum Sayısal Akademi",
-      "description": "Kuantum Sayısal Akademi bilgi ve arşiv sayfası.",
-      "type": "WebPage",
-      "index": false
-    },
-    "course-category/10-sinif-egitim-programlari/index.html": {
-      "title": "10. Sınıf Eğitim Programları arşivleri - Kuantum Sayısal Akademi",
-      "description": "Kuantum Sayısal Akademi bilgi ve arşiv sayfası.",
-      "type": "WebPage",
-      "index": false
-    },
-    "course-category/11-sinif-egitim-programlari/index.html": {
-      "title": "11. Sınıf Eğitim Programları arşivleri - Kuantum Sayısal Akademi",
-      "description": "Kuantum Sayısal Akademi bilgi ve arşiv sayfası.",
-      "type": "WebPage",
-      "index": false
-    },
-    "course-category/12-sinif-egitim-programlari/index.html": {
-      "title": "12. Sınıf Eğitim Programları arşivleri - Kuantum Sayısal Akademi",
-      "description": "Kuantum Sayısal Akademi bilgi ve arşiv sayfası.",
-      "type": "WebPage",
-      "index": false
-    },
-    "course-category/tum-kurslar/index.html": {
-      "title": "Tüm Kurslar arşivleri - Kuantum Sayısal Akademi",
-      "description": "Kuantum Sayısal Akademi bilgi ve arşiv sayfası.",
-      "type": "WebPage",
-      "index": false
-    },
-    "course-category/yks-hazirlik-programi/index.html": {
-      "title": "YKS Hazırlık Programı arşivleri - Kuantum Sayısal Akademi",
-      "description": "Kuantum Sayısal Akademi bilgi ve arşiv sayfası.",
-      "type": "WebPage",
-      "index": false
-    },
-    "kurs-arama.html": {
-      "title": "için arama yaptınız - Kuantum Sayısal Akademi",
-      "description": "Kuantum Sayısal Akademi bilgi ve arşiv sayfası.",
-      "type": "WebPage",
-      "index": false
-    },
-    "ogretmen/kuantum/index.html": {
-      "title": "Öğretmenlerimiz - Kuantum Sayısal Akademi",
-      "description": "Kuantum Sayısal Akademi bilgi ve arşiv sayfası.",
-      "type": "WebPage",
-      "index": false
-    },
     "gizlilik-politikasi/index.html": {
       "title": "Gizlilik Politikası ve Hesap Silme - Kuantum Akademi Mobil",
       "description": "Kuantum Akademi mobil uygulamasında kişisel verilerin işlenmesi, paylaşılması, saklanması ve hesap silme talebi.",
@@ -200,6 +146,15 @@
     "kurslar/12-sinif-egitim-kursu/index.html": "12-sinif-egitim-kursu.html",
     "kurslar/12-sinif-yks-hazirlik-kursu/index.html": "12-sinif-egitim-kursu.html",
     "kurslar/mezun-yks-hazirlik-kursu/index.html": "yks-hazirlik-kursu.html",
-    "kurslar/yks-hazirlik-kursu/index.html": "yks-hazirlik-kursu.html"
+    "kurslar/yks-hazirlik-kursu/index.html": "yks-hazirlik-kursu.html",
+    "ogretmen/kuantum/index.html": "hakkimizda/index.html",
+    "author/kuantum/index.html": "blog/index.html",
+    "kurs-arama.html": "kurslar/index.html",
+    "bursluluk-sinavi-2026/aydinlatma-metni/index.html": "gizlilik-politikasi/index.html",
+    "course-category/tum-kurslar/index.html": "kurslar/index.html",
+    "course-category/10-sinif-egitim-programlari/index.html": "10-sinif-egitim-kursu.html",
+    "course-category/11-sinif-egitim-programlari/index.html": "11-sinif-egitim-kursu.html",
+    "course-category/12-sinif-egitim-programlari/index.html": "12-sinif-egitim-kursu.html",
+    "course-category/yks-hazirlik-programi/index.html": "yks-hazirlik-kursu.html"
   }
 }
