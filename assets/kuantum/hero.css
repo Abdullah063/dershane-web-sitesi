@@ -90,15 +90,32 @@
 }
 
 /* Continuous subject strip with two identical groups for a seamless loop. */
-.kuantum-subjects { width:100%; min-width:0; overflow:hidden; }
+.kuantum-subjects {
+ width:100%; min-width:0; overflow:hidden;
+ mask-image:linear-gradient(to right, transparent, black 14px, black calc(100% - 14px), transparent);
+}
 .kuantum-subject-track { display:flex; width:max-content; animation:kuantum-subject-scroll 24s linear infinite; }
 .kuantum-subject-group { display:flex; flex:none; align-items:center; gap:28px; padding-right:28px; }
-.kuantum-subject-group img { display:block; flex:none; width:220px; height:auto; object-fit:contain; }
+.kuantum-subject {
+ display:flex; flex:none; align-items:center; gap:8px;
+ width:250px; padding:4px 8px; box-sizing:border-box;
+}
+.kuantum-subject img {
+ display:block; flex:none; width:46%; height:auto; mix-blend-mode:multiply;
+ mask-image:radial-gradient(ellipse closest-side, black 81%, transparent 124%);
+}
+.kuantum-subject-label {
+ display:flex; flex-direction:column; gap:4px; text-align:left;
+ color:#172d45; font-size:21px; font-weight:700; line-height:1.15;
+}
+.kuantum-subject-label small { color:#394959; font-size:13px; font-weight:500; }
 .kuantum-subjects:hover .kuantum-subject-track { animation-play-state:paused; }
 @keyframes kuantum-subject-scroll { from { transform:translateX(0); } to { transform:translateX(-50%); } }
 @media(max-width:767px) {
  .kuantum-subject-group { gap:16px; padding-right:16px; }
- .kuantum-subject-group img { width:180px; }
+ .kuantum-subject { width:202px; }
+ .kuantum-subject-label { font-size:17px; }
+ .kuantum-subject-label small { font-size:11px; }
 }
 @media(prefers-reduced-motion:reduce) {
  .kuantum-subject-track { animation:none; }
