@@ -60,6 +60,10 @@
 .kuantum-intro-actions a + a { background:#0b2035; color:#fff; border-color:#ced7df; }
 .kuantum-intro-actions a:hover { background:#fff; color:#0b2035; }
 .kuantum-intro-actions a:focus-visible { outline:3px solid #fff; outline-offset:3px; }
+/* The desktop overlay already sits outside the page flow before it becomes fixed. */
+@media (min-width:1025px) {
+  body.home #masthead.overlay + #height-placeholder { display:none; }
+}
 @media (max-width:1024px) {
   .kuantum-intro-desktop { display:none; }
   .kuantum-intro-mobile { display:block; }
