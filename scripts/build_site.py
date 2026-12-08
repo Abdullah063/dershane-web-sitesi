@@ -31,8 +31,11 @@ def render_source(path, metadata):
     if unresolved:
         raise ValueError(f'{path}: unresolved template fields: {unresolved}')
     page = improve(apply_seo(page, path, SOURCE), path, ROOT, SOURCE)
-    # Share the small consent stylesheet across the page-specific CSS bundles.
-    return page.replace('</head>', f'<link rel="stylesheet" href="{prefix}assets/kuantum/analytics.css?v=3">\n</head>')
+    return page.replace('</head>', (
+        f'<link rel="stylesheet" href="{prefix}assets/kuantum/analytics.css?v=3">\n'
+        f'<link rel="stylesheet" href="{prefix}assets/kuantum/snow.css?v=3">\n'
+        f'<script src="{prefix}assets/kuantum/snow.js?v=2" defer></script>\n</head>'
+    ))
 
 
 def render(path, metadata):
