@@ -60,6 +60,8 @@ Kaynak şablon adları aynı kalır. Kaynaklarda mevcut HTML bağlantıları kul
 
 Eski kök `.html` dosyaları yönlendirme sayfalarıdır; silmeyin. Apache ve `mod_rewrite` destekleyen hosting için üretilen `.htaccess` dosyasını da yükleyin. Bu dosya eski `.html` ve açık `index.html` isteklerini 301 ile temiz adreslere yönlendirir. Yerel Python sunucusu `.htaccess` çalıştırmaz; eski kök adreslerdeki HTML/JavaScript yedek yönlendirmesi çalışır. Nginx gibi `.htaccess` okumayan sunucularda 301 kuralları hosting yapılandırmasına ayrıca eklenmelidir. Temiz dizin adresleri için framework gerekmez.
 
+Cloudflare üzerinden 301 vermek için `python3 scripts/cloudflare_redirects.py > /tmp/kuantum-redirects.csv` komutuyla güncel listeyi oluşturun. Cloudflare hesabında **Bulk Redirects** altında CSV’yi bir listeye aktarın ve o listeyi kullanan kuralı etkinleştirin. Liste, bilinen eski adresleri ilgili güncel sayfaya taşır. `www` için yol ve sorgu dizesi korunur. Bu kuralın çalışması için `www` trafiği Cloudflare proxy’sinden geçmelidir. Etkinleştirdikten sonra `curl -I 'https://www.kuantumsayisalakademi.com/iletisim/?kaynak=test'` ile 301 yanıtını ve `Location` başlığını kontrol edin.
+
 Dosyaları çift tıklamak yerine HTTP önizleme sunucusunu kullanın. Yayına yeni sayfa klasörleri ve `.htaccess` dahil tüm üretilen çıktıları birlikte yükleyin.
 
 Adres dönüşümü regresyon kontrolü:

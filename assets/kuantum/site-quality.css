@@ -40,3 +40,21 @@
 /* Long contact details must stay inside their card. */
 .elementor-icon-box-content { min-width:0; }
 .elementor-icon-box-description { overflow-wrap:anywhere; }
+
+#masthead .menu-right {
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+#masthead .kuantum-instagram {
+  display:inline-grid;
+  place-items:center;
+  flex:none;
+  width:44px;
+  height:44px;
+  border-radius:14px;
+  background:linear-gradient(30deg,#aa3849,#a32c78 55%,#643a9d);
+  color:#fff;
+}
+#masthead .kuantum-instagram svg { width:25px; height:25px; fill:currentColor; }
+#masthead .kuantum-instagram:hover { background:#842762; }

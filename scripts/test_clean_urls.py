@@ -1,11 +1,15 @@
 """Regression checks for clean URLs and unchanged layout/asset destinations."""
 import json
 import posixpath
+import re
 import unittest
+import csv
+import subprocess
+import sys
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 from build_site import ROOT, SOURCE, render, render_source, generated_files
-from clean_urls import output_path, rewrite_page
+from clean_urls import output_path, public_path, rewrite_page
 
 class Document(HTMLParser):
     def __init__(self):
@@ -33,6 +37,40 @@ def destination(url, page):
     return resolved + ('?' + p.query if p.query else '')
 
 class CleanURLs(unittest.TestCase):
+    def test_cloudflare_import_and_static_fallbacks_agree(self):
+        pages = json.loads((SOURCE / 'pages.json').read_text())
+        seo = json.loads((SOURCE / 'seo.json').read_text())
+        domain = seo['domain']
+        host = urlsplit(domain).hostname
+        csv_text = subprocess.check_output(
+            [sys.executable, ROOT / 'scripts/cloudflare_redirects.py'], text=True)
+        rows = list(csv.reader(csv_text.splitlines()))
+        self.assertIn(['www.' + host + '/', domain + '/', '301',
+                       'TRUE', 'FALSE', 'TRUE', 'TRUE'], rows)
+        redirects = {row[0]: row[1] for row in rows}
+        self.assertEqual(len(rows), len(redirects))
+        for source in pages:
+            self.assertNotIn(host + '/' + public_path(source), redirects)
+        for old, new in seo['aliases'].items():
+            canonical = domain + '/' + public_path(new)
+            for file in {old, output_path(old)}:
+                self.assertEqual(redirects[host + '/' + file], canonical)
+                markup = (ROOT / file).read_text()
+                self.assertIn(f'rel="canonical" href="{canonical}"', markup)
+                self.assertIn('http-equiv="refresh"', markup)
+                self.assertNotIn('noindex', markup)
+
+    def test_retired_course_routes_redirect_permanently(self):
+        rules = (ROOT / '.htaccess').read_text()
+        for path in ('kurslar/12-sinif-yks-hazirlik-kursu',
+                     'kurslar/12-sinif-yks-hazirlik-kursu/',
+                     'kurslar/12-sinif-yks-hazirlik-kursu/index.html',
+                     '12-sinif-egitim-kursu/index.html'):
+            matches = [target for pattern, target in
+                       re.findall(r'^RewriteRule (\S+) (\S+) \[R=301,L\]$', rules, re.M)
+                       if re.fullmatch(pattern, path)]
+            self.assertEqual(matches, ['/12-sinif-egitim-kursu/'], path)
+
     def test_all_pages_preserve_layout_assets_and_use_clean_links(self):
         pages = json.loads((SOURCE / 'pages.json').read_text())
         for source, data in pages.items():

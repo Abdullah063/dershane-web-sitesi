@@ -69,14 +69,24 @@ def rewrite_page(markup, source, pages, aliases=None):
     return markup
 
 
-def legacy_redirect(source, destination=None):
-    if destination is None:
-        target = './' + posixpath.basename(source)[:-5] + '/'
-    else:
-        target = posixpath.relpath(public_path(destination) or '.', posixpath.dirname(source) or '.').rstrip('/') + '/'
+def redirect_paths(pages, aliases):
+    """Map explicit legacy requests to the final public paths, excluding live directories."""
+    redirects = {}
+    for source in pages:
+        for path in (source, output_path(source)):
+            redirects[path] = public_path(source)
+    for source, destination in aliases.items():
+        directory = public_path(source)
+        for path in (source, output_path(source), directory, directory.rstrip('/')):
+            redirects[path] = public_path(destination)
+    return redirects
+
+
+def legacy_redirect(source, destination, domain):
+    canonical = domain.rstrip('/') + '/' + public_path(destination)
+    target = posixpath.relpath(public_path(destination) or '.', posixpath.dirname(source) or '.') + '/'
     return ('<!doctype html>\n<html lang="tr"><head><meta charset="utf-8">'
-            '<meta name="robots" content="noindex">'
             '<meta http-equiv="refresh" content="0;url=' + target + '">'
-            '<link rel="canonical" href="' + target + '"><title>Yönlendiriliyor</title>'
+            '<link rel="canonical" href="' + canonical + '"><title>Yönlendiriliyor</title>'
             '<script>location.replace(' + json.dumps(target) + ' + location.search + location.hash);</script>'
             '</head><body><a href="' + target + '">Sayfaya devam et</a></body></html>\n')
