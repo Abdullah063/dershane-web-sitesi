@@ -30,11 +30,13 @@ def apply_seo(markup, path, source):
     org_id=domain+'/#academy'
     org={'@type':['EducationalOrganization','LocalBusiness'],'@id':org_id,'name':business['business_name'],'url':domain+'/',
          'telephone':business['contact_tel'].removeprefix('tel:'),'email':business['contact_email'],
-         'logo':domain+'/assets/kuantum/akademi-logo-atom-k.png',
+         'alternateName':'Kuantum Sayısal Akademi',
+         'logo':{'@type':'ImageObject','url':domain+'/assets/kuantum/akademi-logo-atom-k.png'},
          'image':domain+'/assets/kuantum/paylasim-atom-k.jpg',
          'address':{'@type':'PostalAddress','streetAddress':business['address_street'],'addressLocality':business['address_locality'],'addressRegion':business['address_region'],'addressCountry':business['address_country'],'postalCode':business['address_postal_code']},
          'hasMap':html.unescape(business['contact_map']),
-         'areaServed':{'@type':'City','name':'Eskişehir'}}
+         'areaServed':{'@type':'City','name':'Eskişehir'},
+         'sameAs':['https://www.instagram.com/'+business['instagram_handle']+'/']}
     website={'@type':'WebSite','@id':domain+'/#website','url':domain+'/','name':business['business_name'],'inLanguage':'tr-TR','publisher':{'@id':org_id}}
     webpage={'@type':settings['type'],'@id':canonical+'#webpage','url':canonical,'name':title,'description':description,'inLanguage':'tr-TR','isPartOf':{'@id':domain+'/#website'},'about':{'@id':org_id}}
     graph=[org,website,webpage]

@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html itemscope itemtype="http://schema.org/WebPage" lang="tr">
+<html lang="tr">
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
@@ -292,18 +292,18 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 							<div class="elementor-icon-box-wrapper">
 
 						<div class="elementor-icon-box-icon">
-				<a href="{{contact_mailto}}" target="_blank" class="elementor-icon" tabindex="-1" aria-label="E-posta">
-				<i aria-hidden="true" class="tk tk-envelope2"></i>				</a>
+				<!--email_off--><a href="{{contact_mailto}}" target="_blank" class="elementor-icon" tabindex="-1" aria-label="E-posta">
+				<i aria-hidden="true" class="tk tk-envelope2"></i>				</a><!--/email_off-->
 			</div>
 
 						<div class="elementor-icon-box-content">
 
 									<span class="elementor-icon-box-title">
-						<a href="{{contact_mailto}}" target="_blank" >
-							E-posta						</a>
+						<!--email_off--><a href="{{contact_mailto}}" target="_blank" >
+							E-posta						</a><!--/email_off-->
 					</span>
 
-									<p class="elementor-icon-box-description"><a href="{{contact_mailto}}">{{contact_email}}</a></p>
+									<p class="elementor-icon-box-description"><!--email_off--><a href="{{contact_mailto}}">{{contact_email}}</a><!--/email_off--></p>
 
 			</div>
 

@@ -3,7 +3,7 @@
   "pages": {
     "index.html": {
       "title": "Eskişehir YKS ve Lise Kursu | Kuantum Sayısal Akademi",
-      "description": "Eskişehir Odunpazarı’nda 9, 10, 11, 12. sınıf ve YKS hazırlık programları. Kuantum Sayısal Akademi kursları ve iletişim bilgilerini inceleyin.",
+      "description": "Eskişehir Odunpazarı’nda 9, 10, 11, 12. sınıf ve mezun YKS hazırlık programları; 6 kişilik gruplar, birebir destek ve deneme analizi. Programları inceleyin.",
       "type": "WebPage",
       "index": true
     },
@@ -44,7 +44,7 @@
     },
     "kurslar/index.html": {
       "title": "Eskişehir Kurs Programları | Kuantum Sayısal Akademi",
-      "description": "9, 10, 11 ve 12. sınıf kursları ile YKS hazırlık programını karşılaştırın. Eskişehir Odunpazarı’ndaki Kuantum Sayısal Akademi programlarını keşfedin.",
+      "description": "Eskişehir Odunpazarı’nda 9, 10, 11, 12. sınıf ve mezun YKS hazırlık programlarını karşılaştırın; 6 kişilik gruplar ve veli takibi hakkında bilgi alın.",
       "type": "CollectionPage",
       "index": true
     },
@@ -91,44 +91,44 @@
       "index": true
     },
     "blog/index.html": {
-      "title": "YKS ve Öğrenci Rehberliği Yazıları | Kuantum Akademi",
+      "title": "YKS ve Öğrenci Rehberliği Yazıları | Kuantum Sayısal Akademi",
       "description": "TYT çalışma önerileri, sınav kaygısı ve ailelere yönelik rehberlik yazıları. Kuantum Sayısal Akademi ile sınava hazırlık sürecine dair içerikleri keşfedin.",
       "type": "CollectionPage",
       "index": true
     },
     "sinav-kaygisiyla-bas-etme-yollari-yks-ogrencileri-icin/index.html": {
-      "title": "Sınav Kaygısıyla Baş Etme Yolları | Kuantum Akademi",
+      "title": "Sınav Kaygısıyla Baş Etme Yolları | Kuantum Sayısal Akademi",
       "description": "YKS hazırlığında sınav kaygısını anlamak, çalışma düzenini korumak ve sınav sürecini yönetmek için öneriler. Kuantum Sayısal Akademi rehberlik yazısı.",
       "type": "WebPage",
       "index": true
     },
     "tytde-basariyi-arttiran-5-altin-kural/index.html": {
-      "title": "TYT Hazırlığında 5 Çalışma Önerisi | Kuantum Akademi",
+      "title": "TYT Hazırlığında 5 Çalışma Önerisi | Kuantum Sayısal Akademi",
       "description": "TYT hazırlığında konu öğrenimi, soru çözümü, zaman yönetimi ve deneme değerlendirmesi için çalışma önerileri. Sınava hazırlık planınızı güçlendirin.",
       "type": "WebPage",
       "index": true
     },
     "ailelerin-sinav-surecinde-cocuklarina-yaklasimi-nasil-olmali/index.html": {
-      "title": "Sınav Sürecinde Aile Desteği | Kuantum Akademi",
+      "title": "Sınav Sürecinde Aile Desteği | Kuantum Sayısal Akademi",
       "description": "Sınava hazırlanan çocuğunuzu dinlemek, destekleyici iletişim kurmak ve beklentileri yönetmek için ailelere öneriler. Kuantum Akademi rehberlik yazısı.",
       "type": "WebPage",
       "index": true
     },
     "blog/basari-stratejileri/index.html": {
-      "title": "Başarı Stratejileri arşivleri - Kuantum Sayısal Akademi",
-      "description": "Kuantum Sayısal Akademi bilgi ve arşiv sayfası.",
+      "title": "Başarı Stratejileri | Kuantum Sayısal Akademi",
+      "description": "Sınava hazırlıkta çalışma düzeni, TYT stratejileri ve başarıya yönelik önerileri içeren yazılar. Kuantum Sayısal Akademi Başarı Günlüğü.",
       "type": "WebPage",
       "index": false
     },
     "blog/kurumsal-haberler/index.html": {
-      "title": "Kurumsal Haberler arşivleri - Kuantum Sayısal Akademi",
-      "description": "Kuantum Sayısal Akademi bilgi ve arşiv sayfası.",
+      "title": "Kurumsal Haberler | Kuantum Sayısal Akademi",
+      "description": "Kuantum Sayısal Akademi’den kurum duyuruları ve haberler. Eskişehir Odunpazarı’ndaki akademimizle ilgili güncel bilgileri bu sayfada bulabilirsiniz.",
       "type": "WebPage",
       "index": false
     },
     "blog/ogrenci-rehberligi/index.html": {
-      "title": "Öğrenci Rehberliği arşivleri - Kuantum Sayısal Akademi",
-      "description": "Kuantum Sayısal Akademi bilgi ve arşiv sayfası.",
+      "title": "Öğrenci Rehberliği | Kuantum Sayısal Akademi",
+      "description": "Sınav kaygısı, aile desteği ve düzenli çalışma üzerine öğrenci ve veli rehberliği yazıları. Kuantum Sayısal Akademi Başarı Günlüğü.",
       "type": "WebPage",
       "index": false
     },
@@ -155,6 +155,10 @@
     "course-category/10-sinif-egitim-programlari/index.html": "10-sinif-egitim-kursu.html",
     "course-category/11-sinif-egitim-programlari/index.html": "11-sinif-egitim-kursu.html",
     "course-category/12-sinif-egitim-programlari/index.html": "12-sinif-egitim-kursu.html",
-    "course-category/yks-hazirlik-programi/index.html": "yks-hazirlik-kursu.html"
+    "course-category/yks-hazirlik-programi/index.html": "yks-hazirlik-kursu.html",
+    "ogretmen/index.html": "hakkimizda/index.html",
+    "author/index.html": "blog/index.html",
+    "bursluluk-sinavi-2026/index.html": "kayit-ve-basvuru/index.html",
+    "course-category/index.html": "kurslar/index.html"
   }
 }

@@ -133,9 +133,9 @@
 									<i aria-hidden="true" class="tk tk-phone"></i>								</span>{{contact_phone}}</a>
 												</li>
 												<li>
-														<a href="{{contact_mailto}}" target="_blank" style="overflow-wrap: anywhere">
+														<!--email_off--><a href="{{contact_mailto}}" target="_blank" style="overflow-wrap: anywhere">
 																									<span>
-									<i aria-hidden="true" class="tk tk-envelope"></i>								</span>{{contact_email}}</a>
+									<i aria-hidden="true" class="tk tk-envelope"></i>								</span>{{contact_email}}</a><!--/email_off-->
 												</li>
 												<li>
 														<a href="{{contact_map}}" target="_blank">
@@ -160,7 +160,7 @@
 
 		<div class="thim-ekit-site-logo">
 							<a href="{{root}}index.html" rel="home" aria-label="Kuantum Sayısal Akademi">
-					<img src="{{root}}assets/kuantum/akademi-logo-atom-k.png" title="" alt="" loading="lazy" />				</a>
+					<img src="{{root}}assets/kuantum/akademi-logo-atom-k.png" title="" alt="Kuantum Sayısal Akademi" loading="lazy" />				</a>
 					</div>
 
 						</div>

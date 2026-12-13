@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html itemscope itemtype="http://schema.org/WebPage" lang="tr">
+<html lang="tr">
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
@@ -202,7 +202,7 @@ wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
 				<div class="elementor-widget-container">
 
 		<div class="thim-ekit-single-course__image">
-			<img width="1672" height="941" alt="10. sınıf derslerine yönelik çalışma" loading="lazy" src="assets/kuantum/egitim-gorselleri/sinif-10.webp" class="attachment-full size-full wp-image-35032" />		</div>
+			<img width="1672" height="941" alt="10. sınıf derslerine yönelik çalışma" fetchpriority="high" src="assets/kuantum/egitim-gorselleri/sinif-10.webp" class="attachment-full size-full wp-image-35032" />		</div>
 
 						</div>
 				</div>

@@ -115,6 +115,22 @@ RewriteCond %{THE_REQUEST} "\s/+[^?\s]*index\.html[?\s]"
 RewriteRule ^course\-category/yks\-hazirlik\-programi/index\.html$ /yks-hazirlik-kursu/ [R=301,L]
 RewriteRule ^course\-category/yks\-hazirlik\-programi/$ /yks-hazirlik-kursu/ [R=301,L]
 RewriteRule ^course\-category/yks\-hazirlik\-programi$ /yks-hazirlik-kursu/ [R=301,L]
+RewriteCond %{THE_REQUEST} "\s/+[^?\s]*index\.html[?\s]"
+RewriteRule ^ogretmen/index\.html$ /hakkimizda/ [R=301,L]
+RewriteRule ^ogretmen/$ /hakkimizda/ [R=301,L]
+RewriteRule ^ogretmen$ /hakkimizda/ [R=301,L]
+RewriteCond %{THE_REQUEST} "\s/+[^?\s]*index\.html[?\s]"
+RewriteRule ^author/index\.html$ /blog/ [R=301,L]
+RewriteRule ^author/$ /blog/ [R=301,L]
+RewriteRule ^author$ /blog/ [R=301,L]
+RewriteCond %{THE_REQUEST} "\s/+[^?\s]*index\.html[?\s]"
+RewriteRule ^bursluluk\-sinavi\-2026/index\.html$ /kayit-ve-basvuru/ [R=301,L]
+RewriteRule ^bursluluk\-sinavi\-2026/$ /kayit-ve-basvuru/ [R=301,L]
+RewriteRule ^bursluluk\-sinavi\-2026$ /kayit-ve-basvuru/ [R=301,L]
+RewriteCond %{THE_REQUEST} "\s/+[^?\s]*index\.html[?\s]"
+RewriteRule ^course\-category/index\.html$ /kurslar/ [R=301,L]
+RewriteRule ^course\-category/$ /kurslar/ [R=301,L]
+RewriteRule ^course\-category$ /kurslar/ [R=301,L]
 </IfModule>
 
 # Static assets: one month; HTML must revalidate to pick up new builds.

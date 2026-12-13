@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html itemscope itemtype="http://schema.org/WebPage" lang="tr">
+<html lang="tr">
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
@@ -203,7 +203,7 @@ wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
 				<div class="elementor-widget-container">
 
 		<div class="thim-ekit-single-course__image">
-			<img width="1672" height="941" alt="Mezun öğrenciler için YKS hazırlığı" loading="lazy" src="assets/kuantum/egitim-gorselleri/yks.webp" class="attachment-full size-full wp-image-35208" />		</div>
+			<img width="1672" height="941" alt="Mezun öğrenciler için YKS hazırlığı" fetchpriority="high" src="assets/kuantum/egitim-gorselleri/yks.webp" class="attachment-full size-full wp-image-35208" />		</div>
 
 						</div>
 				</div>
@@ -436,7 +436,7 @@ wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
 		<div class="elementor-element elementor-element-11820ad e-con-full e-flex e-con e-child" data-id="11820ad" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-715bce3 loop-image-course elementor-widget elementor-widget-thim-loop-item-featured-image" data-id="715bce3" data-element_type="widget" data-e-type="widget" data-widget_type="thim-loop-item-featured-image.default">
 																<a href="10-sinif-egitim-kursu.html">
-							<img width="1672" height="941" alt="10. sınıf derslerine yönelik çalışma" fetchpriority="high" src="assets/kuantum/egitim-gorselleri/sinif-10.webp" class="attachment-full size-full wp-image-35032" />								</a>
+							<img width="1672" height="941" alt="10. sınıf derslerine yönelik çalışma" loading="lazy" src="assets/kuantum/egitim-gorselleri/sinif-10.webp" class="attachment-full size-full wp-image-35032" />								</a>
 															</div>
 				<div class="elementor-element elementor-element-332a095 elementor-view-stacked elementor-absolute loop-icon-hover elementor-shape-circle elementor-widget elementor-widget-icon" data-id="332a095" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="icon.default">
 							<div class="elementor-icon-wrapper">
