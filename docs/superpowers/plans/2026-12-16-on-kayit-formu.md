@@ -1,3 +1,5 @@
+> Bu ilk API/SMTP taslağı artık kullanılmıyor. Kullanıcının seçimiyle Google Formlar ve özel bağlı Google E-Tablolar listesine geçildi. Güncel kullanım: `docs/ON-KAYIT-YONETIM.md`.
+
 # Ön Kayıt Formu Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [x]`) syntax for tracking.

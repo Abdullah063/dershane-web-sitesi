@@ -146,7 +146,7 @@
     },
     "on-kayit/aydinlatma/index.html": {
       "title": "Ön Kayıt Aydınlatma Metni | Kuantum Sayısal Akademi",
-      "description": "Kuantum Sayısal Akademi ön kayıt formuna özel kişisel veri aydınlatma taslağı; amaç, veri kategorileri, aktarım, saklama ve başvuru hakları.",
+      "description": "Kuantum Sayısal Akademi ön kayıt formunda ad-soyad ve telefon bilgilerinin kullanım amacı, Google Formlar ve E-Tablolar üzerinde saklanması ve başvuru hakları.",
       "type": "WebPage",
       "index": false
     }

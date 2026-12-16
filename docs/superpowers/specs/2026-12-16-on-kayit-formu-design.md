@@ -1,3 +1,5 @@
+> Bu ilk API/SMTP taslağı artık kullanılmıyor. Kullanıcının seçimiyle Google Formlar ve özel bağlı Google E-Tablolar listesine geçildi. Güncel kullanım: `docs/ON-KAYIT-YONETIM.md`.
+
 # Ön kayıt / iletişim talebi sayfası
 
 Durum: Kullanıcı başvuru alıcısını `kuantumsayisalakademi@gmail.com` olarak doğruladı. İstenen sayfa yerelde hazırlanacak. Veri sorumlusunun resmî kimliği ve gönderim sunucusu tamamlanana kadar canlı başvuru kabulü kapalı kalacak. Bu eksikler sayfanın görünümünün hazırlanmasını engellemiyor.

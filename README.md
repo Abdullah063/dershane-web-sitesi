@@ -24,8 +24,8 @@ Tarayıcıda http://127.0.0.1:8080 adresini açın.
 - WordPress API/oEmbed ve RSS dışa aktarımları kaldırıldı.
 - Eski analiz hesabı, form gönderim ve emoji yükleme betikleri kaldırıldı.
 - `wp-content` ve `wp-includes` altındaki görünüm, menü ve slider bağımlılıkları korunur; bu klasörler topluca silinmemelidir.
-- Kayıt ve iletişim formları kaldırıldı; yerlerinde WhatsApp, telefon ve yol tarifi düğmeleri vardır. Formlar backend hazır olunca eklenecektir.
-- Yeni ön kayıt / iletişim formu `/on-kayit/` adresinde hazırlanmıştır. Ayrı aydınlatma taslağı vardır; resmî veri sorumlusu bilgileri ve e-posta servisi tamamlanana kadar başvuru kabulü kapalıdır. Etkinleştirme adımları: [server/ON-KAYIT-KURULUM.md](server/ON-KAYIT-KURULUM.md).
+- Genel iletişim bağlantıları WhatsApp, telefon ve yol tarifi üzerinden çalışır. Ön kayıt formu Google Formlar ile çalışır; sitenin kendi backend servisi yoktur.
+- `/on-kayit/` sayfası kurum hesabındaki yayımlanmış Google Formu gösterir. Ad-soyad, telefon ve başvuru beyanı Google Formlar yanıtlarına ve özel bağlı Google E-Tablolar dosyasına kaydedilir. E-posta/SMTP veya Python API kurulumu gerekmez. Yönetim: [docs/ON-KAYIT-YONETIM.md](docs/ON-KAYIT-YONETIM.md).
 - Eski kurum adını içeren sayfa adresleri sadeleştirildi; site içindeki bağlantılar güncellendi.
 - Eksik Elementor 4.3.5 dinamik JavaScript parçaları ve Elementor Pro 3.35.1 galeri dosyası aynı sürümlerden tamamlandı.
 

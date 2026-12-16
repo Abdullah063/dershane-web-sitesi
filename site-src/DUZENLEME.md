@@ -120,14 +120,14 @@ python3 scripts/test_clean_urls.py
 
 `python3 scripts/package_site.py` yalnızca ziyaretçiye gereken dosyaları `yayin/` klasörüne kopyalar. Sunucuya bu klasörün içeriği yüklenir; `site-src` ve `scripts` yüklenmez. Kaldırılan adresler `seo.json` içindeki `aliases` ile en yakın sayfaya yönlenir.
 
-## Ön kayıt / iletişim formu — 16 Aralık 2026
+## Ön kayıt formu — Google Formlar
 
-- `/on-kayit/`: Ad-soyad, Türkiye telefon numarası ve isteğe bağlı e-posta. Kesin kayıt, ödeme ve pazarlama izni oluşturmaz.
-- Kaynaklar: `site-src/pages/on-kayit/`, `assets/kuantum/pre-registration.css` ve `.js`. Form verileri analitiğe, URL'ye veya tarayıcının kalıcı depolamasına yazılmaz. Bu iki sayfada analitik yüklenmez; sitenin ortak, veri toplamayan kar efekti kullanılır.
-- Ön kayıt ve aydınlatma sayfaları sitenin ortak `header`/`footer` parçalarını, tema stillerini ve mobil alt gezinmesini kullanır; sayfa gezinmesi `pre-registration-navigation.js` ile çalışır. Ortak footer bu sayfalarda analitik betiğini yüklemez.
-- Başvuru alıcısı yalnızca `kuantumsayisalakademi@gmail.com`. Genel kurum e-postası ve mobil uygulama gizlilik sayfası değiştirilmedi.
-- Ayrı aydınlatma `on-kayit/aydinlatma/` adresindedir. Kurumun gerçek kişi/şirket unvanı, saklama süresi ve aktarım şartları doğrulanmadığından metin **taslak**, başvuru kabulü **kapalı**dır. İki sayfa hazırlık aşamasında `noindex, follow` kullanır.
-- `site-src/pre-registration.json` yalnızca kamuya açık form/aydınlatma ayarlarını içerir; SMTP kimlik bilgileri ortam değişkenlerinde ve web kökü dışında tutulur. Ayar bayrağını değiştirmek tek başına formu açmaz; yayımlanmış güncel aydınlatmanın da onaylı durumda olması gerekir.
-- E-posta API'si ve hosting bağlantısı ayrı kurulum gerektirir. Yalnızca `yayin/` yüklemek e-posta gönderimini açmaz. Ayrıntılar: `server/ON-KAYIT-KURULUM.md`.
-- Yerel önizleme: `python3 scripts/pre_registration_server.py --with-site`, ardından http://127.0.0.1:8092/on-kayit/ . Yapılandırma eksikken form kapalıdır ve telefon alternatifi gösterir.
-- Sınama: `python3 scripts/test_pre_registration.py`; izole arayüz kontrolü: `node scripts/test_pre_registration_browser.mjs` (Chrome ve Node 22+, yalnız uydurma veriler; gerçek e-posta göndermez). Ekran görüntüleri/kontrol kaydı `docs/qa/on-kayit/` altındadır.
+- `/on-kayit/` sayfası kurumun `kuantumsayisalakademi@gmail.com` Google hesabındaki yayımlanmış formu gömer. Yalnız ad-soyad, telefon ve yetişkin/aydınlatma beyanı istenir.
+- Yanıtlar Google Formlar ve kurumun özel bağlı Google E-Tablolar dosyasında saklanır. Yanıt tablosu/siteye yönetim bağlantısı gömülmez; form sonuç özeti kapalıdır.
+- `site-src/pre-registration.json` yalnızca herkese açık katılımcı bağlantısı ve kurum iletişim bilgisini içerir. Google hesabı şifresi, özel yönetim bağlantısı veya sunucu kimlik bilgisi içermez.
+- Form ve aydınlatma sayfası ortak site menüsü, alt bilgi, mobil gezinme ve kar efektini kullanır. Analitik bu iki sayfada kapalıdır.
+- Statik iframe, JavaScript olmadan da çalışır. Google engellenirse ayrı sekmede form açma bağlantısı ve telefon alternatifi vardır.
+- Formun alanları, telefon doğrulaması, kabul durumu ve onay mesajı Google Formlar'dan düzenlenir. Sitede başarı mesajı veya kayıt numarası taklit edilmez.
+- Yerel önizleme: `python3 scripts/preview_site.py` → http://127.0.0.1:8081/on-kayit/ .
+- Kontrol: `python3 scripts/test_pre_registration.py` ve `node scripts/test_pre_registration_browser.mjs`. İşaretli bir canlı test yanıtının özel e-tabloya yazıldığı, kurum hesabındaki Chrome oturumunda doğrulandı.
+- Yönetim ve silme notları: `docs/ON-KAYIT-YONETIM.md`.

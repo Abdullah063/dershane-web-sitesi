@@ -1,5 +1,5 @@
 {
-  "contract": "Site genelinde görünür Ön Kayıt kısayolu; veri okumayan, tıklamaları engellemeyen ve azaltılmış harekette gizlenen ortak kar efekti. Mevcut Kuantum web sitesiyle aynı gerçek header/footer, DM Sans, krem/lacivert renkler ve mobil alt gezinme; mobilde form önce gelir. Mobil ön kayıt; sabit kurum alıcısı; kesin kayıt iddiası yok; hukuki yapılandırma ve sunucu tamamlanana kadar kabul kapalı. Testler yalnız uydurma veriler ve yerel ağ taklidiyle yapıldı.",
+  "contract": "Statik site gerçek yayımlanmış Google Formu gömer. Ad-soyad/telefon ve başvuru beyanı kurumun özel Formlar/E-Tablolar hesabında saklanır; Python API, SMTP ve taklit başarı akışı yoktur. Siteye yanıt listesi veya yönetim bağlantısı eklenmez.",
   "targetViewports": [
     "360x844",
     "390x844",
@@ -7,63 +7,58 @@
   ],
   "accessibility": {
     "status": "pass",
-    "evidence": "Etiket ilişkileri, telefon/e-posta türleri, Tab sırası ve görünür odak, hata/başarı odağı, metinli hatalar doğrulandı. Metin/düğme kontrastı >=4.5, giriş sınırları >=3. Tam bir WCAG sertifikasyonu değildir."
+    "evidence": "Iframe başlığı, en az 44 px doğrudan bağlantı, klavye ile menü kapatma, Google formundaki zorunlu alan etiketleri ve gerçek gönderim beyanı kurum Chrome profilinde kontrol edildi."
   },
   "responsive": {
     "status": "pass",
-    "evidence": "320/360/390/1440 genişliklerinde yatay taşma yok; form ve aydınlatma yeniden akıyor."
+    "evidence": "320/360/390/1440 genişliklerinde ana sayfa kabuğu ve aydınlatma yatay taşmıyor; Google iframe genişliği kapsayıcıya uyuyor."
   },
   "contentStates": {
     "loading": {
       "status": "pass",
-      "evidence": "Gönderimde alanlar kilitleniyor, aria-busy ve görünür durum var; çift gönderim ikinci isteği oluşturmuyor."
+      "evidence": "Iframe alanı sabit yükseklikle ayrılmış; doğrudan form ve telefon bağlantıları yükleme sırasında da erişilebilir."
     },
     "empty": {
       "status": "pass",
-      "evidence": "Boş form sunucuya gitmiyor; dört zorunlu alan için metinli hata ve odak var."
+      "evidence": "Google Formlar kurum hesabında oluşturuldu; ad-soyad ve telefon alanları zorunlu."
     },
     "error": {
       "status": "pass",
-      "evidence": "502, eksik başarı yanıtı ve yanıt gövdesinin takılması başarısız kalıyor; alanlar korunuyor. Gövde zaman aşımı da arayüzü yeniden açıyor. Eski aydınlatma sürümü gönderimi kapatıyor."
+      "evidence": "Engellenen iframe ile ayrı sekme/telefon bağlantıları duruyor. Kurum Chrome profilinde geçersiz telefon ve eksik beyanın gönderimi reddettiği görüldü."
     },
     "partial": {
       "status": "not-applicable",
-      "reason": "Talep atomik; kısmi başvuru kabulü veya veri listesi yok."
+      "reason": "Sitede kısmi kayıt tutulmaz; Google Formlar ancak Gönder işlemiyle başvuruyu alır."
     },
     "success": {
       "status": "pass",
-      "evidence": "Yalnız accepted:true ve geçerli talep numarasıyla başarı; alanlar sıfırlanıyor ve başarıya odak taşınıyor."
+      "evidence": "Kurum Chrome profilinde TEST KAYDI - Lutfen aramayin yanıtı için gerçek Google onayı ve özel bağlı e-tabloda aynı ad/telefon satırı görüldü; site sahte kayıt numarası üretmez."
     },
     "permission": {
       "status": "pass",
-      "evidence": "Altyapı/hukuki bilgi eksik durumunda alanlar ve gönderim kapalı; telefon alternatifi mevcut."
+      "evidence": "Bağlı e-tablo paylaşımı kurum hesabında yalnızca bana özel olarak doğrulandı. Katılımcı sonuç özeti kapalı; yönetim ve e-tablo URL’leri site çıktısında bulunmuyor."
     }
   },
   "renderedEvidence": [
     {
       "viewport": "360x844",
       "artifact": "form-360.png",
-      "observation": "Ortak site menüsü ve alt bilgi, mevcut tipografi ve mobil alt gezinme kullanılıyor; taşma yok, etiketli alanlar ve tek gönderim akışı."
+      "observation": "Gerçek Google Form katılımcı adresi, ayrı sekme alternatifi, ortak menü ve mobil alt gezinme; yatay taşma yok."
     },
     {
       "viewport": "390x844",
       "artifact": "form-390.png",
-      "observation": "Ortak site menüsü ve alt bilgi, mevcut tipografi ve mobil alt gezinme kullanılıyor; taşma yok, etiketli alanlar ve tek gönderim akışı."
+      "observation": "Gerçek Google Form katılımcı adresi, ayrı sekme alternatifi, ortak menü ve mobil alt gezinme; yatay taşma yok."
     },
     {
       "viewport": "1440x900",
       "artifact": "form-1440.png",
-      "observation": "Ortak site menüsü ve alt bilgi, mevcut tipografi ve mobil alt gezinme kullanılıyor; taşma yok, etiketli alanlar ve tek gönderim akışı."
+      "observation": "Gerçek Google Form katılımcı adresi, ayrı sekme alternatifi, ortak menü ve mobil alt gezinme; yatay taşma yok."
     }
   ],
+  "checkedAt": "2026-12-16T15:37:32.427Z",
   "limitations": [
-    "Gerçek SMTP/Gmail teslimi yapılmadı.",
-    "Kurumun resmî veri sorumlusu ve hukuki değerlendirmesi henüz tamamlanmadı."
-  ],
-  "checkedAt": "2026-12-16T14:25:22.708Z",
-  "contrastRatios": {
-    "text": 10.35474573184942,
-    "inputBorder": 3.6520278129316206,
-    "button": 16.506287028959736
-  }
+    "Google Formlar içeriği üçüncü taraf hizmettir; aydınlatma ve saklama/silme uygulamalarının hukuki/idari doğrulaması kurum sorumluluğundadır.",
+    "Canlı başvuru akışı bir işaretli testle native Chrome üzerinden doğrulandı; bu tarayıcı betiği yeni başvuru göndermez."
+  ]
 }

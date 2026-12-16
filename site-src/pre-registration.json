@@ -1,9 +1,8 @@
 {
-  "enabled": false,
-  "legal_approved": false,
-  "notification_email": "kuantumsayisalakademi@gmail.com",
-  "controller_name": "",
-  "retention_days": null,
-  "transfer_description": "",
-  "notice_date": "16 Aralık 2026"
+  "provider": "google_forms",
+  "google_form_url": "https://docs.google.com/forms/d/e/1FAIpQLSdPsLQuRMKg4premWbM3PIHErUu8qj1187ceIzoT8bf1Zh8wA/viewform",
+  "contact_email": "kuantumsayisalakademi@gmail.com",
+  "notice_date": "16 Aralık 2026",
+  "contact_name": "Mehmet Serif Bozaslan",
+  "contact_title": "Kurum Merkezi Müdürü"
 }

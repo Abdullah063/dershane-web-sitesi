@@ -23,8 +23,6 @@ class References(HTMLParser):
         if attrs.get('srcset'):
             urls.extend(item.strip().split()[0] for item in attrs['srcset'].split(','))
         for url in urls:
-            if tag == 'form' and url == '/api/on-kayit' and attrs.get('method', '').lower() == 'post':
-                continue  # Same-origin endpoint served by pre_registration_server.py.
             parts = urlsplit(url)
             if parts.scheme or parts.netloc or not parts.path:
                 continue
