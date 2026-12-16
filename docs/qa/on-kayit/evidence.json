@@ -1,0 +1,69 @@
+{
+  "contract": "Site genelinde görünür Ön Kayıt kısayolu; veri okumayan, tıklamaları engellemeyen ve azaltılmış harekette gizlenen ortak kar efekti. Mevcut Kuantum web sitesiyle aynı gerçek header/footer, DM Sans, krem/lacivert renkler ve mobil alt gezinme; mobilde form önce gelir. Mobil ön kayıt; sabit kurum alıcısı; kesin kayıt iddiası yok; hukuki yapılandırma ve sunucu tamamlanana kadar kabul kapalı. Testler yalnız uydurma veriler ve yerel ağ taklidiyle yapıldı.",
+  "targetViewports": [
+    "360x844",
+    "390x844",
+    "1440x900"
+  ],
+  "accessibility": {
+    "status": "pass",
+    "evidence": "Etiket ilişkileri, telefon/e-posta türleri, Tab sırası ve görünür odak, hata/başarı odağı, metinli hatalar doğrulandı. Metin/düğme kontrastı >=4.5, giriş sınırları >=3. Tam bir WCAG sertifikasyonu değildir."
+  },
+  "responsive": {
+    "status": "pass",
+    "evidence": "320/360/390/1440 genişliklerinde yatay taşma yok; form ve aydınlatma yeniden akıyor."
+  },
+  "contentStates": {
+    "loading": {
+      "status": "pass",
+      "evidence": "Gönderimde alanlar kilitleniyor, aria-busy ve görünür durum var; çift gönderim ikinci isteği oluşturmuyor."
+    },
+    "empty": {
+      "status": "pass",
+      "evidence": "Boş form sunucuya gitmiyor; dört zorunlu alan için metinli hata ve odak var."
+    },
+    "error": {
+      "status": "pass",
+      "evidence": "502, eksik başarı yanıtı ve yanıt gövdesinin takılması başarısız kalıyor; alanlar korunuyor. Gövde zaman aşımı da arayüzü yeniden açıyor. Eski aydınlatma sürümü gönderimi kapatıyor."
+    },
+    "partial": {
+      "status": "not-applicable",
+      "reason": "Talep atomik; kısmi başvuru kabulü veya veri listesi yok."
+    },
+    "success": {
+      "status": "pass",
+      "evidence": "Yalnız accepted:true ve geçerli talep numarasıyla başarı; alanlar sıfırlanıyor ve başarıya odak taşınıyor."
+    },
+    "permission": {
+      "status": "pass",
+      "evidence": "Altyapı/hukuki bilgi eksik durumunda alanlar ve gönderim kapalı; telefon alternatifi mevcut."
+    }
+  },
+  "renderedEvidence": [
+    {
+      "viewport": "360x844",
+      "artifact": "form-360.png",
+      "observation": "Ortak site menüsü ve alt bilgi, mevcut tipografi ve mobil alt gezinme kullanılıyor; taşma yok, etiketli alanlar ve tek gönderim akışı."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "form-390.png",
+      "observation": "Ortak site menüsü ve alt bilgi, mevcut tipografi ve mobil alt gezinme kullanılıyor; taşma yok, etiketli alanlar ve tek gönderim akışı."
+    },
+    {
+      "viewport": "1440x900",
+      "artifact": "form-1440.png",
+      "observation": "Ortak site menüsü ve alt bilgi, mevcut tipografi ve mobil alt gezinme kullanılıyor; taşma yok, etiketli alanlar ve tek gönderim akışı."
+    }
+  ],
+  "limitations": [
+    "Gerçek SMTP/Gmail teslimi yapılmadı.",
+    "Kurumun resmî veri sorumlusu ve hukuki değerlendirmesi henüz tamamlanmadı."
+  ],
+  "checkedAt": "2026-12-16T14:25:22.708Z",
+  "contrastRatios": {
+    "text": 10.35474573184942,
+    "inputBorder": 3.6520278129316206,
+    "button": 16.506287028959736
+  }
+}

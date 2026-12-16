@@ -114,7 +114,7 @@ def bundle_styles(markup, path, root):
             if not src:return tag
             parts=urlsplit(html.unescape(src[2]))
             if parts.scheme or parts.netloc:return tag
-            file=root/Path(path).parent/unquote(parts.path)
+            file=(root/Path(path).parent/unquote(parts.path)).resolve()
             if not file.is_file():return tag
             css=file.read_text();base=file.parent
         def css_url(m):

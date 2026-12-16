@@ -6,10 +6,13 @@ import unittest
 import csv
 import subprocess
 import sys
+import tempfile
+from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 from build_site import ROOT, SOURCE, render, render_source, generated_files
 from clean_urls import output_path, public_path, rewrite_page
+from optimize_page import bundle_styles
 
 class Document(HTMLParser):
     def __init__(self):
@@ -37,6 +40,16 @@ def destination(url, page):
     return resolved + ('?' + p.query if p.query else '')
 
 class CleanURLs(unittest.TestCase):
+    def test_new_page_styles_bundle_before_output_directory_exists(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'assets').mkdir()
+            (root / 'assets/form.css').write_text('body { color: #123456; }')
+            markup = '<head><link rel="stylesheet" href="../../assets/form.css"></head>'
+            result = bundle_styles(markup, 'new/nested/index.html', root)
+            self.assertNotIn('href="../../assets/form.css"', result)
+            self.assertIn('color: #123456', next((root / 'assets/kuantum/generated').glob('*.css')).read_text())
+
     def test_cloudflare_import_and_static_fallbacks_agree(self):
         pages = json.loads((SOURCE / 'pages.json').read_text())
         seo = json.loads((SOURCE / 'seo.json').read_text())

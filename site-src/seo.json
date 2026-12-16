@@ -137,6 +137,18 @@
       "description": "Kuantum Akademi mobil uygulamasında kişisel verilerin işlenmesi, paylaşılması, saklanması ve hesap silme talebi.",
       "type": "WebPage",
       "index": false
+    },
+    "on-kayit/index.html": {
+      "title": "Ön Kayıt ve İletişim Talebi | Kuantum Sayısal Akademi",
+      "description": "Kuantum Sayısal Akademi eğitim programları için ön kayıt ve iletişim talebi oluşturun. Bu başvuru kesin kayıt veya ödeme yükümlülüğü oluşturmaz.",
+      "type": "WebPage",
+      "index": false
+    },
+    "on-kayit/aydinlatma/index.html": {
+      "title": "Ön Kayıt Aydınlatma Metni | Kuantum Sayısal Akademi",
+      "description": "Kuantum Sayısal Akademi ön kayıt formuna özel kişisel veri aydınlatma taslağı; amaç, veri kategorileri, aktarım, saklama ve başvuru hakları.",
+      "type": "WebPage",
+      "index": false
     }
   },
   "aliases": {

@@ -213,6 +213,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 		<div class="elementor-element elementor-element-530dd2a7 e-grid e-con-full e-con e-child" data-id="530dd2a7" data-element_type="container" data-e-type="container">
 		<div class="kuantum-contact-card">
 <h2>Size nasıl yardımcı olabiliriz?</h2>
+<p><a class="elementor-button" href="{{root}}on-kayit/index.html">Ön Kayıt / İletişim Talebi Formu</a></p>
 <p>Programlarımız, ders günleri ve kayıt koşulları hakkında bilgi almak için bize doğrudan ulaşın. Sorularınızı yanıtlayalım, öğrencimize uygun programı birlikte belirleyelim.</p>
 <div class="kuantum-contact-actions">
 <a class="is-primary" href="{{contact_whatsapp}}" target="_blank" rel="noopener noreferrer">WhatsApp’tan yazın</a>

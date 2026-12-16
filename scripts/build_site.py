@@ -24,6 +24,9 @@ def render_source(path, metadata):
         return match[0]
     page = TOKEN.sub(include, page)
     values = {**json.loads((SOURCE / 'site.json').read_text()), **metadata.get('values', {})}
+    if path.startswith('on-kayit/'):
+        from pre_registration_config import template_values
+        values.update(template_values(ROOT))
     page = TOKEN.sub(lambda m: values.get(m[1], m[0]), page)
     prefix = '../' * (len(Path(path).parts) - 1)
     page = page.replace('{{root}}', prefix)
@@ -31,8 +34,14 @@ def render_source(path, metadata):
     if unresolved:
         raise ValueError(f'{path}: unresolved template fields: {unresolved}')
     page = improve(apply_seo(page, path, SOURCE), path, ROOT, SOURCE)
+    if path.startswith('on-kayit/'):
+        # Shared footer is reused, but personal-data pages never load analytics.
+        page = re.sub(r'<aside id="analytics-consent".*?</aside>', '', page, flags=re.S)
+        page = re.sub(r'<script\b[^>]*src="[^"]*assets/kuantum/analytics\.js[^"]*"[^>]*>.*?</script>', '', page, flags=re.S)
+        page = re.sub(r'(?m)^ +(?=\t)|[ \t]+$', '', page)
+    else:
+        page = page.replace('</head>', f'<link rel="stylesheet" href="{prefix}assets/kuantum/analytics.css?v=3">\n</head>')
     return page.replace('</head>', (
-        f'<link rel="stylesheet" href="{prefix}assets/kuantum/analytics.css?v=3">\n'
         f'<link rel="stylesheet" href="{prefix}assets/kuantum/snow.css?v=3">\n'
         f'<script src="{prefix}assets/kuantum/snow.js?v=2" defer></script>\n</head>'
     ))

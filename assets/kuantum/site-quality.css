@@ -46,15 +46,35 @@
   align-items:center;
   gap:8px;
 }
-#masthead .kuantum-instagram {
-  display:inline-grid;
-  place-items:center;
+/* Visible from every page, including the mobile header. */
+#masthead .kuantum-apply {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
   flex:none;
-  width:44px;
-  height:44px;
-  border-radius:14px;
-  background:linear-gradient(30deg,#aa3849,#a32c78 55%,#643a9d);
-  color:#fff;
+  gap:10px;
+  min-height:50px;
+  padding:12px 18px;
+  border:2px solid #876321;
+  border-radius:12px;
+  background:linear-gradient(135deg,#f6d58d,#dfae4e);
+  color:#0b2035 !important;
+  box-shadow:0 0 0 3px #ffffffb3,0 5px 14px #0b203526;
+  font-size:15px;
+  font-weight:800;
+  line-height:1.4;
+  letter-spacing:.025em;
+  text-transform:uppercase;
+  white-space:nowrap;
+  text-decoration:none;
 }
-#masthead .kuantum-instagram svg { width:25px; height:25px; fill:currentColor; }
-#masthead .kuantum-instagram:hover { background:#842762; }
+#masthead .kuantum-apply svg { flex:none; }
+#masthead .kuantum-apply:hover { background:#0b2035; border-color:#0b2035; color:#fff !important; }
+#masthead .kuantum-apply:focus-visible { outline:3px solid #876321; outline-offset:4px; }
+@media(max-width:600px) {
+  #masthead .kuantum-apply { min-height:46px; padding:10px 12px; font-size:13px; }
+  #masthead .kuantum-apply svg { display:none; }
+}
+@media(max-width:380px) {
+  #masthead .width-logo { max-width:136px; }
+}

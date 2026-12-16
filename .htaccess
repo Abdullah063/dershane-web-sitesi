@@ -51,6 +51,10 @@ RewriteRule ^9\-sinif\-egitim\-kursu/index\.html$ /9-sinif-egitim-kursu/ [R=301,
 RewriteCond %{THE_REQUEST} "\s/+[^?\s]*index\.html[?\s]"
 RewriteRule ^gizlilik\-politikasi/index\.html$ /gizlilik-politikasi/ [R=301,L]
 RewriteCond %{THE_REQUEST} "\s/+[^?\s]*index\.html[?\s]"
+RewriteRule ^on\-kayit/index\.html$ /on-kayit/ [R=301,L]
+RewriteCond %{THE_REQUEST} "\s/+[^?\s]*index\.html[?\s]"
+RewriteRule ^on\-kayit/aydinlatma/index\.html$ /on-kayit/aydinlatma/ [R=301,L]
+RewriteCond %{THE_REQUEST} "\s/+[^?\s]*index\.html[?\s]"
 RewriteRule ^kurslar/10\-sinif\-egitim\-kursu/index\.html$ /10-sinif-egitim-kursu/ [R=301,L]
 RewriteRule ^kurslar/10\-sinif\-egitim\-kursu/$ /10-sinif-egitim-kursu/ [R=301,L]
 RewriteRule ^kurslar/10\-sinif\-egitim\-kursu$ /10-sinif-egitim-kursu/ [R=301,L]

@@ -1,0 +1,111 @@
+<!-- Existing public-site theme and shared navigation/footer styles. -->
+<style id="learn-press-custom-css">
+			:root {
+				--lp-container-max-width: 1290px;
+				--lp-cotainer-padding: 1rem;
+				--lp-primary-color: #ffb606;
+				--lp-secondary-color: #442e66;
+			}
+		</style>
+<link rel='stylesheet' id='font-awesome-official-css' href='https://use.fontawesome.com/releases/v7.0.1/css/all.css' media='all' integrity="sha384-rWj9FmWWt3OMqd9vBkWRhFavvVUYalYqGPoMdL1brs/qvvqz88gvLShYa4hKNyqb" crossorigin="anonymous" />
+<link rel='stylesheet' id='font-awesome-official-v4shim-css' href='https://use.fontawesome.com/releases/v7.0.1/css/v4-shims.css' media='all' integrity="sha384-cCODJHSivNBsaHei/8LC0HUD58kToSbDU+xT7Rs51BO1v/IvgT/uM0W6xMoUqKfn" crossorigin="anonymous" />
+<style id="wp-global-styles-placeholder-inline-css">
+:root { --wp-internal-comment: "Placeholder for wp_hoist_late_printed_styles() to replace with the global-styles printed at wp_footer." }
+/*# sourceURL=wp-global-styles-placeholder-inline-css */
+</style>
+<link rel='stylesheet' id='elementor-frontend-css' href='{{root}}wp-content/plugins/elementor/assets/css/frontend.min.css%3Fver=4.3.5.css' media='all' />
+<link rel='stylesheet' id='widget-image-css' href='{{root}}wp-content/plugins/elementor/assets/css/widget-image.min.css%3Fver=4.3.5.css' media='all' />
+<link rel='stylesheet' id='e-animation-fadeIn-css' href='{{root}}wp-content/plugins/elementor/assets/lib/animations/styles/fadeIn.min.css%3Fver=4.3.5.css' media='all' />
+<link rel='stylesheet' id='e-animation-zoomIn-css' href='{{root}}wp-content/plugins/elementor/assets/lib/animations/styles/zoomIn.min.css%3Fver=4.3.5.css' media='all' />
+<link rel='stylesheet' id='e-popup-css' href='{{root}}wp-content/plugins/elementor-pro/assets/css/conditionals/popup.min.css%3Fver=3.35.1.css' media='all' />
+<link rel='stylesheet' id='elementor-post-34301-css' href='{{root}}wp-content/uploads/elementor/css/post-34301.css%3Fver=1793478197.css' media='all' />
+<link rel='stylesheet' id='thim-ekit-frontend-css' href='{{root}}wp-content/plugins/thim-elementor-kit/build/frontend.css%3Fver=1.4.8.css' media='all' />
+<link rel='stylesheet' id='thim-ekit-widgets-css' href='{{root}}wp-content/plugins/thim-elementor-kit/build/widgets.css%3Fver=1.4.8.css' media='all' />
+<link rel='stylesheet' id='widget-heading-css' href='{{root}}wp-content/plugins/elementor/assets/css/widget-heading.min.css%3Fver=4.3.5.css' media='all' />
+<link rel='stylesheet' id='widget-icon-box-css' href='{{root}}wp-content/plugins/elementor/assets/css/widget-icon-box.min.css%3Fver=4.3.5.css' media='all' />
+<link rel='stylesheet' id='widget-social-icons-css' href='{{root}}wp-content/plugins/elementor/assets/css/widget-social-icons.min.css%3Fver=4.3.5.css' media='all' />
+<link rel='stylesheet' id='e-apple-webkit-css' href='{{root}}wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css%3Fver=4.3.5.css' media='all' />
+<link rel='stylesheet' id='widget-counter-css' href='{{root}}wp-content/plugins/elementor/assets/css/widget-counter.min.css%3Fver=4.3.5.css' media='all' />
+<link rel='stylesheet' id='widget-divider-css' href='{{root}}wp-content/plugins/elementor/assets/css/widget-divider.min.css%3Fver=4.3.5.css' media='all' />
+<link rel='stylesheet' id='swiper-css' href='{{root}}wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5' media='all' />
+<link rel='stylesheet' id='e-swiper-css' href='{{root}}wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css%3Fver=4.3.5.css' media='all' />
+<link rel='stylesheet' id='widget-image-carousel-css' href='{{root}}wp-content/plugins/elementor/assets/css/widget-image-carousel.min.css%3Fver=4.3.5.css' media='all' />
+<link rel='stylesheet' id='e-animation-hang-css' href='{{root}}wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-hang.min.css%3Fver=4.3.5.css' media='all' />
+<link rel='stylesheet' id='elementor-post-35169-css' href='{{root}}wp-content/uploads/elementor/css/post-35169.css%3Fver=1793478211.css' media='all' />
+<link rel='stylesheet' id='elementor-post-35939-css' href='{{root}}wp-content/uploads/elementor/css/post-35939.css%3Fver=1793478197.css' media='all' />
+<link rel='stylesheet' id='phys-style-css' href='{{root}}wp-content/themes/edusmart-child/style.css%3Fver=1.0.9.css' media='all' />
+<style id="phys-style-inline-css">
+:root{--phys-width_logo:222px;--phys-header_background_color:#fff;--phys-header_overlay_top:initial;--phys-header_overlay_border_radius:0px;--phys-header_overlay_background-wrapper:rgba(255, 255, 255, 0.2);--phys-header_overlay_background-content:#ffffff00;--phys-main_menu-font-family:DM Sans;--phys-main_menu-font-size:16px;--phys-main_menu-line-height:1.25em;--phys-main_menu-text-transform:none;--phys-main_menu-font-weight:600;--phys-main_menu-text-align:left;--phys-main_menu_padding:33px 12px;--phys-main_menu_color-background_color:#fff;--phys-main_menu_color-text_color:#111;--phys-main_menu_color-text_color_hover:#0171F1;--phys-sticky_menu-background_color:#fff;--phys-sticky_menu-text_color:#2A2A28;--phys-sticky_menu-text_color_hover:#0171F1;--phys-sub_menu-background_color:#fff;--phys-sub_menu-text_color:#2A2A28;--phys-sub_menu-text_color_hover:#0171F1;--phys-body_primary_color:#0171F1;--phys-body_primary_color-rgb:1,113,241;--phys-body_primary_color_hover:#1DAAFF;--phys-button_color_hover:#111;--phys-background_main_color:#fff;--phys-background_section_color:#F5F5F5;--phys-border_color:#e5e5e5;--phys-price_color:#FF3B30;--phys-light_color:#d6f1fe;--phys-font_body-font-family:DM Sans;--phys-font_body-font-size:16px;--phys-font_body-line-height:1.7em;--phys-font_body-color:#333333;--phys-font_body-variant:400;--phys-font_button-font-family:DM Sans;--phys-font_button-font-size:16px;--phys-font_button-line-height:1.4em;--phys-font_button-color:#fff;--phys-font_button-variant:600;--phys-font_button-text-transform:none;--phys-font_title-font-family:DM Sans;--phys-font_title-color:#111;--phys-font_title-variant:700;--phys-font_h1-font-size:48px;--phys-font_h1-line-height:1.25em;--phys-font_h1-text-transform:none;--phys-font_h2-font-size:36px;--phys-font_h2-line-height:1.25em;--phys-font_h2-text-transform:none;--phys-font_h3-font-size:28px;--phys-font_h3-line-height:1.25em;--phys-font_h3-text-transform:none;--phys-font_h4-font-size:20px;--phys-font_h4-line-height:1.25em;--phys-font_h4-text-transform:none;--phys-font_h5-font-size:18px;--phys-font_h5-line-height:1.25em;--phys-font_h5-text-transform:none;--phys-font_h6-font-size:16px;--phys-font_h6-line-height:1.25em;--phys-font_h6-text-transform:none;--phys-theme_feature_preloading_style-background:#ffffff;--phys-theme_feature_preloading_style-color:#fb0000;--phys-nav_mobile_color-background:#ffffff;--phys-nav_mobile_color-text:#333;--phys-nav_mobile_color-hover:#0171F1;--phys-footer_background_color:#fff;--phys-footer_color-title:#OAOAOA;--phys-footer_color-text:#333333;--phys-footer_color-link:#333333;--phys-footer_color-hover:#c48981;--phys-copyright_background_color:#333;--phys-copyright_text_color:#fff;--phys-copyright_border_color:#e5e5e5;}
+/*# sourceURL=phys-style-inline-css */
+</style>
+<link rel='stylesheet' id='elementor-icons-thim-ekits-fonts-css' href='{{root}}wp-content/plugins/thim-elementor-kit/build/libraries/thim-ekits/css/thim-ekits-icons.min.css%3Fver=1.4.8.css' media='all' />
+<link rel='stylesheet' id='learnpress-widgets-css' href='{{root}}wp-content/plugins/learnpress/assets/css/widgets.min.css%3Fver=4.4.13.css' media='all' />
+<link rel='stylesheet' id='lp-tom-select-css' href='{{root}}wp-content/plugins/learnpress/assets/src/css/vendor/tom-select.min.css%3Fver=4.4.13.css' media='all' />
+<link rel='stylesheet' id='physc-parent-style-css' href='{{root}}wp-content/themes/edusmart/style.css%3Fver=1.0.9.css' media='all' />
+<link rel='stylesheet' id='elementor-gf-local-dmsans-css' href='{{root}}wp-content/uploads/elementor/google-fonts/css/dmsans.css%3Fver=1755888974.css' media='all' />
+<link rel='stylesheet' id='elementor-gf-local-spacegrotesk-css' href='{{root}}wp-content/uploads/elementor/google-fonts/css/spacegrotesk.css%3Fver=1755888975.css' media='all' />
+<link rel='stylesheet' id='elementor-gf-local-roboto-css' href='{{root}}wp-content/uploads/elementor/google-fonts/css/roboto.css%3Fver=1772197956.css' media='all' />
+<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+<style id="phys-customizer-inline-styles">/* latin-ext */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url({{root}}wp-content/uploads/phys-fonts/dmsans/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6z9mXgjU0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url({{root}}wp-content/uploads/phys-fonts/dmsans/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url({{root}}wp-content/uploads/phys-fonts/dmsans/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6z9mXgjU0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url({{root}}wp-content/uploads/phys-fonts/dmsans/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}</style>
+<link rel="stylesheet" href="{{root}}assets/kuantum/brand-integration.css">
+<link rel="stylesheet" href="{{root}}assets/kuantum/brand-theme.css">
+<link rel='stylesheet' id='elementor-post-34017-css' href='{{root}}wp-content/uploads/elementor/css/post-34017.css%3Fver=1793478198.css' media='all' />
+<link rel='stylesheet' id='learnpress-css' href='{{root}}wp-content/plugins/learnpress/assets/css/learnpress.min.css%3Fver=4.4.13.css' media='all' />
+<link rel='stylesheet' id='phys-list-course-css' href='{{root}}wp-content/themes/edusmart/assets/css/list-course.css%3Fver=1.0.9.css' media='all' />
+<link rel='stylesheet' id='elementor-post-31406-css' href='{{root}}wp-content/uploads/elementor/css/post-31406.css%3Fver=1793478198.css' media='all' />
+<link rel='stylesheet' id='elementor-post-34042-css' href='{{root}}wp-content/uploads/elementor/css/post-34042.css%3Fver=1793478198.css' media='all' />
+<link rel='stylesheet' id='phys-button-css' href='{{root}}wp-content/themes/edusmart/assets/css/button.css%3Fver=1.0.9.css' media='all' />
+<link rel='stylesheet' id='elementor-post-30994-css' href='{{root}}wp-content/uploads/elementor/css/post-30994.css%3Fver=1793478198.css' media='all' />
+<link rel='stylesheet' id='elementor-post-250-css' href='{{root}}wp-content/uploads/elementor/css/post-250.css%3Fver=1793478198.css' media='all' />
