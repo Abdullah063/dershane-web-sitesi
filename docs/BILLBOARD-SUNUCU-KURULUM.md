@@ -12,6 +12,22 @@ Kullanıcının terminal çıktısıyla doğrulanan ortam: Ubuntu 22.04.5, Pytho
 
 Aşağıdaki komutlar sunucudaki **root SSH terminalinde**, sırasıyla çalıştırılır. Bir adım hata verirse sonraki adıma geçmeyin. Bu belgeyi hazırlarken sunucuya bağlantı kurulmadı ve bu kurulum komutları çalıştırılmadı. Otomatik deploy eklenmedi.
 
+## Önerilen: tek komutla kurulum
+
+Sunucudaki root terminaline şu satırı yapıştırın:
+
+```bash
+cd /www/wwwroot/kuantumsayisalakademi.com && git pull --ff-only origin main && bash server/deploy/install.sh
+```
+
+Betik gereken Python paketlerini kurar, backend'i web kökü dışında hazırlar, özel anahtarları sunucuda üretir, veritabanını ve yönetici hesabını oluşturur, systemd servisini başlatır, yalnızca bu alan adının Nginx yollarını ekler ve 11 canlı bağlantıyı HEAD ile doğrular. Yeni bir sunucu paneli, Nginx, Apache veya WordPress kurmaz. İlk kurulumda yalnızca yönetim hesabı parolası iki kez istenir; en az 14 karakter kullanın. Mevcut bir yönetici varsa parolası korunur.
+
+Nginx yapılandırması önceden yedeklenir; test/reload başarısızlığında önceki dosyalar geri yüklenir. Diğer alan adı blokları, site kökü, sertifikalar ve var olan sayfalar korunur. Tekrar çalıştırıldığında veritabanı önce yedeklenir; mevcut anahtarlar, hesaplar ve istatistikler korunur. Ayarlar güncelse Nginx'e ikinci include eklenmez. Betik yeniden çalıştırıldığında QR servisini yeniden başlatır; site dosyalarını silmez.
+
+Panel: **https://kuantumsayisalakademi.com/admin/** · İlk kullanıcı: **kurum-yoneticisi**.
+
+Sunucu bağlantısı ajan tarafından kurulmadığından bu betik gerçek sunucuda henüz çalıştırılmadı. Aşağıdaki uzun adımlar, aynı işlemlerin elle yapılması veya hata incelemesi için alternatif ayrıntılı belgedir; tek komut başarılıysa bunları ayrıca uygulamayın.
+
 ## 1. Kodu al ve gerekli Python araçlarını kur
 
 ```bash

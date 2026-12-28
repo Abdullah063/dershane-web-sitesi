@@ -20,15 +20,24 @@ test_production_secrets_and_secure_cookie (test_billboard.BillboardTest) ... ok
 test_qr_all_eleven_independently_decoded_and_quiet_zone (test_billboard.BillboardTest) ... ok
 test_repeated_opening_counts_again_after_guard_expires (test_billboard.BillboardTest) ... ok
 test_targets_are_allowlisted_and_no_loops (test_billboard.BillboardTest) ... ok
-test_tracking_failure_still_redirects_to_configured_target (test_billboard.BillboardTest) ... [2026-12-28 17:08:59,478] ERROR in app: QR opening could not be recorded
+test_tracking_failure_still_redirects_to_configured_target (test_billboard.BillboardTest) ... [2026-12-28 20:29:45,775] ERROR in app: QR opening could not be recorded
 ok
 test_unauthorized_access_and_csrf (test_billboard.BillboardTest) ... ok
 test_unknown_code_and_query_cannot_open_redirect (test_billboard.BillboardTest) ... ok
 test_upload_reencodes_image_and_rejects_svg (test_billboard.BillboardTest) ... ok
 test_viewer_can_read_but_cannot_write (test_billboard.BillboardTest) ... ok
 test_zero_denominators_not_fabricated (test_billboard.BillboardTest) ... ok
+test_already_broken_nginx_is_not_modified (test_nginx_setup.NginxSetupTest) ... ok
+test_comments_quotes_variables_and_nested_blocks_do_not_confuse_parser (test_nginx_setup.NginxSetupTest) ... ok
+test_configure_backs_up_tests_reloads_and_is_idempotent (test_nginx_setup.NginxSetupTest) ... ok
+test_failed_nginx_validation_restores_original_and_removes_new_snippet (test_nginx_setup.NginxSetupTest) ... ok
+test_failed_reload_restores_both_existing_files_and_modes (test_nginx_setup.NginxSetupTest) ... ok
+test_other_domains_are_untouched_and_both_http_https_are_connected (test_nginx_setup.NginxSetupTest) ... ok
+test_preserves_tls_and_existing_routes_byte_for_byte (test_nginx_setup.NginxSetupTest) ... ok
+test_unknown_domain_malformed_and_duplicate_routes_are_rejected (test_nginx_setup.NginxSetupTest) ... ok
+test_vhost_symlink_is_preserved (test_nginx_setup.NginxSetupTest) ... ok
 
 ----------------------------------------------------------------------
-Ran 28 tests in 34.786s
+Ran 37 tests in 33.673s
 
 OK

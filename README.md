@@ -51,3 +51,5 @@ python3 -m venv .venv
 ```
 
 Aktarım paketi: [exports/billboard/kuantum-billboard-qr.zip](exports/billboard/kuantum-billboard-qr.zip). **Canlı bağlantı doğrulaması tamamlanmadı; baskı onayı yok.** `yayin/` yalnızca statik dosyaları içerir; backend ve veritabanı web köküne yüklenmez.
+
+Ubuntu/aaPanel sunucusunda tek komutla ilk kurulum: [docs/BILLBOARD-SUNUCU-KURULUM.md](docs/BILLBOARD-SUNUCU-KURULUM.md). Betik root terminalinde elle çalıştırılır; otomatik deploy eklemez.

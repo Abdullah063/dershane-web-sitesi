@@ -63,6 +63,14 @@ python3 -m venv .venv
 
 ## VPS kurulumu — mevcut siteyi koruyarak
 
+Sunucunun root terminalinde tek komut:
+
+```sh
+cd /www/wwwroot/kuantumsayisalakademi.com && git pull --ff-only origin main && bash server/deploy/install.sh
+```
+
+Kurulum yalnızca yönetici parolasını sorar; yeni sunucu paneli kurmaz. Backend, servis, yedekli Nginx bağlantısı ve canlı HEAD kontrolünü sırayla tamamlar. Gerçek sunucuda bu oturumda çalıştırılmadı.
+
 **Mevcut sunucu için doğrulanan yollarla sıralı root komutları:** [BILLBOARD-SUNUCU-KURULUM.md](docs/BILLBOARD-SUNUCU-KURULUM.md). Ubuntu 22.04 / Python 3.10 / aaPanel Nginx ortamında bu belgeyi izleyin; aşağıdaki adımlar genel dağıtım seçeneğini açıklar.
 
 Kullanıcının terminal çıktılarıyla Ubuntu 22.04.5, Python 3.10.12, systemd, site deposu ve Nginx alan adı dosyası doğrulandı. Aktif 80/443 dinleyicisi Nginx; diğer Apache/OpenLiteSpeed servisleri değiştirilmez. Ajanın SSH bağlantısı veya deploy oturumu yok; sunucu işlemleri bu oturumda uygulanmadı. Sıralı kurulum belgesi mevcut site kökünü korur; genel adımlardaki yalnızca `yayin/` sunma yaklaşımı alternatif paketleme düzenidir.

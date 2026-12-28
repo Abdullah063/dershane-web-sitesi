@@ -4,7 +4,7 @@
 
 ## Sonuçlar
 
-- **28/28** billboard backend, güvenlik, ölçüm, dosya, yedek ve QR testi geçti.
+- **37/37** billboard backend, güvenlik, ölçüm, dosya, yedek, QR ve Nginx kurulum testi geçti. Nginx için mevcut TLS/diğer alan adlarının korunması, tekrar çalıştırma ve hatada dosyaları geri yükleme kontrol edildi.
 - **11/11** mevcut site regresyon testi geçti.
 - Mevcut 24 sayfanın build kontrolünde eski çıktı yok; yerel bağlantılar ve varlık kontrolü geçti.
 - Chrome: **320, 390, 1440 px** × beş yönetim ekranı = 15 taşma kontrolü geçti. Giriş, kalıcı kod korunarak düzenleme, QR ön izleme, dönüşüm formu verisinin yüklenmesi ve arşivleme kontrol edildi. JavaScript hatası görülmedi.
