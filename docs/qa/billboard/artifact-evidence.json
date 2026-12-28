@@ -1,0 +1,114 @@
+{
+  "checked_at": "2026-12-28T17:15:48.712029+00:00",
+  "passed": true,
+  "svg_count": 11,
+  "png_count": 11,
+  "pdf_count": 11,
+  "zip_matches_all_files": true,
+  "csv_rows": 11,
+  "print_ready": false,
+  "static_public_files": 321,
+  "backend_not_in_static_package": true,
+  "zip_sha256": "e247b88287c3330da47ad8348a6c0420132b2a809b31cecc226bb545b06bb5d5",
+  "qr_decoding": [
+    {
+      "code": "BB01",
+      "url": "https://kuantumsayisalakademi.com/q/BB01",
+      "dimensions": [
+        3034,
+        3034
+      ],
+      "decoded": true
+    },
+    {
+      "code": "BB02",
+      "url": "https://kuantumsayisalakademi.com/q/BB02",
+      "dimensions": [
+        3034,
+        3034
+      ],
+      "decoded": true
+    },
+    {
+      "code": "BB03",
+      "url": "https://kuantumsayisalakademi.com/q/BB03",
+      "dimensions": [
+        3034,
+        3034
+      ],
+      "decoded": true
+    },
+    {
+      "code": "BB04",
+      "url": "https://kuantumsayisalakademi.com/q/BB04",
+      "dimensions": [
+        3034,
+        3034
+      ],
+      "decoded": true
+    },
+    {
+      "code": "BB05",
+      "url": "https://kuantumsayisalakademi.com/q/BB05",
+      "dimensions": [
+        3034,
+        3034
+      ],
+      "decoded": true
+    },
+    {
+      "code": "BB06",
+      "url": "https://kuantumsayisalakademi.com/q/BB06",
+      "dimensions": [
+        3034,
+        3034
+      ],
+      "decoded": true
+    },
+    {
+      "code": "BB07",
+      "url": "https://kuantumsayisalakademi.com/q/BB07",
+      "dimensions": [
+        3034,
+        3034
+      ],
+      "decoded": true
+    },
+    {
+      "code": "BB08",
+      "url": "https://kuantumsayisalakademi.com/q/BB08",
+      "dimensions": [
+        3034,
+        3034
+      ],
+      "decoded": true
+    },
+    {
+      "code": "BB09",
+      "url": "https://kuantumsayisalakademi.com/q/BB09",
+      "dimensions": [
+        3034,
+        3034
+      ],
+      "decoded": true
+    },
+    {
+      "code": "BB10",
+      "url": "https://kuantumsayisalakademi.com/q/BB10",
+      "dimensions": [
+        3034,
+        3034
+      ],
+      "decoded": true
+    },
+    {
+      "code": "BB11",
+      "url": "https://kuantumsayisalakademi.com/q/BB11",
+      "dimensions": [
+        3034,
+        3034
+      ],
+      "decoded": true
+    }
+  ]
+}

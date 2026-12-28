@@ -1,0 +1,14 @@
+[Unit]
+Description=Remove expired Kuantum QR guard keys
+[Service]
+Type=oneshot
+User=kuantum-billboard
+Group=kuantum-billboard
+WorkingDirectory=/srv/kuantum
+EnvironmentFile=/etc/kuantum-billboard.env
+ExecStart=/srv/kuantum/.venv/bin/flask --app server.billboard.app:create_app prune-guards
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/kuantum-billboard

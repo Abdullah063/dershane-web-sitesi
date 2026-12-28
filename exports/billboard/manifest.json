@@ -1,0 +1,85 @@
+{
+  "status": "LIVE_VERIFICATION_REQUIRED",
+  "print_ready": false,
+  "base_url": "https://kuantumsayisalakademi.com",
+  "generated_at": "2026-12-28T16:58:04.744154+03:00",
+  "billboard_cm": [
+    350,
+    200
+  ],
+  "quiet_zone_modules": 4,
+  "color": "#0E2A3F",
+  "error_correction": "Q",
+  "qr_vector_cm": [
+    30,
+    30
+  ],
+  "links": [
+    {
+      "code": "BB01",
+      "name": "Eskişehir Billboard 01",
+      "url": "https://kuantumsayisalakademi.com/q/BB01",
+      "expected_target": "https://wa.me/905542182626?text=Merhaba%2C+6+ki%C5%9Filik+s%C4%B1n%C4%B1flar%C4%B1n%C4%B1z+hakk%C4%B1nda+bilgi+almak+istiyorum.+%28BB01%29"
+    },
+    {
+      "code": "BB02",
+      "name": "Eskişehir Billboard 02",
+      "url": "https://kuantumsayisalakademi.com/q/BB02",
+      "expected_target": "https://wa.me/905542182626?text=Merhaba%2C+s%C3%B6mestr+kamp%C4%B1n%C4%B1z+hakk%C4%B1nda+bilgi+almak+istiyorum.+%28BB02%29"
+    },
+    {
+      "code": "BB03",
+      "name": "Eskişehir Billboard 03",
+      "url": "https://kuantumsayisalakademi.com/q/BB03",
+      "expected_target": "https://wa.me/905542182626?text=Merhaba%2C+mobil+uygulaman%C4%B1z+ve+veli+takip+sisteminiz+hakk%C4%B1nda+bilgi+almak+istiyorum.+%28BB03%29"
+    },
+    {
+      "code": "BB04",
+      "name": "Eskişehir Billboard 04",
+      "url": "https://kuantumsayisalakademi.com/q/BB04",
+      "expected_target": "https://wa.me/905542182626?text=Merhaba%2C+6+ki%C5%9Filik+s%C4%B1n%C4%B1flar%C4%B1n%C4%B1z+hakk%C4%B1nda+bilgi+almak+istiyorum.+%28BB04%29"
+    },
+    {
+      "code": "BB05",
+      "name": "Eskişehir Billboard 05",
+      "url": "https://kuantumsayisalakademi.com/q/BB05",
+      "expected_target": "https://wa.me/905542182626?text=Merhaba%2C+6+ki%C5%9Filik+s%C4%B1n%C4%B1flar%C4%B1n%C4%B1z+hakk%C4%B1nda+bilgi+almak+istiyorum.+%28BB05%29"
+    },
+    {
+      "code": "BB06",
+      "name": "Eskişehir Billboard 06",
+      "url": "https://kuantumsayisalakademi.com/q/BB06",
+      "expected_target": "https://wa.me/905542182626?text=Merhaba%2C+6+ki%C5%9Filik+s%C4%B1n%C4%B1flar%C4%B1n%C4%B1z+hakk%C4%B1nda+bilgi+almak+istiyorum.+%28BB06%29"
+    },
+    {
+      "code": "BB07",
+      "name": "Eskişehir Billboard 07",
+      "url": "https://kuantumsayisalakademi.com/q/BB07",
+      "expected_target": "https://wa.me/905542182626?text=Merhaba%2C+6+ki%C5%9Filik+s%C4%B1n%C4%B1flar%C4%B1n%C4%B1z+hakk%C4%B1nda+bilgi+almak+istiyorum.+%28BB07%29"
+    },
+    {
+      "code": "BB08",
+      "name": "Eskişehir Billboard 08",
+      "url": "https://kuantumsayisalakademi.com/q/BB08",
+      "expected_target": "https://wa.me/905542182626?text=Merhaba%2C+6+ki%C5%9Filik+s%C4%B1n%C4%B1flar%C4%B1n%C4%B1z+hakk%C4%B1nda+bilgi+almak+istiyorum.+%28BB08%29"
+    },
+    {
+      "code": "BB09",
+      "name": "Eskişehir Billboard 09",
+      "url": "https://kuantumsayisalakademi.com/q/BB09",
+      "expected_target": "https://wa.me/905542182626?text=Merhaba%2C+6+ki%C5%9Filik+s%C4%B1n%C4%B1flar%C4%B1n%C4%B1z+hakk%C4%B1nda+bilgi+almak+istiyorum.+%28BB09%29"
+    },
+    {
+      "code": "BB10",
+      "name": "Eskişehir Billboard 10",
+      "url": "https://kuantumsayisalakademi.com/q/BB10",
+      "expected_target": "https://wa.me/905542182626?text=Merhaba%2C+6+ki%C5%9Filik+s%C4%B1n%C4%B1flar%C4%B1n%C4%B1z+hakk%C4%B1nda+bilgi+almak+istiyorum.+%28BB10%29"
+    },
+    {
+      "code": "BB11",
+      "name": "Eskişehir Billboard 11",
+      "url": "https://kuantumsayisalakademi.com/q/BB11",
+      "expected_target": "https://wa.me/905542182626?text=Merhaba%2C+6+ki%C5%9Filik+s%C4%B1n%C4%B1flar%C4%B1n%C4%B1z+hakk%C4%B1nda+bilgi+almak+istiyorum.+%28BB11%29"
+    }
+  ]
+}

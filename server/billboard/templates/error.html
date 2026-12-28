@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="panel"><h2>{{ title }}</h2><p>{{ message }}</p><a class="button secondary" href="{{ url_for('overview') if g.user else '/' }}">{{ 'Genel bakışa dön' if g.user else 'Web sitesine dön' }}</a></section>{% endblock %}

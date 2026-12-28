@@ -1,0 +1,5 @@
+# Preserve print assets byte-for-byte; CSV uses Excel-compatible CRLF on checkout.
+exports/billboard/pdf/*.pdf binary
+exports/billboard/png/*.png binary
+exports/billboard/*.zip binary
+exports/billboard/*.csv text eol=crlf

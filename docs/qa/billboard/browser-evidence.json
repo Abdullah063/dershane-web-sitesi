@@ -1,0 +1,91 @@
+{
+  "checkedAt": "2026-12-28T14:08:39.040Z",
+  "passed": true,
+  "results": [
+    {
+      "route": "/admin/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/admin/reklam/qr",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/admin/reklam/1",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/admin/reklam/yeni",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/admin/reklam/kampanyalar",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/admin/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/admin/reklam/qr",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/admin/reklam/1",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/admin/reklam/yeni",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/admin/reklam/kampanyalar",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/admin/",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/admin/reklam/qr",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/admin/reklam/1",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/admin/reklam/yeni",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/admin/reklam/kampanyalar",
+      "width": 320,
+      "overflow": false
+    }
+  ],
+  "flows": [
+    "Login with CSRF",
+    "All navigation and 5 pages at 320/390/1440 px",
+    "Persistent edit with permanent BB11 link",
+    "SVG preview loads",
+    "Archive through form",
+    "Unknown code error"
+  ],
+  "javascriptErrors": [],
+  "scope": "Disposable local SQLite only; no production data or fake interactions created."
+}

@@ -1,0 +1,75 @@
+{
+  "checked_at": "2026-12-28T13:59:52.282253+00:00",
+  "method": "HEAD",
+  "all_passed": false,
+  "print_ready": false,
+  "note": "Fiziksel prova/telefon testi ve kurum baskı onayı ayrıca gerekli.",
+  "results": [
+    {
+      "code": "BB01",
+      "status": 404,
+      "location": "",
+      "passed": false
+    },
+    {
+      "code": "BB02",
+      "status": 404,
+      "location": "",
+      "passed": false
+    },
+    {
+      "code": "BB03",
+      "status": 404,
+      "location": "",
+      "passed": false
+    },
+    {
+      "code": "BB04",
+      "status": 404,
+      "location": "",
+      "passed": false
+    },
+    {
+      "code": "BB05",
+      "status": 404,
+      "location": "",
+      "passed": false
+    },
+    {
+      "code": "BB06",
+      "status": 404,
+      "location": "",
+      "passed": false
+    },
+    {
+      "code": "BB07",
+      "status": 404,
+      "location": "",
+      "passed": false
+    },
+    {
+      "code": "BB08",
+      "status": 404,
+      "location": "",
+      "passed": false
+    },
+    {
+      "code": "BB09",
+      "status": 404,
+      "location": "",
+      "passed": false
+    },
+    {
+      "code": "BB10",
+      "status": 404,
+      "location": "",
+      "passed": false
+    },
+    {
+      "code": "BB11",
+      "status": 404,
+      "location": "",
+      "passed": false
+    }
+  ]
+}

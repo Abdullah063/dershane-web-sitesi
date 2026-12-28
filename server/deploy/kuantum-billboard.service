@@ -1,0 +1,22 @@
+[Unit]
+Description=Kuantum Billboard QR Management
+After=network.target
+
+[Service]
+Type=simple
+User=kuantum-billboard
+Group=kuantum-billboard
+WorkingDirectory=/srv/kuantum
+EnvironmentFile=/etc/kuantum-billboard.env
+ExecStart=/srv/kuantum/.venv/bin/gunicorn --bind 127.0.0.1:8090 --workers 2 --threads 4 --timeout 30 --error-logfile - 'server.billboard.app:create_app()'
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/kuantum-billboard
+
+[Install]
+WantedBy=multi-user.target

@@ -13,3 +13,7 @@ __pycache__/
 .vscode/
 *.log
 yayin/
+# Billboard runtime data must remain outside public web root.
+*.sqlite3
+*.sqlite3-*
+server/instance/
