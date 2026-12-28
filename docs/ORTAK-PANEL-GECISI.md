@@ -1,73 +1,52 @@
-# Ortak personel paneline geçiş
+# Web ve ortak QR panelini bağlama
 
 Yerel düzen üç bağımsız Git deposudur:
 
 ```text
 uygulam/
 ├── mobil/     # Mobil uygulama
-├── backend/   # Java API + design/admin-preview personel paneli
-└── web/       # Bu tanıtım sitesi
+├── backend/   # Java API + mevcut personel paneli
+└── web/       # Tanıtım sitesi
 ```
 
-Tanıtım sitesinin eski yerel yolunda yeni konumu gösteren bir not bırakıldı. Mobil kaynakları değiştirilmedi. Statik site ve Google Form ön kayıt akışı korunur. Reklam yönetimi `https://panel.kuantumsayisalakademi.com/` içindeki **Reklam Yönetimi** menüsüne eklenir; aynı mevcut yönetici hesabıyla girilir. Yeni panel veya ikinci parola kurulmaz.
+Kullanıcı eski QR kayıtlarına ihtiyaç olmadığını belirtti; **bu kurulum sıfırdan başlar, eski veriler aktarılmaz**. Yeni QR kayıtları ve istatistikleri Java/PostgreSQL sisteminde tutulur. Tanıtım sitesi ve mevcut Google Form ön kayıt akışı korunur.
 
-Kalıcı `https://kuantumsayisalakademi.com/q/BB01`–`BB11` adresleri değişmez. Ana domainin yalnız QR yolu mevcut panel backendine bağlanır. Eski `/admin` mevcut personel paneline yönlenir. Java/PostgreSQL tarafının ayrıntısı `../backend/docs/REKLAM-YONETIMI.md` içindedir.
+Reklam yönetimi mevcut `https://panel.kuantumsayisalakademi.com/` panelindedir; aynı yönetici hesabıyla kullanılır. Ana sitenin `/q/BB01`–`BB11` yolları buradaki backende bağlanır. `/admin` de mevcut panele yönlenir. Yeni bir panel veya Python servisi kurulmaz.
 
-## Mevcut durum
+## İlk kurulum
 
-Kod yerelde özellik dallarında hazırlanmıştır. Bu değişiklikler henüz canlı sunucuya uygulanmamıştır. Web sunucusu manuel `git pull` ile güncellenir; **backend main push otomatik dağıtım yapar**. Backend dalı ayrıca yayımlanmadan aşağıdaki geçiş çalıştırılmaz. Eski Python servisi ve SQLite dosyaları geri dönüş ve gerçek verilerin aktarımı için korunur.
+Kod şu anda özellik dallarında commit edilmiştir; henüz canlıya yayımlanmamıştır.
 
-## Sunucuda sıralama
-
-Önce backend değişikliği kullanıcının açık canlıya çıkış talebiyle yayımlanır. Personel panelinde reklam menüsünün açıldığı doğrulanır. Bu web dalı da sunucunun çektiği dala alındıktan sonra, mevcut aaPanel Ubuntu sunucusunda root terminalinden:
+1. Backend dalı GitHub'daki `main` dalına alınıp push edilir. Mevcut otomatik dağıtım backend ve personel panelini birlikte yayımlar; veritabanı şeması otomatik uygulanır.
+2. Mevcut panelde yönetici hesabıyla **Reklam Yönetimi → Reklam Genel Bakış → İlk 11 Billboardu Oluştur** seçilir. BB01–BB11 yeni ve sıfır istatistikli oluşur. Telefon, mesaj ve hedefler yeni kampanyaya göre panelden düzenlenir. Eski kayıtları içe aktarmayın.
+3. Web değişiklikleri sunucunun çektiği dala alınıp push edildikten sonra aaPanel Ubuntu sunucusunda root terminalinden aşağıdaki komutlar çalıştırılır:
 
 ```bash
 cd /www/wwwroot/kuantumsayisalakademi.com
 git pull --ff-only
-```
-
-Eski QR sistemi kurulmuş ve veri üretmişse önce salt okunur aktarım yapılır:
-
-```bash
-/srv/kuantum/.venv/bin/python scripts/export_billboard_to_panel.py \
-  --database /var/lib/kuantum-billboard/billboard.sqlite3 \
-  --output /var/lib/kuantum-billboard/panel-migration.json
-```
-
-JSON dosyası sunucudan özel olarak indirilir. Mevcut panelde yönetici hesabıyla **Reklam Genel Bakış → Önceki QR kayıtlarını aktar** alanından yüklenir. Dosya reklam, kampanya, gerçek açılış toplamları, günlük dönüşümler ve fotoğrafları içerir. Hesap/parola/IP/koruma anahtarı içermez; yine de özel iş verisidir, web köküne veya Git'e konmaz. Hedef panel 10 MB sınırı uygular. Eksik fotoğrafta aktarım sessizce veri atlamak yerine durur.
-
-Eski SQLite **yoksa**, aktarım komutu yerine personel panelinde **İlk 11 Billboardu Oluştur** seçilir. Eski veri varsa önce boş kayıt oluşturulmaz. Her iki durumda da BB01–BB11 listesi ve mevcut hedefler kontrol edilir.
-
-Ardından ana domain bağlanır:
-
-```bash
-cd /www/wwwroot/kuantumsayisalakademi.com
 bash server/deploy/connect-panel.sh
 ```
 
-Betik sırayla:
+Son komut **yalnız ilk bağlantıda** gerekir. Betik mevcut panelde 11 yeni kodun hazır olduğunu HEAD ile doğrular, ana domainin Nginx yönlendirmesini yedekleyip test ederek günceller ve ana domaindeki 11 kodu da doğrular. Kontroller geçince eski Python QR servisini durdurur. Eski SQLite dosyasını okumaz, aktarım dosyası oluşturmaz ve eski sayıları yeni sisteme taşımaz.
 
-1. Mevcut panelin `127.0.0.1:8088/q/BB01`–BB11 yanıtlarını HEAD ile doğrular. Hazır değilse ana siteye dokunmadan durur.
-2. `/www/server/panel/vhost/nginx/kuantumsayisalakademi.com.conf` ve yönetilen QR yönlendirmesini yedekler; Nginx yapılandırmasını test edip yeniden yükler. Test hatasında eski yapılandırmayı geri koyar.
-3. Ana domaindeki 11 bağlantının 302, doğru hedef, `X-QR-Code` ve `no-store` başlıklarını doğrular. HEAD sayım oluşturmaz.
-4. Kontroller geçince eski `kuantum-billboard.service` ve temizleme zamanlayıcısını durdurur. Veritabanı, fotoğraf ve anahtarları **silmez**.
-5. Eski SQLite varsa `/var/lib/kuantum-billboard/panel-migration-final.json` dosyasını üretir.
+Eski QR dosyalarının diskte kalması yeni sistemi etkilemez; aktif kayıtlar ortak backend veritabanındadır. Eski dosyaları silmek yeni sistemi çalıştırmanın ön koşulu değildir.
 
-Son JSON da aynı panel alanından **bir kez daha** içe aktarılır. Kaynak kimliği sayesinde aynı toplamlar tekrar eklenmez; ilk aktarımdan servisin durmasına kadar eski sistemde oluşan ek açılışlar, yeni Java açılışlarını koruyarak birleştirilir. Manuel günlük toplam iki tarafta değiştirilmişse çakışma gösterilir; sessiz üzerine yazma yapılmaz. İlk aktarımdan sonra reklam düzenlemelerini panelde yapın; sonraki snapshot ayarları eskiye döndürmez.
+## Sonraki güncellemeler
 
-## Kontrol ve geri dönüş
+- Backend ve personel paneli: GitHub `main` push ile otomatik dağıtım.
+- Tanıtım sitesi: sunucuda manuel `git pull --ff-only`.
+- Yeni QR oluşturma, hedef değiştirme ve raporlar: mevcut personel panelinden; bunun için yeniden deploy gerekmez.
 
-Mevcut panelde liste, hedef, eski toplamlar ve fotoğraflar kontrol edilir. Gerçek telefondan tek QR açılışı yapılarak hedef ve sayım doğrulanır; ardından dört modül beyaz boşluk korunarak fiziksel billboard provası yapılır. Bu iki kontrol tamamlanmadan dosyalar baskıya onaylı sayılmaz.
+Site statik HTML/CSS/JS olarak sunulur. Ortak backende bağlanan bölüm QR/reklam yönetimidir; tüm tanıtım sitesini Java uygulamasına dönüştürmek gerekmez.
 
-Nginx yedeklerinin yerini geçiş betiği çıktısı gösterir. Geri dönüş gerekirse aynı yapılandırma dosyaları yedekten alınır, `/www/server/nginx/sbin/nginx -t -c /www/server/nginx/conf/nginx.conf` başarılı olduktan sonra Nginx yeniden yüklenir; eski Python servisi tekrar açılır. Geri dönülünce yeni Java sisteminde birikmiş sayılar kendiliğinden eski SQLite'a taşınmaz; iki sistemin de verileri korunmalıdır. Veritabanlarını sıfırlamayın.
+## Kontrol
 
-## Yerel doğrulama
+Telefondan yeni QR açılıp hedef ve paneldeki sayım kontrol edilir. Baskı için QR'nin beyaz boşluğu korunur ve fiziksel prova yapılır. Nginx testinde hata olursa yapılandırma geri alınır; betik doğrulama tamamlanmadan eski servisi durdurmaz.
 
 ```bash
 python3 scripts/build_site.py --check
 python3 scripts/check_site.py
-.venv/bin/python -m unittest discover -s tests/billboard
 bash -n server/deploy/connect-panel.sh
 ```
 
-Eski `server/billboard/` kaynakları ve eski kurulum belgesi yalnız önceki sistemin bakımı/geri dönüş içindir. Yeni yönetim özellikleri Java backend ve mevcut personel panelinde geliştirilir.
+`server/billboard/` ve eski aktarım betikleri önceki sistemin kaynaklarıdır; bu kurulumda kullanılmaz. Backend ayrıntıları `../backend/docs/REKLAM-YONETIMI.md` içindedir.

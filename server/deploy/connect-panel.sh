@@ -26,7 +26,7 @@ for number in range(1,12):
                 raise ValueError('QR hazır değil: '+code)
             result[code]=r.headers['Location']
     except Exception as error:
-        raise SystemExit('Mevcut panelde reklam modülü ve 11 kayıt hazır değil. Önce backend dalını yayımlayıp verileri aktarın. Ana site yönlendirmesi değiştirilmedi. '+str(error))
+        raise SystemExit('Mevcut panelde reklam modülü ve 11 kayıt hazır değil. Önce backend dalını yayımlayıp panelde İlk 11 Billboardu Oluştur düğmesini kullanın. Ana site yönlendirmesi değiştirilmedi. '+str(error))
 with open(sys.argv[1],'w') as file:json.dump(result,file)
 PY
 install -d -m 0755 /var/log/nginx
@@ -57,10 +57,4 @@ PY
 for BILLBOARD_UNIT in kuantum-billboard.service kuantum-billboard-prune.timer; do
     if systemctl cat "$BILLBOARD_UNIT" >/dev/null 2>&1; then systemctl disable --now "$BILLBOARD_UNIT"; fi
 done
-if [[ -f /var/lib/kuantum-billboard/billboard.sqlite3 ]]; then
-    BILLBOARD_PYTHON=python3
-    if [[ -x /srv/kuantum/.venv/bin/python ]]; then BILLBOARD_PYTHON=/srv/kuantum/.venv/bin/python; fi
-    "$BILLBOARD_PYTHON" "$BILLBOARD_REPO/scripts/export_billboard_to_panel.py" --database /var/lib/kuantum-billboard/billboard.sqlite3 --output /var/lib/kuantum-billboard/panel-migration-final.json
-    printf 'Son aktarım dosyasını mevcut panelde bir kez daha içe aktarın: /var/lib/kuantum-billboard/panel-migration-final.json\n'
-fi
-printf 'Yönetim adresi: https://panel.kuantumsayisalakademi.com/\nEski veritabanı, görseller ve anahtarlar korundu. Baskı için fiziksel prova da gerekli.\n'
+printf 'Yönetim adresi: https://panel.kuantumsayisalakademi.com/\nYeni QR sistemi mevcut backend üzerinden çalışıyor. Eski kayıtlar aktarılmadı. Baskı için fiziksel prova da gerekli.\n'
