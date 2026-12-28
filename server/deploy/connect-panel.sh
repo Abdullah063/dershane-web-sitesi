@@ -47,7 +47,7 @@ def normalized(value):
     p=urlsplit(value);return p.scheme,p.netloc,p.path,parse_qs(p.query)
 with open(sys.argv[1]) as file:expected=json.load(file)
 for code,target in expected.items():
-    try:r=opener.open(Request('https://kuantumsayisalakademi.com/q/'+code,method='HEAD'),timeout=10)
+    try:r=opener.open(Request('https://kuantumsayisalakademi.com/q/'+code,method='HEAD',headers={'User-Agent':'Kuantum-QR-Verification/1.0'}),timeout=10)
     except HTTPError as error:r=error
     with r:
         if r.code!=302 or r.headers.get('X-QR-Code')!=code or 'no-store' not in r.headers.get('Cache-Control','') or normalized(r.headers.get('Location',''))!=normalized(target):

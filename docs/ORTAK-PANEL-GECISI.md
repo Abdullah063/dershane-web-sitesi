@@ -27,7 +27,7 @@ git pull --ff-only
 bash server/deploy/connect-panel.sh
 ```
 
-Son komut **yalnız ilk bağlantıda** gerekir. Betik mevcut panelde 11 yeni kodun hazır olduğunu HEAD ile doğrular, ana domainin Nginx yönlendirmesini yedekleyip test ederek günceller ve ana domaindeki 11 kodu da doğrular. Kontroller geçince eski Python QR servisini durdurur. Eski SQLite dosyasını okumaz, aktarım dosyası oluşturmaz ve eski sayıları yeni sisteme taşımaz.
+Son komut **yalnız ilk bağlantıda** gerekir. Betik mevcut panelde 11 yeni kodun hazır olduğunu HEAD ile doğrular, ana domainin Nginx yönlendirmesini yedekleyip test ederek günceller ve ana domaindeki 11 kodu da doğrular. Kontroller geçince eski Python QR servisini durdurur. Cloudflare üzerinden yapılan HEAD kontrolünde betik açık `Kuantum-QR-Verification/1.0` istemci kimliği gönderir; varsayılan Python istemcisinin bot filtresinde reddedilmesi gerçek QR arızası olarak yorumlanmaz. Eski SQLite dosyasını okumaz, aktarım dosyası oluşturmaz ve eski sayıları yeni sisteme taşımaz.
 
 Eski QR dosyalarının diskte kalması yeni sistemi etkilemez; aktif kayıtlar ortak backend veritabanındadır. Eski dosyaları silmek yeni sistemi çalıştırmanın ön koşulu değildir.
 
