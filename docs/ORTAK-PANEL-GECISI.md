@@ -15,7 +15,7 @@ Reklam yönetimi mevcut `https://panel.kuantumsayisalakademi.com/` panelindedir;
 
 ## İlk kurulum
 
-Kod şu anda özellik dallarında commit edilmiştir; henüz canlıya yayımlanmamıştır.
+Backend/panel ve web değişiklikleri kendi depolarının `main` dalından yayımlanır. Backend dağıtımının başarıyla tamamlanması, ana domainin QR bağlantısını tek başına değiştirmez; aşağıdaki ilk kurulum bir kez tamamlanır.
 
 1. Backend dalı GitHub'daki `main` dalına alınıp push edilir. Mevcut otomatik dağıtım backend ve personel panelini birlikte yayımlar; veritabanı şeması otomatik uygulanır.
 2. Mevcut panelde yönetici hesabıyla **Reklam Yönetimi → Reklam Genel Bakış → İlk 11 Billboardu Oluştur** seçilir. BB01–BB11 yeni ve sıfır istatistikli oluşur. Telefon, mesaj ve hedefler yeni kampanyaya göre panelden düzenlenir. Eski kayıtları içe aktarmayın.
