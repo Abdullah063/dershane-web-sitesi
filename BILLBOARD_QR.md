@@ -1,3 +1,5 @@
+> **Önceki Python sistemi:** Güncel ortak panel mimarisi ve geçiş: [docs/ORTAK-PANEL-GECISI.md](docs/ORTAK-PANEL-GECISI.md). Bu kaynak önceki sistemin aktarımı ve geri dönüşü için korunur.
+
 # Kuantum Sayısal Akademi — Billboard QR entegrasyonu
 
 **Durum: Yerelde çalışan modül ve aktarım dosyaları hazır. CANLIYA ALINMADI; BASKI ONAYI YOK.**

@@ -1,3 +1,5 @@
+> **Önceki Python sistemi:** Yeni kurulum ve mevcut personel paneline geçiş için [ORTAK-PANEL-GECISI.md](ORTAK-PANEL-GECISI.md) belgesini kullanın. Bu belge eski servisin bakımı ve geri dönüş için korunur.
+
 # Mevcut sunucuda ilk kurulum — manuel git pull
 
 Kullanıcının terminal çıktısıyla doğrulanan ortam: Ubuntu 22.04.5, Python 3.10.12, systemd. Alan adının 80/443 portlarını Nginx sunuyor. Aynı makinede çalışan diğer Apache/OpenLiteSpeed/panel servisleri değiştirilmez.

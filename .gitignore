@@ -17,3 +17,6 @@ yayin/
 *.sqlite3
 *.sqlite3-*
 server/instance/
+
+# Private legacy export files; never publish live migration payloads.
+panel-migration*.json
