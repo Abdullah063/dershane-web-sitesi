@@ -63,10 +63,12 @@ python3 -m venv .venv
 
 ## VPS kurulumu — mevcut siteyi koruyarak
 
-Henüz sunucu adresi, SSH oturumu, mevcut VirtualHost/proxy yapılandırması veya deploy erişimi sağlanmadı. VPS/Python çalıştırma imkânı kullanıcı tarafından doğrulandı; aşağıdaki sunucu işlemleri bu oturumda uygulanmadı. Gerçek sunucu dosyaları ve yetkiler, uygulamadan önce kontrol edilmelidir.
+**Mevcut sunucu için doğrulanan yollarla sıralı root komutları:** [BILLBOARD-SUNUCU-KURULUM.md](docs/BILLBOARD-SUNUCU-KURULUM.md). Ubuntu 22.04 / Python 3.10 / aaPanel Nginx ortamında bu belgeyi izleyin; aşağıdaki adımlar genel dağıtım seçeneğini açıklar.
+
+Kullanıcının terminal çıktılarıyla Ubuntu 22.04.5, Python 3.10.12, systemd, site deposu ve Nginx alan adı dosyası doğrulandı. Aktif 80/443 dinleyicisi Nginx; diğer Apache/OpenLiteSpeed servisleri değiştirilmez. Ajanın SSH bağlantısı veya deploy oturumu yok; sunucu işlemleri bu oturumda uygulanmadı. Sıralı kurulum belgesi mevcut site kökünü korur; genel adımlardaki yalnızca `yayin/` sunma yaklaşımı alternatif paketleme düzenidir.
 
 1. Mevcut dosyaların, web sunucusu yapılandırmasının ve varsa diğer uygulama verilerinin yedeğini alın. TLS sertifikası, domain DNS'i, çalışan Nginx/Apache, Python sürümü ve site dosyalarının gerçek yolu doğrulansın. Başka bir `/admin/`, `/q/` veya `/reklam-assets/` kullanımı varsa önce rota çakışması çözülsün.
-2. Uygulama kaynaklarını `/srv/kuantum/` altına koyun. **DocumentRoot yalnızca statik `yayin/` olsun.** `server/`, `.venv/`, `.git/`, `.env`, veritabanı ve yüklemeler herkese açık dizinde sunulmasın. Mevcut statik sitenin alan adı/URL kuralları korunsun.
+2. Uygulama kaynaklarını `/srv/kuantum/` altına koyun. Statik paketleme kullanıyorsanız **DocumentRoot yalnızca statik `yayin/` olsun.** Mevcut sunucunun doğrudan depodan yayınında site kökünü koruyup sıralı kurulum belgesindeki kaynak dizini engelleme kurallarını uygulayın. `server/`, `.venv/`, `.git/`, `.env`, veritabanı ve yüklemeler herkese açık dizinde sunulmasın. Mevcut statik sitenin alan adı/URL kuralları korunsun.
 3. Ayrı, giriş kabuğu olmayan `kuantum-billboard` sistem kullanıcısı oluşturun. `/var/lib/kuantum-billboard/` dizini bu kullanıcıya ait ve `0700` olsun. Kaynaklar servis tarafından okunabilsin, yazılamasın. Veritabanı **yerel diskte** bulunmalı; SQLite WAL için NFS kullanmayın.
 4. Sanal ortamı oluşturup `server/requirements.txt` kurun. İki bağımsız rastgele anahtar üretin: `python3 -c 'import secrets; print(secrets.token_hex(32))'` komutunu iki kez çalıştırın. Anahtarları repoya veya sohbet çıktısına koymayın. `server/deploy/billboard.env.example` dosyasını `/etc/kuantum-billboard.env` konumuna kopyalayın; yer tutucuları değiştirin, `0600` yapın. Üretimde Secure, HttpOnly, SameSite=Lax çerezleri açık kalır.
 5. Servis kullanıcısına ait, ortam değişkenleri yüklenmiş özel bir kabukta `/srv/kuantum` içinden çalıştırın:
